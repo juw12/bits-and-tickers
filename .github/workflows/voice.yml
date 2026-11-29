@@ -1,0 +1,49 @@
+name: voice
+# The copy for the site's main branch (python podcast.py cloud-setup puts it there as voice.yml). It is started
+# through GitHub's API for one job branch, so that branch needs no workflow file of its own and can be pushed
+# by a sign-in without the workflow scope.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "The job branch (voice/...)"
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: voice-${{ inputs.branch }}
+env:
+  MODEL_FILES: https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Only job branches
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          case "$BRANCH" in voice/*) ;; *) echo "not a voice job branch: $BRANCH"; exit 1 ;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Voice the lines
+        run: |
+          if [ -f clips/done.json ]; then echo "already voiced"; exit 0; fi
+          pip install --quiet "kokoro-onnx==0.6.1" soundfile
+          curl --fail --silent --show-error --location --retry 5 -o kokoro-v1.0.onnx "$MODEL_FILES/kokoro-v1.0.onnx"
+          curl --fail --silent --show-error --location --retry 5 -o voices-v1.0.bin "$MODEL_FILES/voices-v1.0.bin"
+          python voice_lines.py voice_job.json clips
+      - name: Commit the clips
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          git config user.name "voice-bot"
+          git config user.email "voice-bot@users.noreply.github.com"
+          git add clips
+          git diff --cached --quiet || git commit -m "clips"
+          git push origin "HEAD:refs/heads/$BRANCH"

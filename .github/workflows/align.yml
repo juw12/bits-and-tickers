@@ -1,0 +1,44 @@
+name: align
+# The copy for the site's main branch (python podcast.py cloud-setup puts it there as align.yml); see main_voice.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "The job branch (align/...)"
+        required: true
+        type: string
+permissions:
+  contents: write
+concurrency:
+  group: align-${{ inputs.branch }}
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Only job branches
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          case "$BRANCH" in align/*) ;; *) echo "not an align job branch: $BRANCH"; exit 1 ;; esac
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Hear the words
+        run: |
+          if [ -f words/done.json ]; then echo "already heard"; exit 0; fi
+          # av is pinned: faster-whisper opens audio with an argument that newer PyAV releases removed
+          pip install --quiet "faster-whisper>=1.1,<2" "av==13.1.0"
+          python align_words.py align_job.json words
+      - name: Commit the word times
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          git config user.name "voice-bot"
+          git config user.email "voice-bot@users.noreply.github.com"
+          git add words
+          git diff --cached --quiet || git commit -m "words"
+          git push origin "HEAD:refs/heads/$BRANCH"
