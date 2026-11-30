@@ -1,0 +1,625 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:01.060
+<v Maya>Additional U.S.
+
+2
+00:00:01.060 --> 00:00:05.660
+<v Maya>chip curbs could widen the gap between Chinese and American AI models.
+
+3
+00:00:05.660 --> 00:00:08.910
+<v Maya>That, and seven more stories, on First Tick.
+
+4
+00:00:17.721 --> 00:00:19.680
+<v Alex>This is Bits and Tickers.
+
+5
+00:00:19.680 --> 00:00:21.480
+<v Alex>What got built, and what it's worth.
+
+6
+00:00:21.480 --> 00:00:22.280
+<v Alex>I'm Alex.
+
+7
+00:00:22.800 --> 00:00:23.940
+<v Maya>And I'm Maya.
+
+8
+00:00:23.940 --> 00:00:28.200
+<v Maya>It's Monday, November 30th, and this is First Tick: the day's tech,
+
+9
+00:00:28.200 --> 00:00:32.620
+<v Maya>AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:32.620 --> 00:00:34.960
+<v Maya>Everything we talk about is linked in the show notes.
+
+11
+00:00:35.340 --> 00:00:36.650
+<v Alex>On today's show.
+
+12
+00:00:36.650 --> 00:00:37.890
+<v Alex>China-U.S.
+
+13
+00:00:37.890 --> 00:00:42.080
+<v Alex>AI gap could widen as Washington cracks down on chip access.
+
+14
+00:00:42.080 --> 00:00:44.340
+<v Alex>Jensen Huang heads to Congress.
+
+15
+00:00:44.340 --> 00:00:47.880
+<v Alex>SpaceX says Starlink wasn’t used by Iran.
+
+16
+00:00:47.880 --> 00:00:50.100
+<v Alex>RuneScape players told to change passwords.
+
+17
+00:00:50.100 --> 00:00:54.040
+<v Alex>And AO3 goes dark, fanfic readers scramble.
+
+18
+00:00:54.040 --> 00:00:55.220
+<v Alex>Plus three more.
+
+19
+00:00:55.220 --> 00:00:56.020
+<v Alex>Let's get into it.
+
+20
+00:00:57.580 --> 00:00:59.200
+<v Maya>Time for The Ticker.
+
+21
+00:00:59.200 --> 00:01:07.240
+<v Maya>At Friday's close, the S&amp;P 500 finished at 7,297, up 1.6 percent.
+
+22
+00:01:07.240 --> 00:01:12.750
+<v Maya>The Nasdaq Composite was up 2.3 percent and the Dow was up 1.2 percent.
+
+23
+00:01:13.030 --> 00:01:17.180
+<v Alex>And in big tech, Tesla had the best day, up 5.2 percent,
+
+24
+00:01:17.180 --> 00:01:22.070
+<v Alex>while Microsoft was at the other end, up 0.6 percent.
+
+25
+00:01:22.070 --> 00:01:23.780
+<v Alex>That's a snapshot, not advice.
+
+26
+00:01:25.580 --> 00:01:29.430
+<v Alex>CNBC reports that more U.S.
+
+27
+00:01:29.430 --> 00:01:34.280
+<v Alex>chip curbs could widen the distance between Chinese and American AI models.
+
+28
+00:01:34.750 --> 00:01:39.360
+<v Maya>The Commerce Department’s Bureau of Industry and Security has introduced a rule
+
+29
+00:01:39.360 --> 00:01:44.400
+<v Maya>aimed at Chinese firms getting Nvidia chips in data centers beyond China.
+
+30
+00:01:44.950 --> 00:01:49.680
+<v Alex>And it’s meant to shut a side door: Chinese firms had been renting advanced
+
+31
+00:01:49.680 --> 00:01:55.040
+<v Alex>computing capacity abroad, even though shipping those chips to China was restricted.
+
+32
+00:01:55.530 --> 00:01:58.980
+<v Maya>Where does Nick Patience say the rented capacity is being used?
+
+33
+00:01:59.310 --> 00:02:03.940
+<v Alex>He says the rules target Chinese labs renting Nvidia capacity,
+
+34
+00:02:03.940 --> 00:02:05.760
+<v Alex>especially in Southeast Asia.
+
+35
+00:02:06.140 --> 00:02:08.170
+<v Maya>There’s a condition for neoclouds,
+
+36
+00:02:08.170 --> 00:02:13.700
+<v Maya>too: CNBC says they’d be barred from buying Nvidia chips if Chinese companies
+
+37
+00:02:13.700 --> 00:02:15.860
+<v Maya>rented any of their computing capacity.
+
+38
+00:02:16.440 --> 00:02:21.720
+<v Alex>The Financial Times also reported that Nvidia told suppliers to halt server
+
+39
+00:02:21.720 --> 00:02:24.590
+<v Alex>shipments to four south-east Asian countries.
+
+40
+00:02:25.260 --> 00:02:30.630
+<v Maya>And Reuters says Z.AI is behind schedule on its next flagship model,
+
+41
+00:02:30.630 --> 00:02:33.760
+<v Maya>while Moonshot expects development cycles to take longer.
+
+42
+00:02:34.280 --> 00:02:38.420
+<v Alex>Chinese labs train models using overseas data centers,
+
+43
+00:02:38.420 --> 00:02:41.290
+<v Alex>older Nvidia chips and Huawei semiconductors.
+
+44
+00:02:41.350 --> 00:02:47.510
+<v Maya>Through 2027, Patience expects the gap between leading U.S.
+
+45
+00:02:47.510 --> 00:02:52.200
+<v Maya>and Chinese frontier models to widen; that’s a long stretch of uncertainty for
+
+46
+00:02:52.200 --> 00:02:53.100
+<v Maya>Chinese labs.
+
+47
+00:02:53.620 --> 00:02:58.860
+<v Alex>What nobody has said is how much Huawei and other domestic chips would need to
+
+48
+00:02:58.860 --> 00:03:01.000
+<v Alex>arrive for that gap to stop widening.
+
+49
+00:03:02.660 --> 00:03:07.260
+<v Maya>The Verge reports Jensen Huang is due to testify before Congress this week.
+
+50
+00:03:08.080 --> 00:03:10.720
+<v Alex>And Tuesday’s appearance is behind closed doors.
+
+51
+00:03:11.360 --> 00:03:14.420
+<v Maya>Then he’s set to appear at a public Senate hearing on Thursday.
+
+52
+00:03:15.020 --> 00:03:16.700
+<v Alex>Who else is facing questions?
+
+53
+00:03:16.700 --> 00:03:17.240
+<v Alex>Tim Teter?
+
+54
+00:03:17.690 --> 00:03:22.970
+<v Maya>Yes, Nvidia General Counsel Tim Teter is due to face select House committee members.
+
+55
+00:03:23.450 --> 00:03:26.760
+<v Alex>That questioning is set for a closed-door session on Wednesday.
+
+56
+00:03:27.480 --> 00:03:32.660
+<v Maya>Nvidia’s closed-door sessions make the money angle hard to judge; as we said on
+
+57
+00:03:32.660 --> 00:03:35.020
+<v Maya>Thursday, the reports don’t name a price.
+
+58
+00:03:35.780 --> 00:03:38.810
+<v Alex>The reports leave out what Nvidia is being asked about.
+
+59
+00:03:39.310 --> 00:03:43.260
+<v Maya>The open question is what Huang’s public Senate testimony will add.
+
+60
+00:03:44.840 --> 00:03:50.560
+<v Alex>TechCrunch reports that SpaceX denied Starlink was used by Iran’s military against
+
+61
+00:03:50.560 --> 00:03:51.740
+<v Alex>the U.S.
+
+62
+00:03:52.350 --> 00:03:57.520
+<v Maya>The Washington Post’s account was different: it reported Iran used Starlink after
+
+63
+00:03:57.520 --> 00:03:58.780
+<v Maya>the U.S.
+
+64
+00:03:58.780 --> 00:04:01.020
+<v Maya>targeted traditional communication systems.
+
+65
+00:04:01.420 --> 00:04:06.480
+<v Alex>In response, SpaceX said neither the company nor the Pentagon had evidence Iranian
+
+66
+00:04:06.480 --> 00:04:10.280
+<v Alex>forces used Starlink, adding, “Because it never happened.”
+
+67
+00:04:10.720 --> 00:04:12.540
+<v Maya>What did the Pentagon say about the report?
+
+68
+00:04:12.960 --> 00:04:17.360
+<v Alex>A Pentagon spokesperson said they weren’t “aware of the existence” of a report
+
+69
+00:04:17.360 --> 00:04:19.620
+<v Alex>about the alleged use.
+
+70
+00:04:19.620 --> 00:04:25.120
+<v Alex>SpaceX pushed back, calling the Post story “patently false and grossly inaccurate”
+
+71
+00:04:25.120 --> 00:04:27.240
+<v Alex>and demanding a retraction and apology.
+
+72
+00:04:28.160 --> 00:04:33.360
+<v Maya>November 28, 2026—that’s when the article first ran,
+
+73
+00:04:33.360 --> 00:04:36.480
+<v Maya>and the timing makes this one feel especially hard to assess.
+
+74
+00:04:37.800 --> 00:04:43.080
+<v Maya>The Verge reports Jagex says hackers got into RuneScape’s systems,
+
+75
+00:04:43.080 --> 00:04:45.860
+<v Maya>and it’s urging players to change their passwords now.
+
+76
+00:04:46.250 --> 00:04:51.020
+<v Alex>That led to RuneScape and Old School RuneScape going offline Saturday,
+
+77
+00:04:51.020 --> 00:04:53.950
+<v Alex>after Jagex spotted access it hadn’t authorized.
+
+78
+00:04:54.590 --> 00:04:59.680
+<v Maya>And players’ email addresses were exposed by the millions; hashed passwords and
+
+79
+00:04:59.680 --> 00:05:02.260
+<v Maya>authenticator information may have been reached too.
+
+80
+00:05:02.820 --> 00:05:08.300
+<v Alex>To manage sign-ins, Jagex switched off app-based authenticators for now,
+
+81
+00:05:08.300 --> 00:05:10.940
+<v Alex>so players have to use email authentication.
+
+82
+00:05:11.390 --> 00:05:15.980
+<v Maya>And Jagex says it’ll share more later this week about making good for the lost time.
+
+83
+00:05:16.500 --> 00:05:21.160
+<v Alex>Still unanswered is whether Jagex can say what authenticator information was
+
+84
+00:05:21.160 --> 00:05:21.740
+<v Alex>accessed.
+
+85
+00:05:22.340 --> 00:05:27.220
+<v Maya>Millions of exposed email addresses put that many players on the receiving end of
+
+86
+00:05:27.220 --> 00:05:31.040
+<v Maya>the risk, while Jagex says payment details weren’t exposed.
+
+87
+00:05:31.570 --> 00:05:37.640
+<v Alex>Jagex’s account of what was accessed and its plans for making good on lost time are
+
+88
+00:05:37.640 --> 00:05:39.100
+<v Alex>the pieces still to come.
+
+89
+00:05:40.650 --> 00:05:46.220
+<v Alex>The Verge reports Archive of Our Own was offline for 17 days last month,
+
+90
+00:05:46.220 --> 00:05:49.240
+<v Alex>and its fanfiction community was thrown into chaos.
+
+91
+00:05:50.300 --> 00:05:54.120
+<v Maya>The timing was rough: it started on October 29th,
+
+92
+00:05:54.120 --> 00:05:57.740
+<v Maya>near the end of annual writing challenges, including Kinktober.
+
+93
+00:05:58.210 --> 00:06:04.160
+<v Alex>Then, on October 30th, the Organization for Transformative Works said it had found
+
+94
+00:06:04.160 --> 00:06:07.460
+<v Alex>evidence of a security incident on AO3.
+
+95
+00:06:08.290 --> 00:06:10.520
+<v Maya>Did OTW rule out a database breach?
+
+96
+00:06:11.010 --> 00:06:15.660
+<v Alex>It didn’t give more detail or rule out that its user database was compromised.
+
+97
+00:06:16.410 --> 00:06:22.350
+<v Maya>And that database held users’ email addresses, IP addresses and hashed passwords,
+
+98
+00:06:22.350 --> 00:06:24.520
+<v Maya>though AO3 didn’t collect real names.
+
+99
+00:06:25.040 --> 00:06:28.920
+<v Alex>On the data itself, OTW said nothing had been deleted.
+
+100
+00:06:29.810 --> 00:06:35.440
+<v Maya>Over 18 million works is a remarkable amount of fanfiction to have readers relying
+
+101
+00:06:35.440 --> 00:06:37.230
+<v Maya>on the Internet Archive to reach.
+
+102
+00:06:37.760 --> 00:06:43.380
+<v Alex>What I can't find in the reporting is whether OTW ruled out that AO3’s user
+
+103
+00:06:43.380 --> 00:06:44.780
+<v Alex>database was compromised.
+
+104
+00:06:46.600 --> 00:06:48.380
+<v Maya>This one's from TechCrunch.
+
+105
+00:06:48.380 --> 00:06:50.040
+<v Maya>Uber and Nuro hit Waymo’s turf.
+
+106
+00:06:50.650 --> 00:06:55.240
+<v Alex>And when commercial service gets going, the starting fleet is driverless Lucids,
+
+107
+00:06:55.240 --> 00:06:56.910
+<v Alex>with plans to grow it.
+
+108
+00:06:57.200 --> 00:07:01.480
+<v Maya>That puts more autonomous-vehicle testing and launch activity in San Francisco,
+
+109
+00:07:01.480 --> 00:07:04.300
+<v Maya>already an established center for the work.
+
+110
+00:07:05.150 --> 00:07:07.000
+<v Alex>When are they planning to launch commercially?
+
+111
+00:07:07.440 --> 00:07:08.980
+<v Maya>The launch is planned for next year.
+
+112
+00:07:09.480 --> 00:07:12.180
+<v Alex>And the opening fleet will be a couple dozen vehicles.
+
+113
+00:07:12.850 --> 00:07:17.420
+<v Maya>That many driverless Lucids makes Uber and Nuro’s planned service feel like a
+
+114
+00:07:17.420 --> 00:07:20.220
+<v Maya>measured opening, not proof of a business yet.
+
+115
+00:07:20.600 --> 00:07:25.180
+<v Alex>Nobody has explained who’s paying Uber or Nuro for the driverless Lucids.
+
+116
+00:07:26.030 --> 00:07:30.700
+<v Maya>The thing to watch is how the initial fleet changes when commercial operations
+
+117
+00:07:30.700 --> 00:07:31.160
+<v Maya>launch.
+
+118
+00:07:32.900 --> 00:07:34.060
+<v Maya>Now, Quick Ticks.
+
+119
+00:07:34.060 --> 00:07:35.280
+<v Maya>Two more stories, in brief.
+
+120
+00:07:36.960 --> 00:07:41.840
+<v Alex>The Verge reports Samsung’s testing a way to change a photo’s angle after you’ve
+
+121
+00:07:41.840 --> 00:07:42.320
+<v Alex>taken it.
+
+122
+00:07:42.780 --> 00:07:49.260
+<v Maya>Android Authority found code for Recompose in the One UI 9.5 beta’s Photo Editor
+
+123
+00:07:49.260 --> 00:07:49.560
+<v Maya>app.
+
+124
+00:07:50.110 --> 00:07:53.000
+<v Alex>For Samsung, that’s a hint of a new editing option,
+
+125
+00:07:53.000 --> 00:07:55.460
+<v Alex>but the code doesn’t show how it works.
+
+126
+00:07:57.030 --> 00:08:01.220
+<v Maya>TechCrunch reports Xpanceo is working on smart contact lenses,
+
+127
+00:08:01.220 --> 00:08:06.280
+<v Maya>while Grapheal is developing graphene-based bandages that bring electronics onto
+
+128
+00:08:06.280 --> 00:08:07.300
+<v Maya>the eye and skin.
+
+129
+00:08:07.920 --> 00:08:14.540
+<v Alex>Xpanceo plans to unveil an integrated prototype in early 2027,
+
+130
+00:08:14.540 --> 00:08:19.740
+<v Alex>combining image display, connectivity, wireless power and health monitoring.
+
+131
+00:08:20.240 --> 00:08:22.420
+<v Maya>That’s a lot to fit into a lens,
+
+132
+00:08:22.420 --> 00:08:25.920
+<v Maya>and Xpanceo still has to show the integrated prototype works.
+
+133
+00:08:27.560 --> 00:08:28.660
+<v Alex>That's the news.
+
+134
+00:08:28.660 --> 00:08:29.500
+<v Alex>Time for The Takeaway.
+
+135
+00:08:30.210 --> 00:08:34.550
+<v Maya>The takeaway from the chip-access crackdown is that tighter U.S.
+
+136
+00:08:34.550 --> 00:08:37.840
+<v Maya>rules could widen the AI gap between China and America.
+
+137
+00:08:38.320 --> 00:08:43.320
+<v Alex>I’m less sure, because the rule targets Chinese firms’ access to Nvidia chips in
+
+138
+00:08:43.320 --> 00:08:45.300
+<v Alex>data centers outside China.
+
+139
+00:08:45.780 --> 00:08:49.030
+<v Maya>I think people will underrate the AO3 outage,
+
+140
+00:08:49.030 --> 00:08:53.340
+<v Maya>because seventeen days offline disrupted a community during annual writing
+
+141
+00:08:53.340 --> 00:08:53.960
+<v Maya>challenges.
+
+142
+00:08:54.590 --> 00:08:58.550
+<v Alex>I agree it mattered, but I’d pick the RuneScape breach,
+
+143
+00:08:58.550 --> 00:09:03.920
+<v Alex>since Jagex urged players to change their passwords after unauthorized access.
+
+144
+00:09:04.470 --> 00:09:08.380
+<v Maya>I'll be watching what Congress asks Jensen Huang behind closed doors.
+
+145
+00:09:08.900 --> 00:09:14.260
+<v Alex>I'm keeping an eye on whether Uber and Nuro expand their driverless Lucid testing
+
+146
+00:09:14.260 --> 00:09:15.810
+<v Alex>toward commercial operations.
+
+147
+00:09:17.560 --> 00:09:18.930
+<v Maya>And that's First Tick.
+
+148
+00:09:18.930 --> 00:09:22.300
+<v Maya>Every story we talked about is linked in the show notes.
+
+149
+00:09:22.300 --> 00:09:23.750
+<v Maya>Got a question for us?
+
+150
+00:09:23.750 --> 00:09:25.340
+<v Maya>The link to send it is there too.
+
+151
+00:09:25.920 --> 00:09:27.500
+<v Alex>Next up is First Tick, tomorrow.
+
+152
+00:09:27.500 --> 00:09:33.260
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+153
+00:09:33.260 --> 00:09:35.740
+<v Alex>From Bits and Tickers, I'm Alex.
+
+154
+00:09:35.740 --> 00:09:36.800
+<v Alex>Keep building.
+
+155
+00:09:36.830 --> 00:09:37.320
+<v Maya>I'm Maya.
+
+156
+00:09:37.320 --> 00:09:38.360
+<v Maya>And keep counting.
