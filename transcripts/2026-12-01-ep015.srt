@@ -1,0 +1,739 @@
+1
+00:00:00,010 --> 00:00:04,100
+Maya: Anthropic delayed pretraining its next AI model by six weeks,
+
+2
+00:00:04,100 --> 00:00:09,170
+Maya: pushing it from November to January, according to Ars Technica and TechCrunch.
+
+3
+00:00:09,170 --> 00:00:11,750
+Maya: That, and nine more stories, on First Tick.
+
+4
+00:00:21,226 --> 00:00:22,790
+Alex: This is Bits and Tickers.
+
+5
+00:00:22,790 --> 00:00:24,770
+Alex: What got built, and what it's worth.
+
+6
+00:00:24,770 --> 00:00:25,220
+Alex: I'm Alex.
+
+7
+00:00:25,830 --> 00:00:27,090
+Maya: And I'm Maya.
+
+8
+00:00:27,090 --> 00:00:31,200
+Maya: It's Tuesday, December 1st, and this is First Tick: the day's tech,
+
+9
+00:00:31,200 --> 00:00:35,550
+Maya: AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:35,550 --> 00:00:37,870
+Maya: Everything we talk about is linked in the show notes.
+
+11
+00:00:38,340 --> 00:00:39,870
+Alex: On today's show.
+
+12
+00:00:39,870 --> 00:00:42,690
+Alex: Anthropic pushes back its next training run.
+
+13
+00:00:42,690 --> 00:00:43,630
+Alex: U.S.
+
+14
+00:00:43,630 --> 00:00:47,830
+Alex: warns new Chinese rules pose 'heightened risks' for businesses.
+
+15
+00:00:47,830 --> 00:00:51,650
+Alex: China puts robotics hardware exports under controls.
+
+16
+00:00:51,650 --> 00:00:54,270
+Alex: Nvidia adds checks on chip use.
+
+17
+00:00:54,270 --> 00:00:57,230
+Alex: And Jensen Huang faces Congress this week.
+
+18
+00:00:57,230 --> 00:00:58,410
+Alex: Plus five more.
+
+19
+00:00:58,410 --> 00:00:59,200
+Alex: Let's get into it.
+
+20
+00:01:00,790 --> 00:01:02,330
+Maya: Time for The Ticker.
+
+21
+00:01:02,330 --> 00:01:10,260
+Maya: At Monday's close, the S&P 500 finished at 7,345, up 0.6 percent.
+
+22
+00:01:10,260 --> 00:01:15,810
+Maya: The Nasdaq Composite was up 1.4 percent and the Dow was up 0.1 percent.
+
+23
+00:01:16,220 --> 00:01:20,810
+Alex: And in big tech, Alphabet had the best day, up 7.3 percent,
+
+24
+00:01:20,810 --> 00:01:24,820
+Alex: while Apple was at the other end, down 1.3 percent.
+
+25
+00:01:24,820 --> 00:01:26,450
+Alex: That's a snapshot, not advice.
+
+26
+00:01:27,120 --> 00:01:32,530
+Maya: And from the companies in today's stories: Nvidia closed up 1.4 percent,
+
+27
+00:01:32,530 --> 00:01:38,160
+Maya: Microsoft closed down 1.1 percent and Amazon closed up 1.8 percent.
+
+28
+00:01:39,670 --> 00:01:44,970
+Alex: Ars Technica and TechCrunch report Anthropic has pushed pretraining its next model
+
+29
+00:01:44,970 --> 00:01:48,110
+Alex: back six weeks, from November to January.
+
+30
+00:01:49,050 --> 00:01:54,050
+Maya: Dario Amodei said the delay wasn’t triggered by a specific safety or security
+
+31
+00:01:54,050 --> 00:01:54,510
+Maya: incident.
+
+32
+00:01:55,000 --> 00:01:59,270
+Alex: He said the company needed more time to protect its model weights and improve
+
+33
+00:01:59,270 --> 00:01:59,850
+Alex: alignment.
+
+34
+00:02:00,200 --> 00:02:01,670
+Maya: What’s the plan for vulnerabilities?
+
+35
+00:02:02,410 --> 00:02:06,590
+Alex: Anthropic plans to find and fix weaknesses in its internal systems.
+
+36
+00:02:07,120 --> 00:02:11,210
+Maya: And it plans to swap third-party dependencies for software built in-house.
+
+37
+00:02:11,810 --> 00:02:16,910
+Alex: The company will also create tightly restricted computing clusters to train and run
+
+38
+00:02:16,910 --> 00:02:17,830
+Alex: sensitive models.
+
+39
+00:02:18,450 --> 00:02:23,370
+Maya: Alongside that, it plans to clean up reinforcement-learning environments and
+
+40
+00:02:23,370 --> 00:02:25,650
+Maya: pretraining data to improve alignment.
+
+41
+00:02:26,150 --> 00:02:30,610
+Alex: And smaller-scale internal research and development is still going ahead,
+
+42
+00:02:30,610 --> 00:02:31,370
+Alex: Amodei said.
+
+43
+00:02:31,780 --> 00:02:36,260
+Maya: More than 100 additional employees—that’s a lot of people moved onto this work.
+
+44
+00:02:36,710 --> 00:02:41,750
+Alex: What nobody has said is how Anthropic will judge whether its alignment has improved.
+
+45
+00:02:42,310 --> 00:02:45,790
+Maya: I’d look for what Anthropic says about the quality of that alignment.
+
+46
+00:02:46,350 --> 00:02:51,090
+Alex: The alignment claim doesn’t convince me yet; the reports give no measure of the
+
+47
+00:02:51,090 --> 00:02:51,690
+Alex: improvement.
+
+48
+00:02:53,630 --> 00:02:58,030
+Maya: CNBC reports the Trump administration warned U.S.
+
+49
+00:02:58,030 --> 00:03:01,870
+Maya: companies that new Chinese rules bring “heightened risks” for businesses.
+
+50
+00:03:02,410 --> 00:03:04,510
+Alex: And a joint U.S.
+
+51
+00:03:04,510 --> 00:03:09,350
+Alex: advisory says six new State Council decrees have made China’s business environment
+
+52
+00:03:09,350 --> 00:03:09,850
+Alex: worse.
+
+53
+00:03:10,840 --> 00:03:16,080
+Maya: The advisory says the decrees could penalize firms for following U.S.
+
+54
+00:03:16,080 --> 00:03:19,330
+Maya: laws, get in the way of diversifying supply chains,
+
+55
+00:03:19,330 --> 00:03:22,150
+Maya: and limit technology and capital transfers.
+
+56
+00:03:22,670 --> 00:03:25,230
+Alex: What could firms face for following U.S.
+
+57
+00:03:25,230 --> 00:03:25,510
+Alex: sanctions?
+
+58
+00:03:26,150 --> 00:03:29,650
+Maya: Retaliation, the advisory says, for U.S.
+
+59
+00:03:29,650 --> 00:03:32,310
+Maya: firms complying with sanctions and export controls.
+
+60
+00:03:32,730 --> 00:03:37,250
+Alex: There’s also a decree that could weaken intellectual property protections for
+
+61
+00:03:37,250 --> 00:03:38,600
+Alex: semiconductor designs.
+
+62
+00:03:39,200 --> 00:03:43,890
+Maya: And China started issuing the decrees shortly before Trump’s May visit to Xi in
+
+63
+00:03:43,890 --> 00:03:44,270
+Maya: Beijing.
+
+64
+00:03:45,210 --> 00:03:48,170
+Alex: The reports leave out which companies, if any,
+
+65
+00:03:48,170 --> 00:03:50,690
+Alex: face the clearest exposure to these decrees.
+
+66
+00:03:51,020 --> 00:03:57,170
+Maya: China’s 2025 rare-earth export controls are the example here; that’s a pretty
+
+67
+00:03:57,170 --> 00:03:58,870
+Maya: concrete supply-chain risk.
+
+68
+00:03:59,450 --> 00:04:01,930
+Alex: For companies with China exposure,
+
+69
+00:04:01,930 --> 00:04:06,590
+Alex: the unresolved issue is what these decrees mean for supply-chain dependencies.
+
+70
+00:04:08,410 --> 00:04:14,450
+Alex: Ars Technica reports China has announced export restrictions that may block US
+
+71
+00:04:14,450 --> 00:04:16,130
+Alex: access to robotics hardware.
+
+72
+00:04:16,580 --> 00:04:20,850
+Maya: Those controls reach across robots and the related hardware and software
+
+73
+00:04:20,850 --> 00:04:21,510
+Maya: technologies.
+
+74
+00:04:22,210 --> 00:04:26,590
+Alex: China’s Ministry of Commerce says the restrictions are for national security
+
+75
+00:04:26,590 --> 00:04:27,170
+Alex: interests.
+
+76
+00:04:27,750 --> 00:04:29,070
+Maya: What kind of robots are covered?
+
+77
+00:04:29,380 --> 00:04:35,170
+Alex: That includes certain legged and wheeled robots weighing over 143 pounds without
+
+78
+00:04:35,170 --> 00:04:35,730
+Alex: the battery.
+
+79
+00:04:36,130 --> 00:04:40,880
+Maya: And the rules also reach robots with specified communication capabilities,
+
+80
+00:04:40,880 --> 00:04:43,450
+Maya: or that can work in extreme heat or cold.
+
+81
+00:04:43,890 --> 00:04:48,730
+Alex: Beyond that, they cover certain speed, range, jumping and climbing capabilities.
+
+82
+00:04:49,350 --> 00:04:52,450
+Maya: Integrated joints are a striking part of this,
+
+83
+00:04:52,450 --> 00:04:55,150
+Maya: because they’re used to move robotic arms and legs.
+
+84
+00:04:55,660 --> 00:05:00,630
+Alex: Still unanswered is which US companies rely on covered robotics hardware or
+
+85
+00:05:00,630 --> 00:05:01,150
+Alex: software.
+
+86
+00:05:01,770 --> 00:05:06,330
+Maya: China’s restrictions are due to take effect by year’s end; that’s the next thing to
+
+87
+00:05:06,330 --> 00:05:06,820
+Maya: watch.
+
+88
+00:05:08,340 --> 00:05:11,470
+Maya: TechCrunch reports Nvidia is tightening chip controls,
+
+89
+00:05:11,470 --> 00:05:14,210
+Maya: with new hires and tracking requirements.
+
+90
+00:05:14,680 --> 00:05:16,850
+Alex: And for non-U.S.
+
+91
+00:05:16,850 --> 00:05:21,950
+Alex: neocloud customers, Nvidia will require Fleet Intelligence to track and verify the
+
+92
+00:05:21,950 --> 00:05:22,230
+Alex: chips.
+
+93
+00:05:22,780 --> 00:05:26,770
+Maya: That tool can provide real-time integrity and attestation data,
+
+94
+00:05:26,770 --> 00:05:29,070
+Maya: which could help confirm GPU locations.
+
+95
+00:05:29,920 --> 00:05:32,630
+Alex: But does Fleet Intelligence send that data to Nvidia?
+
+96
+00:05:33,120 --> 00:05:36,310
+Maya: No: it doesn’t send data directly to Nvidia,
+
+97
+00:05:36,310 --> 00:05:39,510
+Maya: and it can’t independently identify smuggled inventory.
+
+98
+00:05:40,570 --> 00:05:45,870
+Alex: Alongside that, Nvidia is creating chief compliance officer and chief security
+
+99
+00:05:45,870 --> 00:05:51,470
+Alex: officer roles, plus a vice president of global intelligence and national security.
+
+100
+00:05:51,870 --> 00:05:56,600
+Maya: And it’s asking neocloud clients to assure it that the chips won’t go in restricted
+
+101
+00:05:56,600 --> 00:06:00,150
+Maya: areas or be used remotely by restricted businesses.
+
+102
+00:06:00,911 --> 00:06:06,370
+Alex: What I can't find in the reporting is what Nvidia would do if a neocloud client’s
+
+103
+00:06:06,370 --> 00:06:08,090
+Alex: assurances don’t hold up.
+
+104
+00:06:08,520 --> 00:06:14,670
+Maya: CNBC reports Fleet Intelligence is already used on at least 100,000 data center
+
+105
+00:06:14,670 --> 00:06:20,450
+Maya: GPUs; that’s a lot of chips for a tool that can’t identify smuggled inventory on
+
+106
+00:06:20,450 --> 00:06:20,890
+Maya: its own.
+
+107
+00:06:21,390 --> 00:06:26,570
+Alex: Nvidia’s work with Congress and the Administration is the next thing to watch: the
+
+108
+00:06:26,570 --> 00:06:28,910
+Alex: facts don’t say what that effort will produce.
+
+109
+00:06:30,690 --> 00:06:34,570
+Alex: CNBC reports Jensen Huang faces Congress this week.
+
+110
+00:06:35,030 --> 00:06:39,970
+Maya: He’s set to meet behind closed doors Tuesday with Republicans and Democrats from
+
+111
+00:06:39,970 --> 00:06:40,890
+Maya: two House committees.
+
+112
+00:06:41,630 --> 00:06:46,250
+Alex: Then on Thursday, he’s due to testify publicly before the Senate Banking Committee.
+
+113
+00:06:46,990 --> 00:06:48,270
+Maya: Who was left out of the interviews?
+
+114
+00:06:48,810 --> 00:06:49,200
+Alex: Rep.
+
+115
+00:06:49,200 --> 00:06:53,330
+Alex: Jim Himes said the House Intelligence Committee was shut out of this week’s
+
+116
+00:06:53,330 --> 00:06:57,930
+Alex: transcribed interviews with Huang and Nvidia general counsel Tim Teter.
+
+117
+00:06:58,770 --> 00:07:03,530
+Maya: And a GOP committee spokesperson said Chairman Rick Crawford won’t be there,
+
+118
+00:07:03,530 --> 00:07:08,090
+Maya: leaving the House Foreign Affairs Committee and House Select Committee on China to
+
+119
+00:07:08,090 --> 00:07:08,870
+Maya: lead the interviews.
+
+120
+00:07:09,470 --> 00:07:14,570
+Alex: From there, Himes said Nvidia’s advanced chips ended up in China,
+
+121
+00:07:14,570 --> 00:07:18,450
+Alex: raising questions about possible evasion of export controls.
+
+122
+00:07:19,510 --> 00:07:23,730
+Maya: Himes says the House Intelligence Committee will keep pursuing these issues next
+
+123
+00:07:23,730 --> 00:07:27,590
+Maya: year and beyond; that’s the part still hanging over Nvidia.
+
+124
+00:07:29,510 --> 00:07:35,730
+Maya: CNBC reports Amazon has unveiled AI-powered apps for word processing, spreadsheets,
+
+125
+00:07:35,730 --> 00:07:39,870
+Maya: and presentations, aiming to challenge Microsoft and Google.
+
+126
+00:07:40,330 --> 00:07:46,390
+Alex: The apps are Quick Docs, Quick Sheets, and Quick Slides, all part of AWS Quick,
+
+127
+00:07:46,390 --> 00:07:48,770
+Alex: Amazon’s AI workspace for businesses.
+
+128
+00:07:49,480 --> 00:07:53,450
+Maya: And Amazon says they’re built for people and AI agents to work together,
+
+129
+00:07:53,450 --> 00:07:56,900
+Maya: with agents able to edit files and update data.
+
+130
+00:07:57,530 --> 00:07:59,810
+Alex: And where can employees see the agents working?
+
+131
+00:08:00,070 --> 00:08:04,710
+Maya: Quick has a visible cursor, so employees can see where AI agents are working.
+
+132
+00:08:05,410 --> 00:08:11,450
+Alex: On file compatibility, Swami Sivasubramanian told CNBC users will be able to bring
+
+133
+00:08:11,450 --> 00:08:15,780
+Alex: in Microsoft Word, Excel, and PowerPoint files,
+
+134
+00:08:15,780 --> 00:08:17,970
+Alex: then export them in Microsoft formats.
+
+135
+00:08:18,720 --> 00:08:23,970
+Maya: As for access after preview, The Verge reports Amazon hasn’t confirmed whether the
+
+136
+00:08:23,970 --> 00:08:26,450
+Maya: apps will be limited to AWS customers.
+
+137
+00:08:28,190 --> 00:08:29,450
+Maya: Now, Quick Ticks.
+
+138
+00:08:29,450 --> 00:08:30,710
+Maya: Four more stories, in brief.
+
+139
+00:08:32,390 --> 00:08:36,590
+Alex: TechCrunch reports Allstate’s outage has entered its second week,
+
+140
+00:08:36,590 --> 00:08:38,630
+Alex: though some systems are back online.
+
+141
+00:08:39,270 --> 00:08:41,860
+Maya: On Monday, customers could log in,
+
+142
+00:08:41,860 --> 00:08:46,550
+Maya: but employees still reported problems with internal systems, including E-agent.
+
+143
+00:08:47,133 --> 00:08:51,810
+Alex: That brings some access back, but Allstate still hasn’t explained the cause or
+
+144
+00:08:51,810 --> 00:08:54,210
+Alex: disclosed a cyberattack to the SEC.
+
+145
+00:08:56,080 --> 00:09:00,910
+Maya: TechCrunch reports Apple’s struck deals with news publishers to give Siri fresher
+
+146
+00:09:00,910 --> 00:09:01,410
+Maya: answers.
+
+147
+00:09:01,840 --> 00:09:05,230
+Alex: Siri can use licensed past and real-time reporting,
+
+148
+00:09:05,230 --> 00:09:07,790
+Alex: with links to the sources in its responses.
+
+149
+00:09:08,530 --> 00:09:11,050
+Maya: Apple gets fresher material for Siri,
+
+150
+00:09:11,050 --> 00:09:13,950
+Maya: but the undisclosed deal terms leave the cost unclear.
+
+151
+00:09:15,610 --> 00:09:21,160
+Alex: MIT Technology Review reports that Levent Alpöge used Anthropic’s Claude to help
+
+152
+00:09:21,160 --> 00:09:26,210
+Alex: crack the Riemann hypothesis, perhaps math’s most famous unsolved problem.
+
+153
+00:09:26,670 --> 00:09:31,990
+Maya: Cambridge mathematician and Fields Medal winner Timothy Gowers called it “an
+
+154
+00:09:31,990 --> 00:09:34,450
+Maya: amazing moment in the history of mathematics.”
+
+155
+00:09:35,170 --> 00:09:38,800
+Alex: Claude’s role could change what mathematicians can do,
+
+156
+00:09:38,800 --> 00:09:41,990
+Alex: but these facts don’t tell us how far that help goes.
+
+157
+00:09:43,580 --> 00:09:49,090
+Maya: TechCrunch reports OpenAI’s latest model identified the likely artist behind an
+
+158
+00:09:49,090 --> 00:09:51,790
+Maya: anonymous sketchbook as the Vicomte de Chabot.
+
+159
+00:09:52,220 --> 00:09:56,650
+Alex: It found a footnote pointing to de Chabot’s journals; Humphries checked them
+
+160
+00:09:56,650 --> 00:09:59,430
+Alex: against a diary entry describing one sketch.
+
+161
+00:10:00,150 --> 00:10:04,160
+Maya: OpenAI’s model can point historians toward a discovery,
+
+162
+00:10:04,160 --> 00:10:06,580
+Maya: but the finding still depended on a human check.
+
+163
+00:10:08,250 --> 00:10:09,330
+Alex: That's the news.
+
+164
+00:10:09,330 --> 00:10:10,370
+Alex: Time for The Takeaway.
+
+165
+00:10:10,770 --> 00:10:15,130
+Maya: The Nvidia chip-control story shows that access now comes with tracking
+
+166
+00:10:15,130 --> 00:10:15,750
+Maya: requirements.
+
+167
+00:10:16,390 --> 00:10:18,350
+Alex: I see it as a verification problem,
+
+168
+00:10:18,350 --> 00:10:21,790
+Alex: since Fleet Intelligence has to track and verify chips.
+
+169
+00:10:22,470 --> 00:10:24,430
+Maya: People may underrate the Allstate outage,
+
+170
+00:10:24,430 --> 00:10:28,530
+Maya: because consumer logins work while internal systems still fail.
+
+171
+00:10:29,050 --> 00:10:34,177
+Alex: I agree it matters, but I’d pick Anthropic’s delay: its next model’s pretraining
+
+172
+00:10:34,177 --> 00:10:35,350
+Alex: moved to January.
+
+173
+00:10:36,280 --> 00:10:39,450
+Maya: I'll be watching whether Allstate’s E-agent comes back online.
+
+174
+00:10:40,090 --> 00:10:44,810
+Alex: I'm keeping an eye on what Nvidia’s Fleet Intelligence verifies for neocloud
+
+175
+00:10:44,810 --> 00:10:45,430
+Alex: customers.
+
+176
+00:10:47,180 --> 00:10:48,530
+Maya: And that's First Tick.
+
+177
+00:10:48,530 --> 00:10:51,870
+Maya: Every story we talked about is linked in the show notes.
+
+178
+00:10:51,870 --> 00:10:53,300
+Maya: Got a question for us?
+
+179
+00:10:53,300 --> 00:10:54,850
+Maya: The link to send it is there too.
+
+180
+00:10:55,370 --> 00:10:57,550
+Alex: Next up is First Tick, tomorrow.
+
+181
+00:10:57,550 --> 00:11:02,670
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+182
+00:11:02,670 --> 00:11:05,630
+Alex: From Bits and Tickers, I'm Alex.
+
+183
+00:11:05,630 --> 00:11:06,210
+Alex: Keep building.
+
+184
+00:11:06,370 --> 00:11:07,010
+Maya: I'm Maya.
+
+185
+00:11:07,010 --> 00:11:07,710
+Maya: And keep counting.
