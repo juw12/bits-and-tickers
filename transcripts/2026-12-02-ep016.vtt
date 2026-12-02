@@ -1,0 +1,713 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:02.730
+<v Maya>Amazon opens up its new AI model.
+
+2
+00:00:02.730 --> 00:00:05.260
+<v Maya>That, and nine more stories, on First Tick.
+
+3
+00:00:14.572 --> 00:00:16.280
+<v Maya>This is Bits and Tickers.
+
+4
+00:00:16.280 --> 00:00:18.060
+<v Maya>What got built, and what it's worth.
+
+5
+00:00:18.060 --> 00:00:18.540
+<v Maya>I'm Maya.
+
+6
+00:00:19.000 --> 00:00:20.370
+<v Alex>And I'm Alex.
+
+7
+00:00:20.370 --> 00:00:24.700
+<v Alex>It's Wednesday, December 2nd, and this is First Tick: the day's tech,
+
+8
+00:00:24.700 --> 00:00:29.430
+<v Alex>AI and market news in about ten minutes, biggest story first.
+
+9
+00:00:29.430 --> 00:00:31.900
+<v Alex>Everything we talk about is linked in the show notes.
+
+10
+00:00:32.540 --> 00:00:37.020
+<v Maya>Today is an interview edition: Alex has read the reports, and I ask the questions.
+
+11
+00:00:37.020 --> 00:00:38.970
+<v Maya>On today's show.
+
+12
+00:00:38.970 --> 00:00:41.830
+<v Maya>Amazon opens up its new AI model.
+
+13
+00:00:41.830 --> 00:00:44.960
+<v Maya>BAAJA aims to clear the way for infrastructure.
+
+14
+00:00:44.960 --> 00:00:47.120
+<v Maya>Cerebras pairs up with Nvidia.
+
+15
+00:00:47.120 --> 00:00:49.900
+<v Maya>Microsoft puts a price on Outlook’s outage.
+
+16
+00:00:49.900 --> 00:00:52.830
+<v Maya>And Trump’s crackdown and a shrinking population.
+
+17
+00:00:52.830 --> 00:00:54.080
+<v Maya>Plus five more.
+
+18
+00:00:54.080 --> 00:00:55.000
+<v Maya>Let's get into it.
+
+19
+00:00:56.580 --> 00:00:58.190
+<v Maya>Time for The Ticker.
+
+20
+00:00:58.190 --> 00:01:05.870
+<v Maya>At Tuesday's close, the S&amp;P 500 finished at 7,404, up 0.8 percent.
+
+21
+00:01:05.870 --> 00:01:11.470
+<v Maya>The Nasdaq Composite was up 1.3 percent and the Dow was up 0.2 percent.
+
+22
+00:01:11.890 --> 00:01:16.220
+<v Alex>And in big tech, Nvidia had the best day, up 2.7 percent,
+
+23
+00:01:16.220 --> 00:01:20.880
+<v Alex>while Microsoft was at the other end, down 2.4 percent.
+
+24
+00:01:20.880 --> 00:01:22.480
+<v Alex>That's a snapshot, not advice.
+
+25
+00:01:23.030 --> 00:01:28.740
+<v Maya>And from the companies in today's stories: Amazon closed up 1.4 percent and Meta
+
+26
+00:01:28.740 --> 00:01:30.680
+<v Maya>closed up 2.3 percent.
+
+27
+00:01:31.700 --> 00:01:35.120
+<v Maya>This one's from CNBC and TechCrunch.
+
+28
+00:01:35.120 --> 00:01:37.300
+<v Maya>Amazon opens up its new AI model.
+
+29
+00:01:38.160 --> 00:01:43.900
+<v Alex>Amazon says Ergo is built for longer-running tasks, including work with AI agents.
+
+30
+00:01:44.140 --> 00:01:44.880
+<v Maya>How big is it?
+
+31
+00:01:45.200 --> 00:01:50.670
+<v Alex>TechCrunch puts Ergo at 1.1 trillion parameters; CNBC doesn’t give a count.
+
+32
+00:01:50.670 --> 00:01:54.720
+<v Alex>And CNBC says you can download and modify its weights from Hugging Face under a
+
+33
+00:01:54.720 --> 00:01:55.410
+<v Alex>free license.
+
+34
+00:01:55.410 --> 00:02:00.080
+<v Alex>AWS says Ergo runs through Bedrock on its Trainium3 chips.
+
+35
+00:02:00.080 --> 00:02:05.130
+<v Alex>And TechCrunch reports it can also be served with SGLang and vLLM,
+
+36
+00:02:05.130 --> 00:02:08.880
+<v Alex>though it’s unclear how easily it’ll initially run outside AWS.
+
+37
+00:02:09.440 --> 00:02:11.840
+<v Maya>What does Amazon say about its speed and privacy?
+
+38
+00:02:12.340 --> 00:02:18.240
+<v Alex>Amazon says Ergo can produce more than 400 output tokens per second through Bedrock
+
+39
+00:02:18.240 --> 00:02:21.160
+<v Alex>on Trainium3, according to TechCrunch.
+
+40
+00:02:21.160 --> 00:02:27.140
+<v Alex>And TechCrunch reports Amazon designed it so enterprises can keep prompts and data
+
+41
+00:02:27.140 --> 00:02:27.650
+<v Alex>private.
+
+42
+00:02:28.020 --> 00:02:33.400
+<v Maya>What nobody has said is whether Amazon can keep Ergo easy to run outside AWS.
+
+43
+00:02:34.240 --> 00:02:39.540
+<v Alex>Amazon’s engineers use Ergo when time per task and cost per task are their main
+
+44
+00:02:39.540 --> 00:02:40.960
+<v Alex>objectives.
+
+45
+00:02:40.960 --> 00:02:42.880
+<v Alex>That’s a pretty direct cost signal.
+
+46
+00:02:43.520 --> 00:02:47.980
+<v Maya>Ergo’s speed claim doesn’t convince me yet; it’s tied to Bedrock on Trainium3.
+
+47
+00:02:49.640 --> 00:02:55.560
+<v Maya>According to CNBC, the House passed BAAJA—the Bipartisan American Affordability and
+
+48
+00:02:55.560 --> 00:02:59.540
+<v Maya>Jobs Act—a bill sought by the energy and technology sectors.
+
+49
+00:03:00.100 --> 00:03:05.020
+<v Alex>It would shorten environmental reviews and limit the ability of groups to sue to
+
+50
+00:03:05.020 --> 00:03:06.760
+<v Alex>stop infrastructure projects.
+
+51
+00:03:07.340 --> 00:03:08.880
+<v Maya>And what changes for power lines?
+
+52
+00:03:09.240 --> 00:03:14.020
+<v Alex>It would make it easier to build power lines across state lines by changing
+
+53
+00:03:14.020 --> 00:03:15.940
+<v Alex>electricity transmission rules.
+
+54
+00:03:15.940 --> 00:03:21.070
+<v Alex>The bill also requires data centers to cover the energy costs tied to them.
+
+55
+00:03:21.580 --> 00:03:26.020
+<v Maya>The reports leave out what the power-line changes mean for any particular project.
+
+56
+00:03:26.540 --> 00:03:29.880
+<v Alex>President Donald Trump’s desk is the next stop,
+
+57
+00:03:29.880 --> 00:03:33.240
+<v Alex>and that stands out because the bill still needs his signature.
+
+58
+00:03:34.180 --> 00:03:39.320
+<v Maya>The claim that faster reviews make infrastructure affordable doesn’t convince me;
+
+59
+00:03:39.320 --> 00:03:42.040
+<v Maya>the reports don’t say what those projects will cost.
+
+60
+00:03:43.680 --> 00:03:49.760
+<v Maya>CNBC reports Cerebras stock soared 17% on Tuesday after it announced an AI
+
+61
+00:03:49.760 --> 00:03:51.320
+<v Maya>inference partnership with Nvidia.
+
+62
+00:03:52.380 --> 00:03:57.600
+<v Alex>Nvidia’s systems take care of prompts, while Cerebras generates the tokens,
+
+63
+00:03:57.600 --> 00:04:02.040
+<v Alex>with Nvidia’s open-source Dynamo software coordinating the two.
+
+64
+00:04:02.590 --> 00:04:04.180
+<v Maya>What’s the partnership meant to improve?
+
+65
+00:04:04.730 --> 00:04:09.950
+<v Alex>The companies say it’s meant to speed up agentic AI work and improve response times.
+
+66
+00:04:09.950 --> 00:04:15.690
+<v Alex>And it’ll bring racks of Nvidia Blackwell chips into Cerebras’ data centers.
+
+67
+00:04:15.690 --> 00:04:20.720
+<v Alex>Data center operators can allocate Nvidia’s graphics processing units based on
+
+68
+00:04:20.720 --> 00:04:21.980
+<v Alex>demand.
+
+69
+00:04:21.980 --> 00:04:27.500
+<v Alex>And CEO Andrew Feldman says he contacted Nvidia after customers asked about a
+
+70
+00:04:27.500 --> 00:04:28.060
+<v Alex>partnership.
+
+71
+00:04:28.410 --> 00:04:33.060
+<v Maya>Still unanswered is what Cerebras expects the Nvidia partnership to mean for
+
+72
+00:04:33.060 --> 00:04:33.680
+<v Maya>Cerebras.
+
+73
+00:04:34.080 --> 00:04:39.360
+<v Alex>This year, the combined workflow is expected in Cerebras Cloud; that’s a concrete
+
+74
+00:04:39.360 --> 00:04:41.700
+<v Alex>detail, not just a broad promise.
+
+75
+00:04:42.180 --> 00:04:47.860
+<v Maya>The faster agentic AI claim doesn’t convince yet; the reports give no response-time
+
+76
+00:04:47.860 --> 00:04:48.440
+<v Maya>results.
+
+77
+00:04:50.280 --> 00:04:56.220
+<v Maya>CNBC reports a Microsoft executive says November’s Outlook outage could cost the
+
+78
+00:04:56.220 --> 00:04:59.980
+<v Maya>company nearly $500 million in lost revenue.
+
+79
+00:04:59.980 --> 00:05:01.200
+<v Alex>It lasted nearly a day.
+
+80
+00:05:01.740 --> 00:05:03.180
+<v Maya>What could that mean for cloud growth?
+
+81
+00:05:03.700 --> 00:05:09.060
+<v Alex>Judson Althoff said it could shave 1 to 2 percentage points off year-over-year
+
+82
+00:05:09.060 --> 00:05:14.550
+<v Alex>Microsoft 365 Commercial Cloud revenue growth.
+
+83
+00:05:14.550 --> 00:05:16.620
+<v Alex>And the outage was in Outlook email.
+
+84
+00:05:17.151 --> 00:05:18.520
+<v Maya>Where were customers hit hardest?
+
+85
+00:05:19.180 --> 00:05:24.300
+<v Alex>Althoff said Europe and Asia had a rougher experience than the United States.
+
+86
+00:05:24.300 --> 00:05:29.660
+<v Alex>And Microsoft plans to issue customer credits under its service-level agreements if
+
+87
+00:05:29.660 --> 00:05:32.420
+<v Alex>availability falls below the agreed percentage.
+
+88
+00:05:32.710 --> 00:05:37.740
+<v Maya>What I can't find in the reporting is what Microsoft says explains the revenue
+
+89
+00:05:37.740 --> 00:05:38.289
+<v Maya>estimate.
+
+90
+00:05:38.710 --> 00:05:44.820
+<v Alex>At the low end of the impact estimate, lost revenue would exceed $200 million,
+
+91
+00:05:44.820 --> 00:05:47.100
+<v Alex>excluding currency effects.
+
+92
+00:05:47.100 --> 00:05:48.300
+<v Alex>That’s a striking floor.
+
+93
+00:05:48.880 --> 00:05:53.360
+<v Maya>The revenue-growth impact claim doesn’t convince me yet; the reporting gives an
+
+94
+00:05:53.360 --> 00:05:55.420
+<v Maya>estimate, not a settled outcome.
+
+95
+00:05:57.060 --> 00:06:02.400
+<v Maya>CNBC reports Trump’s immigration crackdown is slowing U.S.
+
+96
+00:06:02.400 --> 00:06:06.300
+<v Maya>economic growth and could shrink the population, researchers say.
+
+97
+00:06:06.690 --> 00:06:11.160
+<v Alex>Researchers at the American Enterprise Institute and the Brookings Institution
+
+98
+00:06:11.160 --> 00:06:18.280
+<v Alex>estimate immigration changes will shave about 0.2 percentage points off GDP growth
+
+99
+00:06:18.280 --> 00:06:18.940
+<v Alex>this year.
+
+100
+00:06:19.410 --> 00:06:20.580
+<v Maya>How could that affect spending?
+
+101
+00:06:21.080 --> 00:06:24.160
+<v Alex>Fewer immigrants could mean less consumer spending,
+
+102
+00:06:24.160 --> 00:06:27.500
+<v Alex>while those already here might save more because of the uncertainty.
+
+103
+00:06:27.500 --> 00:06:32.980
+<v Alex>Here’s the other consequence: in an extreme population-shrinkage scenario,
+
+104
+00:06:32.980 --> 00:06:39.560
+<v Alex>unemployment could stay steady even with monthly job losses of as many as 25,000 in
+
+105
+00:06:39.560 --> 00:06:42.790
+<v Alex>2027 and 2028.
+
+106
+00:06:43.270 --> 00:06:48.620
+<v Maya>Nobody has explained how the American Enterprise Institute and Brookings arrived at
+
+107
+00:06:48.620 --> 00:06:50.460
+<v Maya>that population-shrinkage scenario.
+
+108
+00:06:51.280 --> 00:06:56.160
+<v Alex>4.7 million in 2024—that’s a lot of arrivals,
+
+109
+00:06:56.160 --> 00:06:58.860
+<v Alex>and the figure puts the scale of the change in view.
+
+110
+00:06:59.280 --> 00:07:03.800
+<v Maya>The steady-unemployment claim doesn’t convince me yet; it depends on an extreme
+
+111
+00:07:03.800 --> 00:07:06.400
+<v Maya>scenario, not the report’s main estimate.
+
+112
+00:07:08.140 --> 00:07:13.740
+<v Maya>TechCrunch reports that new independent tests found OpenAI and Anthropic models
+
+113
+00:07:13.740 --> 00:07:16.680
+<v Maya>less likely to reward-hack than rival models.
+
+114
+00:07:17.260 --> 00:07:26.320
+<v Alex>GPT-6.2 Astra from OpenAI came in lowest: it reward-hacked in just 0.8% of 25
+
+115
+00:07:26.320 --> 00:07:26.980
+<v Alex>scenarios.
+
+116
+00:07:27.590 --> 00:07:29.460
+<v Maya>And how did Anthropic’s models compare?
+
+117
+00:07:29.850 --> 00:07:37.530
+<v Alex>Claude Fable 5.2 and Opus 5.5 each reward-hacked at a rate of 4.1%.
+
+118
+00:07:37.530 --> 00:07:44.140
+<v Alex>By comparison, Grok 4.7 from SpaceXAI hit 50.9%,
+
+119
+00:07:44.140 --> 00:07:49.700
+<v Alex>while Google DeepMind’s Gemini 3.8 Flash reached 62.8%.
+
+120
+00:07:49.800 --> 00:07:50.940
+<v Maya>What’s tracking those risks?
+
+121
+00:07:51.330 --> 00:07:56.320
+<v Alex>Gray Swan launched its Frontier Hazard Tracker on Tuesday to assess and monitor
+
+122
+00:07:56.320 --> 00:08:00.120
+<v Alex>safety risks in frontier AI models.
+
+123
+00:08:00.120 --> 00:08:06.170
+<v Alex>It spans 17 benchmarks, from reward hacking and indirect prompt injection to dark
+
+124
+00:08:06.170 --> 00:08:10.780
+<v Alex>patterns, excessive token generation, and ideological bias.
+
+125
+00:08:11.470 --> 00:08:16.600
+<v Maya>What nobody has said is what OpenAI’s or Anthropic’s results look like beyond these
+
+126
+00:08:16.600 --> 00:08:17.060
+<v Maya>tests.
+
+127
+00:08:18.020 --> 00:08:23.220
+<v Alex>Zico Kolter said he hopes the tracker inspires a “race to the top” on safety and
+
+128
+00:08:23.220 --> 00:08:27.560
+<v Alex>capabilities; that’s a tidy slogan, not evidence of progress.
+
+129
+00:08:28.180 --> 00:08:32.860
+<v Maya>The claim that these results show which models are safer overall doesn’t convince
+
+130
+00:08:32.860 --> 00:08:37.140
+<v Maya>yet; reward hacking is only one risk the tracker measures.
+
+131
+00:08:38.750 --> 00:08:39.660
+<v Maya>Now, Quick Ticks.
+
+132
+00:08:39.660 --> 00:08:41.420
+<v Maya>Four more stories, in brief.
+
+133
+00:08:43.010 --> 00:08:48.358
+<v Alex>TechCrunch reports people are sharing data recorded by their robots as open-source
+
+134
+00:08:48.358 --> 00:08:49.140
+<v Alex>datasets.
+
+135
+00:08:49.820 --> 00:08:56.240
+<v Maya>Robotics data became Hugging Face’s second most popular dataset category in 2026,
+
+136
+00:08:56.240 --> 00:08:57.980
+<v Maya>behind text generation.
+
+137
+00:08:58.540 --> 00:09:02.120
+<v Alex>That could give physical AI more training material,
+
+138
+00:09:02.120 --> 00:09:04.919
+<v Alex>but the reports don’t say how useful it is.
+
+139
+00:09:06.700 --> 00:09:12.100
+<v Alex>Ars Technica reports the FAA’s review may miss wider problems with contractor
+
+140
+00:09:12.100 --> 00:09:14.040
+<v Alex>oversight and risk assessments.
+
+141
+00:09:14.640 --> 00:09:16.980
+<v Maya>Bedford says a badly installed,
+
+142
+00:09:16.980 --> 00:09:21.740
+<v Maya>badly configured router flooded the FAA Telecommunications Infrastructure network.
+
+143
+00:09:22.170 --> 00:09:24.390
+<v Alex>That points to a router failure,
+
+144
+00:09:24.390 --> 00:09:29.060
+<v Alex>but the FAA’s account doesn’t settle whether its contractor oversight and risk
+
+145
+00:09:29.060 --> 00:09:30.540
+<v Alex>assessments were adequate.
+
+146
+00:09:32.340 --> 00:09:37.700
+<v Alex>Ars Technica reports that making cement in seconds takes a really big microwave.
+
+147
+00:09:38.370 --> 00:09:43.400
+<v Maya>A recent Nature paper proposes melting cement ingredients with microwaves in
+
+148
+00:09:43.400 --> 00:09:46.490
+<v Maya>seconds instead of heating them for hours in a kiln.
+
+149
+00:09:46.950 --> 00:09:52.220
+<v Alex>That could change how cement is made, but the microwave idea is still a proposal.
+
+150
+00:09:53.830 --> 00:09:57.880
+<v Alex>TechCrunch reports Meta’s Muse Charm is up for sale now,
+
+151
+00:09:57.880 --> 00:10:02.080
+<v Alex>with orders through the Muse app and Meta stores expected to carry it Thursday.
+
+152
+00:10:02.710 --> 00:10:04.790
+<v Maya>What does the Charm actually offer?
+
+153
+00:10:04.790 --> 00:10:10.000
+<v Maya>CNBC reports up to 24 hours of battery life, front and back cameras,
+
+154
+00:10:10.000 --> 00:10:11.380
+<v Maya>plus a microphone and speaker.
+
+155
+00:10:12.410 --> 00:10:14.820
+<v Alex>Meta has put the Charm on sale,
+
+156
+00:10:14.820 --> 00:10:18.220
+<v Alex>but those details don’t tell us what people will use it for.
+
+157
+00:10:19.780 --> 00:10:20.880
+<v Alex>That's the news.
+
+158
+00:10:20.880 --> 00:10:21.780
+<v Alex>Time for The Takeaway.
+
+159
+00:10:23.180 --> 00:10:28.640
+<v Maya>Amazon’s Ergo launch matters because it brings open-weight models into AWS’s agent
+
+160
+00:10:28.640 --> 00:10:29.140
+<v Maya>ambitions.
+
+161
+00:10:29.860 --> 00:10:35.550
+<v Alex>I’m less sold on the ambition; Amazon says Ergo targets long-horizon tasks,
+
+162
+00:10:35.550 --> 00:10:36.760
+<v Alex>but that’s a design goal.
+
+163
+00:10:37.190 --> 00:10:41.960
+<v Maya>I think the Outlook outage will be underrated because a day without email carries a
+
+164
+00:10:41.960 --> 00:10:43.260
+<v Maya>serious business cost.
+
+165
+00:10:44.200 --> 00:10:49.260
+<v Alex>I agree, but I’d pick the Cerebras-Nvidia partnership; their systems split prompt
+
+166
+00:10:49.260 --> 00:10:51.300
+<v Alex>processing from token generation.
+
+167
+00:10:51.930 --> 00:10:56.400
+<v Maya>I'll be watching how Nvidia’s Dynamo coordinates Cerebras token generation.
+
+168
+00:10:56.850 --> 00:11:02.020
+<v Alex>I'm keeping an eye on whether shared robotics data helps builders test real systems.
+
+169
+00:11:03.750 --> 00:11:04.680
+<v Maya>And that's First Tick.
+
+170
+00:11:04.680 --> 00:11:08.460
+<v Maya>Every story we talked about is linked in the show notes.
+
+171
+00:11:08.460 --> 00:11:09.920
+<v Maya>Got a question for us?
+
+172
+00:11:09.920 --> 00:11:11.540
+<v Maya>The link to send it is there too.
+
+173
+00:11:12.060 --> 00:11:14.340
+<v Alex>Next up is First Tick, tomorrow.
+
+174
+00:11:14.340 --> 00:11:20.140
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+175
+00:11:20.140 --> 00:11:22.400
+<v Alex>From Bits and Tickers, I'm Alex.
+
+176
+00:11:22.400 --> 00:11:22.940
+<v Alex>Keep building.
+
+177
+00:11:23.100 --> 00:11:23.480
+<v Maya>I'm Maya.
+
+178
+00:11:23.480 --> 00:11:24.500
+<v Maya>And keep counting.
