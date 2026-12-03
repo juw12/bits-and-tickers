@@ -1,0 +1,677 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:05.640
+<v Maya>SpaceX’s projected chip spending is about $19 billion annually for its planned
+
+2
+00:00:05.640 --> 00:00:07.620
+<v Maya>orbital data centers.
+
+3
+00:00:07.620 --> 00:00:10.350
+<v Maya>That, and nine more stories, on First Tick.
+
+4
+00:00:19.776 --> 00:00:21.400
+<v Alex>This is Bits and Tickers.
+
+5
+00:00:21.400 --> 00:00:23.280
+<v Alex>What got built, and what it's worth.
+
+6
+00:00:23.280 --> 00:00:23.680
+<v Alex>I'm Alex.
+
+7
+00:00:24.320 --> 00:00:25.520
+<v Maya>And I'm Maya.
+
+8
+00:00:25.520 --> 00:00:29.580
+<v Maya>It's Thursday, December 3rd, and this is First Tick: the day's tech,
+
+9
+00:00:29.580 --> 00:00:33.920
+<v Maya>AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:33.920 --> 00:00:36.050
+<v Maya>Everything we talk about is linked in the show notes.
+
+11
+00:00:36.590 --> 00:00:38.340
+<v Alex>On today's show.
+
+12
+00:00:38.340 --> 00:00:40.360
+<v Alex>SpaceX’s orbital chip bill.
+
+13
+00:00:40.360 --> 00:00:43.300
+<v Alex>Salesforce beats, but the forecast misses.
+
+14
+00:00:43.300 --> 00:00:46.950
+<v Alex>Nvidia’s Singapore sales reporting draws questions.
+
+15
+00:00:46.950 --> 00:00:50.780
+<v Alex>Jeff Dean’s $1.2 billion seed round.
+
+16
+00:00:50.780 --> 00:00:54.500
+<v Alex>And Anthropic finds weaknesses without immediate danger.
+
+17
+00:00:54.500 --> 00:00:55.740
+<v Alex>Plus five more.
+
+18
+00:00:55.740 --> 00:00:56.470
+<v Alex>Let's get into it.
+
+19
+00:00:58.080 --> 00:00:59.630
+<v Maya>Time for The Ticker.
+
+20
+00:00:59.630 --> 00:01:06.510
+<v Maya>At Wednesday's close, the S&amp;P 500 finished at 7,401, roughly flat.
+
+21
+00:01:06.510 --> 00:01:12.480
+<v Maya>The Nasdaq Composite was down 0.4 percent and the Dow was up 0.6 percent.
+
+22
+00:01:12.860 --> 00:01:17.160
+<v Alex>And in big tech, Nvidia had the best day, up 2.7 percent,
+
+23
+00:01:17.160 --> 00:01:21.830
+<v Alex>while Microsoft was at the other end, down 2.4 percent.
+
+24
+00:01:21.830 --> 00:01:23.420
+<v Alex>That's a snapshot, not advice.
+
+25
+00:01:25.190 --> 00:01:31.740
+<v Alex>TechCrunch reports SpaceX is projecting about $19 billion a year in chip spending
+
+26
+00:01:31.740 --> 00:01:34.120
+<v Alex>for its planned orbital data centers.
+
+27
+00:01:34.600 --> 00:01:39.460
+<v Maya>And the hardware behind that plan is a space computer Nvidia and SpaceX designed
+
+28
+00:01:39.460 --> 00:01:41.940
+<v Maya>together: Nvidia Kyber Galaxy.
+
+29
+00:01:42.480 --> 00:01:49.860
+<v Alex>Inside each Kyber Galaxy system are 72 Vera Rubin GPUs and 36 Vera CPUs.
+
+30
+00:01:50.570 --> 00:01:52.100
+<v Maya>How much power do those chips need?
+
+31
+00:01:52.500 --> 00:01:59.690
+<v Alex>About 220kW—close to the output SpaceX designed for its Starmind spacecraft.
+
+32
+00:01:59.690 --> 00:02:04.540
+<v Alex>There’s a manufacturing plan too: SpaceX says it’ll build a semiconductor
+
+33
+00:02:04.540 --> 00:02:09.280
+<v Alex>fabrication plant with Tesla and Intel, though it hasn’t said when it’ll be ready.
+
+34
+00:02:09.840 --> 00:02:15.720
+<v Maya>Nvidia expects Kyber Galaxy to be available to customers in 2027.
+
+35
+00:02:16.120 --> 00:02:21.620
+<v Alex>And TechCrunch says SpaceX’s FCC license requires it to launch half the
+
+36
+00:02:21.620 --> 00:02:23.920
+<v Alex>constellation by 2038.
+
+37
+00:02:24.380 --> 00:02:29.540
+<v Maya>The open question is whether that plant will be ready in time for Kyber Galaxy’s
+
+38
+00:02:29.540 --> 00:02:30.640
+<v Maya>expected availability.
+
+39
+00:02:31.260 --> 00:02:36.420
+<v Alex>The orbital data center spending claim doesn’t convince me yet; the reports give a
+
+40
+00:02:36.420 --> 00:02:39.920
+<v Alex>projection, not evidence that the plan is ready to deliver.
+
+41
+00:02:41.580 --> 00:02:47.920
+<v Maya>CNBC reports Salesforce shares fell 10% in extended trading Wednesday after its
+
+42
+00:02:47.920 --> 00:02:51.620
+<v Maya>quarterly revenue forecast came in below analysts’ estimates.
+
+43
+00:02:52.270 --> 00:02:55.880
+<v Alex>It beat expectations for quarterly earnings and revenue,
+
+44
+00:02:55.880 --> 00:02:58.300
+<v Alex>but its fiscal fourth-quarter outlook missed.
+
+45
+00:02:58.760 --> 00:03:03.580
+<v Maya>And revenue had risen 13% year over year in the quarter ended Oct.
+
+46
+00:03:03.580 --> 00:03:03.860
+<v Maya>31.
+
+47
+00:03:04.460 --> 00:03:06.680
+<v Alex>What revenue range did Salesforce forecast?
+
+48
+00:03:07.300 --> 00:03:13.180
+<v Maya>It put fiscal fourth-quarter revenue at $12.14 billion to $12.29 billion,
+
+49
+00:03:13.180 --> 00:03:18.320
+<v Maya>against analysts’ $12.34 billion estimate.
+
+50
+00:03:18.320 --> 00:03:20.400
+<v Maya>On future contracted business,
+
+51
+00:03:20.400 --> 00:03:24.300
+<v Maya>Salesforce expects fiscal fourth-quarter current remaining performance obligation
+
+52
+00:03:24.300 --> 00:03:28.940
+<v Maya>to grow 9%, versus analysts’ forecast of about 11%.
+
+53
+00:03:29.970 --> 00:03:34.180
+<v Alex>What nobody has said is how Salesforce explains the gap in its forecast.
+
+54
+00:03:34.860 --> 00:03:39.530
+<v Maya>$50 million—that exchange-rate hit is a real drag in the outlook.
+
+55
+00:03:40.260 --> 00:03:44.580
+<v Alex>Salesforce’s forecast still leaves the earnings outlook short of analysts’
+
+56
+00:03:44.580 --> 00:03:45.140
+<v Alex>expectations.
+
+57
+00:03:47.040 --> 00:03:49.580
+<v Alex>This one's from CNBC.
+
+58
+00:03:49.580 --> 00:03:52.640
+<v Alex>Nvidia’s Singapore sales reporting draws questions.
+
+59
+00:03:53.200 --> 00:03:55.530
+<v Maya>In a letter to CEO Jensen Huang,
+
+60
+00:03:55.530 --> 00:03:59.900
+<v Maya>they asked why Nvidia stopped breaking out billions in sales billed to Singapore
+
+61
+00:03:59.900 --> 00:04:01.260
+<v Maya>customers.
+
+62
+00:04:01.260 --> 00:04:03.660
+<v Maya>What did Nvidia say about shipments to Singapore?
+
+63
+00:04:04.030 --> 00:04:08.920
+<v Alex>Nvidia said its products were “almost always shipped elsewhere,” and Singapore
+
+64
+00:04:08.920 --> 00:04:11.720
+<v Alex>shipments made up only 2% of revenue.
+
+65
+00:04:12.320 --> 00:04:17.260
+<v Maya>After that, Nvidia began reporting revenue by customers’ headquarters instead of
+
+66
+00:04:17.260 --> 00:04:22.220
+<v Maya>billing location, saying that better reflected its business’s geographic profile.
+
+67
+00:04:22.700 --> 00:04:28.160
+<v Alex>And the letter cites reporting that Megaspeed bought nearly $12 billion in Nvidia
+
+68
+00:04:28.160 --> 00:04:30.780
+<v Alex>chips over the period leading up to that June.
+
+69
+00:04:31.130 --> 00:04:36.940
+<v Maya>June 2025—that’s when Nvidia put Megaspeed on its “no sell” list,
+
+70
+00:04:36.940 --> 00:04:39.430
+<v Maya>a detail that makes the timeline stand out.
+
+71
+00:04:39.850 --> 00:04:43.540
+<v Alex>The reports leave out what Nvidia found about Megaspeed’s dealings.
+
+72
+00:04:44.180 --> 00:04:49.380
+<v Maya>What’s still undecided is whether Nvidia changed its reporting to conceal chip
+
+73
+00:04:49.380 --> 00:04:52.380
+<v Maya>sales linked to suspected smuggling to China.
+
+74
+00:04:54.060 --> 00:04:57.720
+<v Maya>TechCrunch reports Jeff Dean’s new startup, Discovery Loop,
+
+75
+00:04:57.720 --> 00:05:00.160
+<v Maya>raised a $1.2 billion seed round.
+
+76
+00:05:00.560 --> 00:05:05.710
+<v Alex>Radical Ventures and Khosla Ventures led it, with Lightspeed, Kleiner Perkins,
+
+77
+00:05:05.710 --> 00:05:07.920
+<v Alex>Doerr Capital, and Alphabet also in.
+
+78
+00:05:08.440 --> 00:05:12.920
+<v Maya>Dean started Discovery Loop with co-founders Sanjay Ghemawat, Quoc Le,
+
+79
+00:05:12.920 --> 00:05:13.820
+<v Maya>and Oriol Vinyals.
+
+80
+00:05:14.290 --> 00:05:17.160
+<v Alex>But the company hasn’t said what products it hopes to sell.
+
+81
+00:05:17.700 --> 00:05:22.880
+<v Maya>In the meantime, Dean describes it as a public benefit corporation aiming to “bring
+
+82
+00:05:22.880 --> 00:05:26.420
+<v Maya>the benefits of science and technology to the world much faster.”
+
+83
+00:05:26.820 --> 00:05:31.060
+<v Alex>Still unanswered is what product Discovery Loop plans to sell.
+
+84
+00:05:31.060 --> 00:05:34.180
+<v Alex>Without that, it’s hard to judge the company’s target.
+
+85
+00:05:34.580 --> 00:05:39.140
+<v Maya>After 400 interviews, Discovery Loop had 43 employees.
+
+86
+00:05:39.140 --> 00:05:40.840
+<v Maya>That’s a strikingly selective start.
+
+87
+00:05:41.720 --> 00:05:46.620
+<v Alex>What Discovery Loop ultimately hopes to sell is still the missing piece,
+
+88
+00:05:46.620 --> 00:05:50.300
+<v Alex>and that’s what will make its public-benefit aim easier to assess.
+
+89
+00:05:52.090 --> 00:05:58.870
+<v Alex>CNBC reports Anthropic found theoretical weak spots in post-quantum cryptography,
+
+90
+00:05:58.870 --> 00:06:02.620
+<v Alex>but says today’s computer systems aren’t at immediate risk.
+
+91
+00:06:03.000 --> 00:06:07.640
+<v Maya>And Claude was part of the discovery: unreleased versions helped uncover those
+
+92
+00:06:07.640 --> 00:06:10.060
+<v Maya>weaknesses, CNBC reports.
+
+93
+00:06:10.670 --> 00:06:16.620
+<v Alex>The work found quicker approaches to the maths behind ML-KEM and ML-DSA,
+
+94
+00:06:16.620 --> 00:06:19.120
+<v Alex>though only with very large key sizes.
+
+95
+00:06:19.120 --> 00:06:24.400
+<v Alex>The Cryptography Incident Review Group says it takes vastly more computing power
+
+96
+00:06:24.400 --> 00:06:25.760
+<v Alex>than earlier attacks.
+
+97
+00:06:26.300 --> 00:06:28.600
+<v Maya>Before releasing papers and proofs,
+
+98
+00:06:28.600 --> 00:06:32.840
+<v Maya>Anthropic sent the findings to outside cryptographers and the U.S.
+
+99
+00:06:32.840 --> 00:06:34.960
+<v Maya>government, CNBC reports.
+
+100
+00:06:35.540 --> 00:06:41.060
+<v Alex>And MIT Technology Review says the Cryptography Incident Review Group has 21
+
+101
+00:06:41.060 --> 00:06:41.650
+<v Alex>experts.
+
+102
+00:06:42.260 --> 00:06:47.240
+<v Maya>Five to 30 years is a huge range for quantum computers capable of breaking
+
+103
+00:06:47.240 --> 00:06:50.180
+<v Maya>cryptography; that uncertainty stands out.
+
+104
+00:06:50.640 --> 00:06:55.460
+<v Alex>What I can't find in the reporting is what Anthropic says the findings mean for its
+
+105
+00:06:55.460 --> 00:06:56.280
+<v Alex>own systems.
+
+106
+00:06:56.830 --> 00:07:01.680
+<v Maya>For Anthropic, the open question is whether the faster approaches can work beyond
+
+107
+00:07:01.680 --> 00:07:03.340
+<v Maya>very large key sizes.
+
+108
+00:07:05.120 --> 00:07:11.060
+<v Maya>CNBC reports the NSA is urging faster upgrades to post-quantum cryptography,
+
+109
+00:07:11.060 --> 00:07:16.680
+<v Maya>as frontier AI research puts long-term encryption security in question.
+
+110
+00:07:17.160 --> 00:07:22.280
+<v Alex>And Anthropic says an internal Claude model found a way to crack long-standing
+
+111
+00:07:22.280 --> 00:07:26.160
+<v Alex>mathematical problems at the heart of post-quantum cryptography.
+
+112
+00:07:26.690 --> 00:07:29.390
+<v Maya>Those discoveries have reached the U.S.
+
+113
+00:07:29.390 --> 00:07:33.840
+<v Maya>government: the NSA says AI labs discussed their impact with officials.
+
+114
+00:07:34.320 --> 00:07:35.700
+<v Alex>But is there an imminent threat?
+
+115
+00:07:36.120 --> 00:07:38.420
+<v Maya>No—the report says there’s no imminent threat.
+
+116
+00:07:38.920 --> 00:07:44.300
+<v Alex>Even so, the NSA is advising businesses to update and modernize their systems
+
+117
+00:07:44.300 --> 00:07:44.720
+<v Alex>quickly.
+
+118
+00:07:45.380 --> 00:07:49.180
+<v Maya>And the report says Anthropic disclosed the recent findings on Monday.
+
+119
+00:07:49.560 --> 00:07:55.220
+<v Alex>The key thing to watch is whether the findings change the NSA’s advice to modernize
+
+120
+00:07:55.220 --> 00:07:56.260
+<v Alex>systems quickly.
+
+121
+00:07:57.860 --> 00:07:59.120
+<v Maya>Now, Quick Ticks.
+
+122
+00:07:59.120 --> 00:08:00.420
+<v Maya>Four more stories, in brief.
+
+123
+00:08:02.260 --> 00:08:07.800
+<v Alex>Ars Technica reports Motional’s driverless Hyundai Ioniq 5s are now taking Uber
+
+124
+00:08:07.800 --> 00:08:09.100
+<v Alex>rides in Las Vegas.
+
+125
+00:08:09.620 --> 00:08:15.580
+<v Maya>UberX, Comfort, Electric and Comfort Electric riders may get one at no extra cost,
+
+126
+00:08:15.580 --> 00:08:17.750
+<v Maya>or choose a human-driven car.
+
+127
+00:08:18.190 --> 00:08:21.860
+<v Alex>That puts Motional’s driverless rides inside Uber,
+
+128
+00:08:21.860 --> 00:08:25.070
+<v Alex>though how often riders get matched with one isn’t known.
+
+129
+00:08:26.640 --> 00:08:32.380
+<v Maya>TechCrunch reports Bernie Sanders has called AI a national emergency and urged
+
+130
+00:08:32.380 --> 00:08:35.060
+<v Maya>Congress to prevent a catastrophe for humanity.
+
+131
+00:08:35.560 --> 00:08:40.920
+<v Alex>He says he’ll work with colleagues on legislation to pause advanced AI and ban
+
+132
+00:08:40.920 --> 00:08:41.860
+<v Alex>superintelligence.
+
+133
+00:08:42.540 --> 00:08:45.110
+<v Maya>That puts a legislative push on the table,
+
+134
+00:08:45.110 --> 00:08:49.360
+<v Maya>but how a pause could work—or whether it could work globally—is still unclear.
+
+135
+00:08:51.060 --> 00:08:56.260
+<v Alex>TechCrunch reports Redwire claims it breached LifeStance and emailed patients about
+
+136
+00:08:56.260 --> 00:08:56.820
+<v Alex>the attack.
+
+137
+00:08:57.270 --> 00:09:02.240
+<v Maya>The group says it has records for 2.1 million people, including names,
+
+138
+00:09:02.240 --> 00:09:05.760
+<v Maya>contact details, referral sources and some provider names.
+
+139
+00:09:06.560 --> 00:09:09.860
+<v Alex>LifeStance confirmed a breach at a marketing vendor,
+
+140
+00:09:09.860 --> 00:09:14.900
+<v Alex>but says it has no indication patient electronic health records were accessed.
+
+141
+00:09:16.620 --> 00:09:20.760
+<v Maya>TechCrunch reports Flock is cutting more than a quarter of its staff,
+
+142
+00:09:20.760 --> 00:09:23.040
+<v Maya>affecting about 350 people.
+
+143
+00:09:23.560 --> 00:09:27.700
+<v Alex>Flock announced the layoffs in an internal email Wednesday,
+
+144
+00:09:27.700 --> 00:09:29.460
+<v Alex>then published it on its website.
+
+145
+00:09:29.910 --> 00:09:33.950
+<v Maya>That puts Flock’s slower 2026 growth behind the cuts,
+
+146
+00:09:33.950 --> 00:09:35.780
+<v Maya>but says little about what comes next.
+
+147
+00:09:37.350 --> 00:09:38.440
+<v Alex>That's the news.
+
+148
+00:09:38.440 --> 00:09:39.300
+<v Alex>Time for The Takeaway.
+
+149
+00:09:40.000 --> 00:09:44.360
+<v Maya>The Salesforce story says strong quarterly results can’t offset a weak forecast.
+
+150
+00:09:45.000 --> 00:09:49.280
+<v Alex>I see it differently: Salesforce beat on earnings and revenue,
+
+151
+00:09:49.280 --> 00:09:51.540
+<v Alex>so the business itself isn’t simply failing.
+
+152
+00:09:52.170 --> 00:09:55.270
+<v Maya>I think the Uber robotaxi launch will be underrated,
+
+153
+00:09:55.270 --> 00:09:59.480
+<v Maya>because riders can choose a driverless Motional car at no extra cost.
+
+154
+00:10:00.200 --> 00:10:04.820
+<v Alex>I agree it’s notable, but I’d pick Nvidia’s Singapore sales disclosures,
+
+155
+00:10:04.820 --> 00:10:08.760
+<v Alex>since the senators say billions were no longer reported separately.
+
+156
+00:10:09.240 --> 00:10:13.640
+<v Maya>I'll be watching whether Salesforce’s next forecast gives investors a clearer
+
+157
+00:10:13.640 --> 00:10:14.080
+<v Maya>picture.
+
+158
+00:10:14.720 --> 00:10:19.800
+<v Alex>I'm keeping an eye on how Anthropic’s cryptography findings affect the pace of
+
+159
+00:10:19.800 --> 00:10:21.020
+<v Alex>encryption upgrades.
+
+160
+00:10:22.596 --> 00:10:22.646
+<v Maya>And that's First Tick.
+
+161
+00:10:22.646 --> 00:10:26.220
+<v Maya>Every story we talked about is linked in the show notes.
+
+162
+00:10:26.220 --> 00:10:27.715
+<v Maya>Got a question for us?
+
+163
+00:10:27.715 --> 00:10:29.925
+<v Maya>The link to send it is there too.
+
+164
+00:10:30.564 --> 00:10:32.070
+<v Alex>Next up is First Tick, tomorrow.
+
+165
+00:10:32.070 --> 00:10:37.400
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+166
+00:10:37.400 --> 00:10:39.545
+<v Alex>From Bits and Tickers, I'm Alex.
+
+167
+00:10:39.545 --> 00:10:40.510
+<v Alex>Keep building.
+
+168
+00:10:41.010 --> 00:10:41.370
+<v Maya>I'm Maya.
+
+169
+00:10:41.370 --> 00:10:42.405
+<v Maya>And keep counting.
