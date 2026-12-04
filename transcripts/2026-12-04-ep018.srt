@@ -1,0 +1,683 @@
+1
+00:00:00,010 --> 00:00:01,280
+Maya: U.S.
+
+2
+00:00:01,280 --> 00:00:06,080
+Maya: banks shared Social Security numbers with advertising companies Reddit and X.
+
+3
+00:00:06,080 --> 00:00:08,720
+Maya: That, and nine more stories, on First Tick.
+
+4
+00:00:17,522 --> 00:00:19,770
+Alex: This is Bits and Tickers.
+
+5
+00:00:19,770 --> 00:00:21,690
+Alex: What got built, and what it's worth.
+
+6
+00:00:21,690 --> 00:00:22,090
+Alex: I'm Alex.
+
+7
+00:00:22,750 --> 00:00:24,030
+Maya: And I'm Maya.
+
+8
+00:00:24,030 --> 00:00:28,160
+Maya: It's Friday, December 4th, and this is First Tick: the day's tech,
+
+9
+00:00:28,160 --> 00:00:32,580
+Maya: AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:32,580 --> 00:00:34,820
+Maya: Everything we talk about is linked in the show notes.
+
+11
+00:00:35,420 --> 00:00:37,090
+Alex: On today's show.
+
+12
+00:00:37,090 --> 00:00:42,790
+Alex: US banks are sharing Social Security numbers with advertising giants Reddit and X.
+
+13
+00:00:42,790 --> 00:00:46,250
+Alex: Tesla and SpaceX talk merger by Christmas.
+
+14
+00:00:46,250 --> 00:00:49,290
+Alex: Amazon books more Blue Origin launches.
+
+15
+00:00:49,290 --> 00:00:51,830
+Alex: Amazon opens up its AI play.
+
+16
+00:00:51,830 --> 00:00:54,470
+Alex: And Baseten’s $3 billion round.
+
+17
+00:00:54,470 --> 00:00:55,730
+Alex: Plus five more.
+
+18
+00:00:55,730 --> 00:00:56,500
+Alex: Let's get into it.
+
+19
+00:00:58,090 --> 00:00:59,680
+Maya: Time for The Ticker.
+
+20
+00:00:59,680 --> 00:01:07,510
+Maya: At Thursday's close, the S&P 500 finished at 7,406, up 0.1 percent.
+
+21
+00:01:07,510 --> 00:01:13,430
+Maya: The Nasdaq Composite was up 0.3 percent and the Dow was down 0.2 percent.
+
+22
+00:01:13,910 --> 00:01:18,760
+Alex: And in big tech, Microsoft had the best day, up 0.2 percent,
+
+23
+00:01:18,760 --> 00:01:23,050
+Alex: while Nvidia was at the other end, down 3.2 percent.
+
+24
+00:01:23,050 --> 00:01:24,650
+Alex: That's a snapshot, not advice.
+
+25
+00:01:25,210 --> 00:01:29,770
+Maya: And from the companies in today's stories: Tesla closed roughly flat,
+
+26
+00:01:29,770 --> 00:01:34,370
+Maya: Amazon closed roughly flat and Meta closed down 0.3 percent.
+
+27
+00:01:35,930 --> 00:01:38,320
+Alex: TechCrunch reports that U.S.
+
+28
+00:01:38,320 --> 00:01:43,410
+Alex: banks shared Social Security numbers with ad companies Reddit and X.
+
+29
+00:01:43,410 --> 00:01:48,450
+Alex: Those details ranged from emails and phone numbers to Social Security numbers,
+
+30
+00:01:48,450 --> 00:01:51,250
+Alex: and sometimes driver’s license numbers.
+
+31
+00:01:51,800 --> 00:01:54,130
+Maya: Did applicants have to submit their applications?
+
+32
+00:01:54,850 --> 00:01:59,510
+Alex: No—some banks sent their information even if they never finished or submitted an
+
+33
+00:01:59,510 --> 00:02:00,030
+Alex: application.
+
+34
+00:02:00,550 --> 00:02:05,110
+Maya: From there, researchers Sam Jadali and Subham Chatterjee said they alerted eight
+
+35
+00:02:05,110 --> 00:02:07,400
+Maya: banks, but only one took the code off.
+
+36
+00:02:07,910 --> 00:02:13,370
+Alex: There’s a more direct example: Jadali told TechCrunch Northwest Bank passed along
+
+37
+00:02:13,370 --> 00:02:16,670
+Alex: applicants’ account and routing numbers for funding new accounts.
+
+38
+00:02:17,250 --> 00:02:21,210
+Maya: Northwest Bank said it stopped an eight-week marketing campaign after the
+
+39
+00:02:21,210 --> 00:02:22,590
+Maya: researchers got in touch.
+
+40
+00:02:23,210 --> 00:02:27,010
+Alex: And researchers said they could work out hashed personal data,
+
+41
+00:02:27,010 --> 00:02:29,730
+Alex: including numbers like Social Security numbers.
+
+42
+00:02:30,270 --> 00:02:35,090
+Maya: TechCrunch tested CIT Bank with a dummy Social Security number and found its hash
+
+43
+00:02:35,090 --> 00:02:36,980
+Maya: matched one sent to X.
+
+44
+00:02:36,980 --> 00:02:38,150
+Maya: That’s a pretty stark check.
+
+45
+00:02:38,690 --> 00:02:43,150
+Alex: What nobody has said is why CIT Bank’s hash matched one sent to X.
+
+46
+00:02:43,570 --> 00:02:47,350
+Maya: What’s still undecided is whether the other banks will remove the code.
+
+47
+00:02:47,850 --> 00:02:52,850
+Alex: The claim that hashed personal data was protected doesn’t convince me; the
+
+48
+00:02:52,850 --> 00:02:55,000
+Alex: researchers said they could decipher it.
+
+49
+00:02:56,570 --> 00:03:02,150
+Maya: CNBC reports sources say Tesla and SpaceX are aiming to announce a merger by
+
+50
+00:03:02,150 --> 00:03:02,570
+Maya: Christmas.
+
+51
+00:03:03,160 --> 00:03:06,870
+Alex: The talks are “heated,” CNBC reported,
+
+52
+00:03:06,870 --> 00:03:10,920
+Alex: but Tesla board chair Robyn Denholm said the companies aren’t merging yet.
+
+53
+00:03:11,470 --> 00:03:16,070
+Maya: And Denholm said Tesla’s committee is working with SpaceX’s counterpart and
+
+54
+00:03:16,070 --> 00:03:18,690
+Maya: advisors on complex issues.
+
+55
+00:03:18,690 --> 00:03:22,570
+Maya: He said he wasn’t part of the merger discussions because he was a “conflicted
+
+56
+00:03:22,570 --> 00:03:23,170
+Maya: party.”
+
+57
+00:03:23,610 --> 00:03:28,530
+Alex: On top of that, the reports say a majority of outstanding shares would have to
+
+58
+00:03:28,530 --> 00:03:29,430
+Alex: approve the merger.
+
+59
+00:03:29,870 --> 00:03:34,870
+Maya: And there could be national security concerns: Tesla manufactures in China,
+
+60
+00:03:34,870 --> 00:03:36,830
+Maya: while SpaceX has U.S.
+
+61
+00:03:36,830 --> 00:03:38,210
+Maya: government defense contracts.
+
+62
+00:03:38,890 --> 00:03:43,380
+Alex: The deal terms and the majority-share approval are still undecided,
+
+63
+00:03:43,380 --> 00:03:44,690
+Alex: and that’s what I’d watch.
+
+64
+00:03:46,470 --> 00:03:53,650
+Alex: CNBC reports Amazon has ordered 120 more satellite launches with Jeff Bezos’ Blue
+
+65
+00:03:53,650 --> 00:03:54,290
+Alex: Origin.
+
+66
+00:03:54,720 --> 00:03:58,110
+Maya: Those flights are set to start in 2029,
+
+67
+00:03:58,110 --> 00:04:01,150
+Maya: carrying at least 5,000 next-generation satellites.
+
+68
+00:04:01,730 --> 00:04:08,510
+Alex: And the order splits across two rockets: 50 flights on New Glenn 7x2 and 70 on the
+
+69
+00:04:08,510 --> 00:04:11,450
+Alex: yet-to-fly New Glenn 9x4.
+
+70
+00:04:11,450 --> 00:04:15,970
+Alex: They’re for Amazon Leo’s second-generation broadband and direct-to-device
+
+71
+00:04:15,970 --> 00:04:16,570
+Alex: satellites.
+
+72
+00:04:17,570 --> 00:04:22,470
+Maya: For context, Amazon had already booked 24 Blue Origin launches,
+
+73
+00:04:22,470 --> 00:04:28,390
+Maya: CNBC says; Ars Technica puts its earlier bookings across providers at a little over
+
+74
+00:04:28,390 --> 00:04:29,330
+Maya: 100 flights.
+
+75
+00:04:30,220 --> 00:04:37,430
+Alex: And CNBC reported Blue Origin was eyeing a January 2027 return to flight for New
+
+76
+00:04:37,430 --> 00:04:37,760
+Alex: Glenn.
+
+77
+00:04:38,110 --> 00:04:42,710
+Maya: Amazon is paying Blue Origin, and that many launches makes this a serious
+
+78
+00:04:42,710 --> 00:04:45,410
+Maya: commitment—but the reports give no price.
+
+79
+00:04:47,020 --> 00:04:52,310
+Maya: CNBC reports Amazon debuted its first open-weight AI model,
+
+80
+00:04:52,310 --> 00:04:55,350
+Maya: while Nvidia plans to expand its Nemotron family.
+
+81
+00:04:55,810 --> 00:05:00,550
+Alex: Wei Sun, an analyst, says open models can bring workloads to infrastructure
+
+82
+00:05:00,550 --> 00:05:03,730
+Alex: companies’ cloud services and hardware.
+
+83
+00:05:03,730 --> 00:05:06,330
+Alex: Was China’s share even higher over two weeks?
+
+84
+00:05:06,910 --> 00:05:13,250
+Maya: Yes—over the past two weeks, Chinese labs held 75% of OpenRouter token share,
+
+85
+00:05:13,250 --> 00:05:15,470
+Maya: against 17% for U.S.
+
+86
+00:05:15,470 --> 00:05:15,670
+Maya: labs.
+
+87
+00:05:16,250 --> 00:05:21,450
+Alex: That fits Ted Tschang’s view that Amazon’s strategy may have more in common with
+
+88
+00:05:21,450 --> 00:05:23,490
+Alex: Alibaba’s than with Anthropic’s.
+
+89
+00:05:23,921 --> 00:05:28,410
+Maya: But it’s uncertain whether developer interest in open models will turn into
+
+90
+00:05:28,410 --> 00:05:30,670
+Maya: sustained production use and revenue.
+
+91
+00:05:32,270 --> 00:05:37,670
+Alex: TechCrunch reports Baseten raised $3 billion in a Series G,
+
+92
+00:05:37,670 --> 00:05:39,790
+Alex: valuing the company at $30 billion.
+
+93
+00:05:41,090 --> 00:05:44,730
+Maya: Sands Capital and Altimeter Capital were the ones leading the raise.
+
+94
+00:05:45,690 --> 00:05:48,890
+Alex: The company says its annual revenue run rate has tripled.
+
+95
+00:05:49,370 --> 00:05:51,030
+Maya: And what does Baseten build?
+
+96
+00:05:51,030 --> 00:05:52,790
+Maya: Its AI gateway is one example.
+
+97
+00:05:53,270 --> 00:05:57,500
+Alex: It gives companies tools to manage multiple AI models,
+
+98
+00:05:57,500 --> 00:06:01,070
+Alex: from an AI gateway to guardrails and agent sandboxes.
+
+99
+00:06:01,650 --> 00:06:06,410
+Maya: And Canva, Cognition, Coinbase, Datadog and HubSpot are among its customers.
+
+100
+00:06:07,040 --> 00:06:12,870
+Alex: The round also brought in Nvidia, alongside Battery Ventures, BOND, CapitalG,
+
+101
+00:06:12,870 --> 00:06:14,170
+Alex: Conviction and D.
+
+102
+00:06:14,170 --> 00:06:14,373
+Alex: E.
+
+103
+00:06:14,373 --> 00:06:15,090
+Alex: Shaw Ventures.
+
+104
+00:06:16,020 --> 00:06:22,350
+Maya: Six months after Baseten raised $1.5 billion in two tranches at valuations of $11
+
+105
+00:06:22,350 --> 00:06:27,790
+Maya: billion and $13 billion—that’s a strikingly quick return to the market.
+
+106
+00:06:28,250 --> 00:06:31,660
+Alex: The reports leave out how much revenue Baseten brings in.
+
+107
+00:06:32,330 --> 00:06:36,790
+Maya: For Baseten, the thing to watch is whether its annual revenue run rate keeps
+
+108
+00:06:36,790 --> 00:06:37,230
+Maya: growing.
+
+109
+00:06:38,840 --> 00:06:43,570
+Maya: TechCrunch reports Trump said he supports a congressional investigation into Nvidia.
+
+110
+00:06:44,230 --> 00:06:46,550
+Alex: He wants the probe “strong, tough, and concise.”
+
+111
+00:06:47,430 --> 00:06:50,930
+Maya: And he took aim at Elizabeth Warren and Richard Blumenthal,
+
+112
+00:06:50,930 --> 00:06:53,010
+Maya: two of Huang’s congressional questioners.
+
+113
+00:06:53,330 --> 00:06:57,310
+Alex: What did he say Huang could do if investigators found nothing important?
+
+114
+00:06:57,790 --> 00:07:01,930
+Maya: He said Huang should be able to keep developing chips if investigators found
+
+115
+00:07:01,930 --> 00:07:02,910
+Maya: nothing important.
+
+116
+00:07:03,390 --> 00:07:07,230
+Alex: Trump told The New York Times he wanted “the total truth to come out.”
+
+117
+00:07:08,080 --> 00:07:11,910
+Maya: And he said he didn’t have to consider a pardon for Huang “at this moment.”
+
+118
+00:07:12,380 --> 00:07:15,550
+Alex: Still unanswered is what, if anything,
+
+119
+00:07:15,550 --> 00:07:18,070
+Alex: investigators will find important about Nvidia.
+
+120
+00:07:19,070 --> 00:07:22,360
+Maya: Nvidia was cooperating with the Justice Department,
+
+121
+00:07:22,360 --> 00:07:24,830
+Maya: and that still leaves the company’s position open.
+
+122
+00:07:25,250 --> 00:07:30,270
+Alex: As we said on Tuesday, the thing to watch is whether investigators find anything
+
+123
+00:07:30,270 --> 00:07:31,830
+Alex: important about Nvidia.
+
+124
+00:07:33,600 --> 00:07:34,510
+Maya: Now, Quick Ticks.
+
+125
+00:07:34,510 --> 00:07:36,210
+Maya: Four more stories, in brief.
+
+126
+00:07:38,070 --> 00:07:43,850
+Alex: CNBC reports Strategy dropped hard Thursday as bitcoin slid amid fears about
+
+127
+00:07:43,850 --> 00:07:45,470
+Alex: quantum-computing security.
+
+128
+00:07:45,920 --> 00:07:50,700
+Maya: Strategy holds 852,500 bitcoin,
+
+129
+00:07:50,700 --> 00:07:58,830
+Maya: bought at an average of $75,424 each; bitcoin was about 31% below that price.
+
+130
+00:07:59,440 --> 00:08:02,230
+Alex: Strategy’s losses are one thing,
+
+131
+00:08:02,230 --> 00:08:06,490
+Alex: but its debt and preferred claims make the pressure on common shareholders harder
+
+132
+00:08:06,490 --> 00:08:07,290
+Alex: to judge.
+
+133
+00:08:08,870 --> 00:08:13,170
+Maya: CNBC reports the November jobs report lands Friday morning.
+
+134
+00:08:13,990 --> 00:08:21,530
+Alex: Economists expect payrolls to rise by 86,000, after October’s 165,000 gain.
+
+135
+00:08:22,030 --> 00:08:26,330
+Maya: That gives us a payroll forecast, but the report will show whether it holds up.
+
+136
+00:08:27,980 --> 00:08:34,070
+Alex: TechCrunch reports Instagram won’t recommend realistic AI content to new audiences
+
+137
+00:08:34,070 --> 00:08:35,890
+Alex: if it isn’t disclosed.
+
+138
+00:08:36,370 --> 00:08:39,630
+Maya: Creators have to label realistic AI images,
+
+139
+00:08:39,630 --> 00:08:43,270
+Maya: but clearly stylized work and minor AI edits are exempt.
+
+140
+00:08:43,910 --> 00:08:48,530
+Alex: That makes disclosure part of Instagram’s path to new audiences,
+
+141
+00:08:48,530 --> 00:08:52,450
+Alex: though it may also cut recommendation eligibility for repeat offenders.
+
+142
+00:08:54,230 --> 00:08:58,990
+Maya: TechCrunch reports Emergent and Replit are adding Google Ads to their AI coding
+
+143
+00:08:58,990 --> 00:09:01,790
+Maya: platforms, helping users find customers.
+
+144
+00:09:02,270 --> 00:09:05,880
+Alex: Emergent launched an AI agent Thursday to create,
+
+145
+00:09:05,880 --> 00:09:08,530
+Alex: run and optimize Google Ads campaigns.
+
+146
+00:09:09,320 --> 00:09:11,800
+Maya: That gives Emergent users an ad tool,
+
+147
+00:09:11,800 --> 00:09:14,650
+Maya: but how it’ll keep spammy websites out is still unclear.
+
+148
+00:09:16,350 --> 00:09:17,430
+Alex: That's the news.
+
+149
+00:09:17,430 --> 00:09:18,230
+Alex: Time for The Takeaway.
+
+150
+00:09:18,430 --> 00:09:23,630
+Maya: The Baseten funding story says investors are betting heavily on the business of
+
+151
+00:09:23,630 --> 00:09:24,890
+Maya: running AI models.
+
+152
+00:09:25,410 --> 00:09:30,530
+Alex: I see the risk differently: a huge valuation doesn’t show whether the service works
+
+153
+00:09:30,530 --> 00:09:31,430
+Alex: well at scale.
+
+154
+00:09:32,050 --> 00:09:35,410
+Maya: I think Amazon’s Blue Origin launch deal will be underrated,
+
+155
+00:09:35,410 --> 00:09:38,670
+Maya: because it secures capacity for its satellite plans.
+
+156
+00:09:39,290 --> 00:09:43,170
+Alex: I agree it matters, but I’d pick Amazon’s open-weight model,
+
+157
+00:09:43,170 --> 00:09:46,710
+Alex: since it could draw workloads to cloud services and hardware.
+
+158
+00:09:47,140 --> 00:09:52,070
+Maya: I'll be watching whether Amazon’s open-weight model actually attracts developers to
+
+159
+00:09:52,070 --> 00:09:53,050
+Maya: its cloud services.
+
+160
+00:09:53,630 --> 00:09:58,330
+Alex: I'm keeping an eye on whether Strategy’s bitcoin holdings stay far below their
+
+161
+00:09:58,330 --> 00:09:59,090
+Alex: purchase level.
+
+162
+00:10:00,186 --> 00:10:02,030
+Maya: And that's First Tick.
+
+163
+00:10:02,030 --> 00:10:04,850
+Maya: Every story we talked about is linked in the show notes.
+
+164
+00:10:04,850 --> 00:10:06,470
+Maya: Got a question for us?
+
+165
+00:10:06,470 --> 00:10:08,450
+Maya: The link to send it is there too.
+
+166
+00:10:08,820 --> 00:10:10,530
+Alex: Next up is First Tick, tomorrow.
+
+167
+00:10:10,530 --> 00:10:16,990
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+168
+00:10:16,990 --> 00:10:19,290
+Alex: From Bits and Tickers, I'm Alex.
+
+169
+00:10:19,290 --> 00:10:19,830
+Alex: Keep building.
+
+170
+00:10:19,950 --> 00:10:20,350
+Maya: I'm Maya.
+
+171
+00:10:20,350 --> 00:10:21,330
+Maya: And keep counting.
