@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:00.569
+<v Maya>U.S.
+
+2
+00:00:00.569 --> 00:00:06.570
+<v Maya>nonfarm payrolls unexpectedly fell by a seasonally adjusted 6,000 in November,
+
+3
+00:00:06.570 --> 00:00:09.750
+<v Maya>a “shocking” drop that clouded the picture for the Fed.
+
+4
+00:00:09.750 --> 00:00:12.360
+<v Maya>That, and nine more stories, on First Tick.
+
+5
+00:00:21.186 --> 00:00:22.960
+<v Maya>This is Bits and Tickers.
+
+6
+00:00:22.960 --> 00:00:25.100
+<v Maya>What got built, and what it's worth.
+
+7
+00:00:25.100 --> 00:00:25.620
+<v Maya>I'm Maya.
+
+8
+00:00:26.070 --> 00:00:30.350
+<v Maya>It's Saturday, December 5th, and this is First Tick: the day's tech,
+
+9
+00:00:30.350 --> 00:00:34.790
+<v Maya>AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:34.790 --> 00:00:37.100
+<v Maya>Today is a solo edition, so it's just me.
+
+11
+00:00:37.100 --> 00:00:40.080
+<v Maya>Everything I talk about is linked in the show notes.
+
+12
+00:00:40.650 --> 00:00:42.160
+<v Maya>On today's show.
+
+13
+00:00:42.160 --> 00:00:44.820
+<v Maya>Jobs report jolts the Fed picture.
+
+14
+00:00:44.820 --> 00:00:48.980
+<v Maya>TSMC puts another $100 billion into Arizona.
+
+15
+00:00:48.980 --> 00:00:52.340
+<v Maya>Nvidia’s filing delay opens a wider inquiry.
+
+16
+00:00:52.340 --> 00:00:54.920
+<v Maya>Bitcoin’s encryption fears hit the price.
+
+17
+00:00:54.920 --> 00:00:58.570
+<v Maya>And OpenAI revenue report rattles chip stocks.
+
+18
+00:00:58.570 --> 00:00:59.840
+<v Maya>Plus five more.
+
+19
+00:00:59.840 --> 00:01:00.650
+<v Maya>Let's get into it.
+
+20
+00:01:02.240 --> 00:01:03.830
+<v Maya>Time for The Ticker.
+
+21
+00:01:03.830 --> 00:01:11.870
+<v Maya>At Friday's close, the S&amp;P 500 finished at 7,297, down 1.5 percent.
+
+22
+00:01:11.870 --> 00:01:17.580
+<v Maya>The Nasdaq Composite was down 2.4 percent and the Dow was down 0.8 percent.
+
+23
+00:01:18.050 --> 00:01:21.580
+<v Maya>And in big tech, Tesla had the best day, roughly flat,
+
+24
+00:01:21.580 --> 00:01:25.110
+<v Maya>while Meta was at the other end, down 2.9 percent.
+
+25
+00:01:25.110 --> 00:01:26.500
+<v Maya>That's a snapshot, not advice.
+
+26
+00:01:27.200 --> 00:01:32.960
+<v Maya>And from the companies in today's stories: Nvidia closed down 0.8 percent and
+
+27
+00:01:32.960 --> 00:01:35.640
+<v Maya>Amazon closed down 1.4 percent.
+
+28
+00:01:37.160 --> 00:01:39.540
+<v Maya>CNBC reports that U.S.
+
+29
+00:01:39.540 --> 00:01:46.440
+<v Maya>nonfarm payrolls unexpectedly shrank by a seasonally adjusted 6,000 in November—a
+
+30
+00:01:46.440 --> 00:01:49.020
+<v Maya>“shocking” drop that muddied the picture for the Fed.
+
+31
+00:01:49.470 --> 00:01:52.680
+<v Maya>That landed far below the Dow Jones consensus,
+
+32
+00:01:52.680 --> 00:01:55.460
+<v Maya>which had called for an 86,000-job gain.
+
+33
+00:01:56.040 --> 00:02:00.780
+<v Maya>The revisions add to the slowdown: October’s payroll growth was marked down to
+
+34
+00:02:00.780 --> 00:02:04.740
+<v Maya>144,000, and September’s figure was cut sharply.
+
+35
+00:02:05.460 --> 00:02:10.970
+<v Maya>Put together, the revised three-month average for job growth came to 47,000,
+
+36
+00:02:10.970 --> 00:02:12.500
+<v Maya>less than half what it was before.
+
+37
+00:02:12.960 --> 00:02:15.890
+<v Maya>Meanwhile, the unemployment rate slipped to 4%.
+
+38
+00:02:16.221 --> 00:02:22.540
+<v Maya>Pay gains were softer than expected too: average hourly earnings rose 0.2% in
+
+39
+00:02:22.540 --> 00:02:28.940
+<v Maya>November and 3% over the year, versus estimates of 0.3% and 3%.
+
+40
+00:02:29.280 --> 00:02:34.260
+<v Maya>Alongside that, the labor force shrank by 178,000,
+
+41
+00:02:34.260 --> 00:02:39.810
+<v Maya>and participation dipped 0.1 percentage point to 61.8%.
+
+42
+00:02:40.210 --> 00:02:45.050
+<v Maya>The job mix was uneven: government employment fell by 12,000,
+
+43
+00:02:45.050 --> 00:02:47.420
+<v Maya>while healthcare added 17,000 jobs.
+
+44
+00:02:47.980 --> 00:02:51.300
+<v Maya>Less than a week before the Fed’s Wednesday rate decision,
+
+45
+00:02:51.300 --> 00:02:53.120
+<v Maya>this report is a lot to weigh.
+
+46
+00:02:53.940 --> 00:02:57.820
+<v Maya>What nobody has said is how the Fed’s updated projections will read.
+
+47
+00:02:58.441 --> 00:03:03.600
+<v Maya>The Fed’s updated projections for interest rates and economic indicators are what
+
+48
+00:03:03.600 --> 00:03:04.500
+<v Maya>to look for next.
+
+49
+00:03:05.010 --> 00:03:09.230
+<v Maya>The unemployment rate’s dip doesn’t convince me as a sign of strength,
+
+50
+00:03:09.230 --> 00:03:10.740
+<v Maya>with the labor force contracting.
+
+51
+00:03:12.440 --> 00:03:19.207
+<v Maya>TechCrunch reports TSMC is adding another $100 billion to its Arizona chipmaking
+
+52
+00:03:19.207 --> 00:03:19.700
+<v Maya>buildout.
+
+53
+00:03:20.180 --> 00:03:21.680
+<v Maya>That announcement came Friday,
+
+54
+00:03:21.680 --> 00:03:25.400
+<v Maya>at the groundbreaking for the campus’s fifth factory in Phoenix.
+
+55
+00:03:25.840 --> 00:03:30.780
+<v Maya>President Donald Trump and leaders from major technology companies were there for
+
+56
+00:03:30.780 --> 00:03:31.400
+<v Maya>the ceremony.
+
+57
+00:03:32.240 --> 00:03:34.300
+<v Maya>And TSMC CEO C.C.
+
+58
+00:03:34.300 --> 00:03:38.790
+<v Maya>Wei put the demand plainly: “I don't have any more wafers to share with you.”
+
+59
+00:03:39.150 --> 00:03:42.560
+<v Maya>Phoenix became TSMC’s first advanced U.S.
+
+60
+00:03:42.560 --> 00:03:45.380
+<v Maya>chip manufacturing site in 2020.
+
+61
+00:03:45.900 --> 00:03:51.440
+<v Maya>The Verge says TSMC is preparing to make three-nanometer chips in the US for the
+
+62
+00:03:51.440 --> 00:03:56.220
+<v Maya>first time; that’s the technical shift that makes this announcement stand out.
+
+63
+00:03:56.680 --> 00:04:01.370
+<v Maya>What’s still undecided is how much of the planned Arizona campus is yet to come.
+
+64
+00:04:03.080 --> 00:04:08.920
+<v Maya>CNBC reports Nvidia said it would miss the SEC deadline for its quarterly 10-Q
+
+65
+00:04:08.920 --> 00:04:13.820
+<v Maya>filing, as it investigates former executives’ relationships with customers.
+
+66
+00:04:14.420 --> 00:04:16.860
+<v Maya>That inquiry reaches back to Nov.
+
+67
+00:04:16.860 --> 00:04:21.610
+<v Maya>8, when Nvidia’s board began looking into whether Huang’s relationship with a
+
+68
+00:04:21.610 --> 00:04:25.280
+<v Maya>former Megaspeed executive broke U.S.
+
+69
+00:04:25.280 --> 00:04:26.840
+<v Maya>law or company policies.
+
+70
+00:04:27.470 --> 00:04:31.510
+<v Maya>And the review also covers Huang’s relationships with employees,
+
+71
+00:04:31.510 --> 00:04:36.540
+<v Maya>along with Ajay Puri’s relationship with a former Super Micro Computer sales leader.
+
+72
+00:04:37.030 --> 00:04:39.630
+<v Maya>In March, Puri married Cenly Chen,
+
+73
+00:04:39.630 --> 00:04:44.120
+<v Maya>who was a Super Micro executive at the time; Chen left the company earlier this
+
+74
+00:04:44.120 --> 00:04:44.380
+<v Maya>year.
+
+75
+00:04:44.790 --> 00:04:50.360
+<v Maya>The investigation also covers possible export-control violations and whether Nvidia
+
+76
+00:04:50.360 --> 00:04:52.240
+<v Maya>needs to revisit its disclosures.
+
+77
+00:04:53.022 --> 00:04:57.740
+<v Maya>On the controls side, Nvidia reported material weaknesses in its financial
+
+78
+00:04:57.740 --> 00:05:01.770
+<v Maya>reporting and said it “failed to set an appropriate tone at the top.”
+
+79
+00:05:02.360 --> 00:05:07.500
+<v Maya>September 2006—that’s the last time Nvidia filed a quarterly report late,
+
+80
+00:05:07.500 --> 00:05:10.180
+<v Maya>and that history makes this delay stand out.
+
+81
+00:05:10.620 --> 00:05:15.000
+<v Maya>The reports leave out what Nvidia’s review has found about the relationships it’s
+
+82
+00:05:15.000 --> 00:05:15.480
+<v Maya>examining.
+
+83
+00:05:15.980 --> 00:05:21.380
+<v Maya>For Nvidia, what remains undecided is whether the disclosures need reevaluation.
+
+84
+00:05:23.120 --> 00:05:29.840
+<v Maya>CNBC reports bitcoin slipped under $50,000 on Friday, the first time in two years,
+
+85
+00:05:29.840 --> 00:05:33.220
+<v Maya>as fears grew that AI could eventually crack its encryption.
+
+86
+00:05:33.740 --> 00:05:44.600
+<v Maya>It was down 7% to $48,256.48, after reaching as low as $47,468.29.
+
+87
+00:05:45.560 --> 00:05:50.420
+<v Maya>The drop came after intelligence agencies and tech companies called for security
+
+88
+00:05:50.420 --> 00:05:52.780
+<v Maya>upgrades to post-quantum cryptography.
+
+89
+00:05:53.360 --> 00:05:59.290
+<v Maya>The NSA said AI advances could have “real implications” for digital security,
+
+90
+00:05:59.290 --> 00:06:03.520
+<v Maya>while agencies said there’s no “immediate and widespread threat” to current
+
+91
+00:06:03.520 --> 00:06:04.120
+<v Maya>cryptography.
+
+92
+00:06:04.700 --> 00:06:08.500
+<v Maya>And Bill Miller said bitcoin had already lost half its value from its peak.
+
+93
+00:06:08.970 --> 00:06:14.000
+<v Maya>Brian Kelly pointed to uncertainty around a quantum upgrade as one barrier to a
+
+94
+00:06:14.000 --> 00:06:15.400
+<v Maya>sustained bitcoin rally.
+
+95
+00:06:15.950 --> 00:06:21.740
+<v Maya>Glassnode said bitcoin holders realized $4 billion in losses on Thursday,
+
+96
+00:06:21.740 --> 00:06:24.700
+<v Maya>which is a striking amount of pain packed into one day.
+
+97
+00:06:26.480 --> 00:06:32.060
+<v Maya>CNBC reports that neocloud and semiconductor stocks plunged Friday after the Wall
+
+98
+00:06:32.060 --> 00:06:37.030
+<v Maya>Street Journal said OpenAI was behind its fourth-quarter revenue targets.
+
+99
+00:06:37.660 --> 00:06:44.060
+<v Maya>The Journal cited people saying OpenAI’s annualized revenue stood at $50 billion at
+
+100
+00:06:44.060 --> 00:06:47.120
+<v Maya>the end of November, about where it was two months earlier.
+
+101
+00:06:47.940 --> 00:06:53.180
+<v Maya>And the Journal said that figure fell almost 20% short of OpenAI’s internal target.
+
+102
+00:06:53.980 --> 00:06:58.780
+<v Maya>That revenue measure combines active subscriptions with an estimate drawn from
+
+103
+00:06:58.780 --> 00:07:00.600
+<v Maya>customers’ recent product usage.
+
+104
+00:07:01.160 --> 00:07:07.460
+<v Maya>A source familiar with the situation told CNBC consumer monetization was growing,
+
+105
+00:07:07.460 --> 00:07:10.000
+<v Maya>but cautioned that internal targets can be volatile.
+
+106
+00:07:10.520 --> 00:07:16.340
+<v Maya>For context, OpenAI had told investors its annualized revenue was about that much
+
+107
+00:07:16.340 --> 00:07:21.180
+<v Maya>at September’s end, below the previously widely reported $68 billion.
+
+108
+00:07:22.030 --> 00:07:28.660
+<v Maya>$3 billion in annualized revenue from ChatGPT ads is a striking figure for a new
+
+109
+00:07:28.660 --> 00:07:29.440
+<v Maya>revenue stream.
+
+110
+00:07:29.830 --> 00:07:34.080
+<v Maya>Still unanswered is how much of OpenAI’s revenue comes from those ads.
+
+111
+00:07:35.650 --> 00:07:41.780
+<v Maya>Ars Technica reports that Foundation CEO Sankaet Pathak let co-founder Mike LeBlanc
+
+112
+00:07:41.780 --> 00:07:46.300
+<v Maya>go after they clashed over a company loan used to buy Pathak’s home.
+
+113
+00:07:46.960 --> 00:07:50.080
+<v Maya>And the company’s also missed several payroll cycles,
+
+114
+00:07:50.080 --> 00:07:53.700
+<v Maya>while employees lost their health coverage, CNBC reported.
+
+115
+00:07:54.330 --> 00:07:59.100
+<v Maya>From there, Foundation turned to emergency financing, according to CNBC.
+
+116
+00:08:00.120 --> 00:08:04.050
+<v Maya>The reports put LeBlanc’s firing on November 25,
+
+117
+00:08:04.050 --> 00:08:07.680
+<v Maya>followed by his wrongful termination lawsuit on December 3.
+
+118
+00:08:08.180 --> 00:08:12.560
+<v Maya>Behind that dispute, anonymous sources told CNBC,
+
+119
+00:08:12.560 --> 00:08:16.120
+<v Maya>LeBlanc had pushed Pathak to repay the loan and show the paperwork.
+
+120
+00:08:16.640 --> 00:08:21.280
+<v Maya>The Ars Technica report says the lawsuit calls Pathak a “serial fraudster.”
+
+121
+00:08:21.780 --> 00:08:26.460
+<v Maya>A month of back wages—that’s a thin sign of stability when Foundation missed
+
+122
+00:08:26.460 --> 00:08:28.220
+<v Maya>another payroll for most workers.
+
+123
+00:08:28.730 --> 00:08:33.060
+<v Maya>What I can't find in the reporting is how much emergency financing Foundation
+
+124
+00:08:33.060 --> 00:08:33.560
+<v Maya>sought.
+
+125
+00:08:34.000 --> 00:08:39.000
+<v Maya>The open issue is whether Foundation can meet payroll and restore employees’ health
+
+126
+00:08:39.000 --> 00:08:39.500
+<v Maya>coverage.
+
+127
+00:08:41.150 --> 00:08:42.080
+<v Maya>Now, Quick Ticks.
+
+128
+00:08:42.080 --> 00:08:43.840
+<v Maya>Four more stories, in brief.
+
+129
+00:08:45.420 --> 00:08:50.680
+<v Maya>Ars Technica reports Amazon now makes sellers get approval before listing
+
+130
+00:08:50.680 --> 00:08:52.740
+<v Maya>AI-enabled toys for children.
+
+131
+00:08:53.440 --> 00:08:57.360
+<v Maya>Sellers must show legal compliance and child-focused safeguards,
+
+132
+00:08:57.360 --> 00:09:00.480
+<v Maya>including content filters, parental controls,
+
+133
+00:09:00.480 --> 00:09:02.800
+<v Maya>and ways to review and delete children’s data.
+
+134
+00:09:03.360 --> 00:09:06.570
+<v Maya>That puts Amazon’s safety checks before the listing,
+
+135
+00:09:06.570 --> 00:09:08.980
+<v Maya>but doesn’t tell us how well those safeguards work.
+
+136
+00:09:10.620 --> 00:09:15.700
+<v Maya>Ars Technica reports that Californians can ask for a human customer service agent
+
+137
+00:09:15.700 --> 00:09:17.960
+<v Maya>starting in 2027.
+
+138
+00:09:18.310 --> 00:09:23.780
+<v Maya>Companies must respond within 15 minutes or schedule that agent within one business
+
+139
+00:09:23.780 --> 00:09:24.100
+<v Maya>day.
+
+140
+00:09:24.600 --> 00:09:29.940
+<v Maya>For large companies, chatbot disclosure and a human option put a limit on how far
+
+141
+00:09:29.940 --> 00:09:31.820
+<v Maya>customer service can be automated.
+
+142
+00:09:33.480 --> 00:09:38.350
+<v Maya>CNBC reports AI shopping agents drew plenty of interest,
+
+143
+00:09:38.350 --> 00:09:43.180
+<v Maya>but their purchases made up less than one percent of Black Friday and Cyber Monday
+
+144
+00:09:43.180 --> 00:09:43.720
+<v Maya>sales.
+
+145
+00:09:44.380 --> 00:09:49.680
+<v Maya>Adyen said agentic transactions were under half a percent on its platform; The New
+
+146
+00:09:49.680 --> 00:09:53.400
+<v Maya>York Times reported Stripe’s Link agents spent $20 million.
+
+147
+00:09:54.360 --> 00:09:56.970
+<v Maya>Stripe’s Link shows agents can spend,
+
+148
+00:09:56.970 --> 00:10:00.090
+<v Maya>but that alone doesn’t make them a meaningful sales channel yet.
+
+149
+00:10:01.620 --> 00:10:07.200
+<v Maya>TechCrunch reports India has revised its tax rules to spell out how global startup
+
+150
+00:10:07.200 --> 00:10:09.710
+<v Maya>investors can claim treaty benefits.
+
+151
+00:10:10.250 --> 00:10:15.520
+<v Maya>The required documents include details on directors’ residence, business decisions,
+
+152
+00:10:15.520 --> 00:10:18.760
+<v Maya>bank accounts, financial statements and tax returns.
+
+153
+00:10:19.330 --> 00:10:24.770
+<v Maya>For investors, Tiger Global’s setback now sits alongside a clearer checklist,
+
+154
+00:10:24.770 --> 00:10:27.700
+<v Maya>though the rules alone don’t tell us how claims will be assessed.
+
+155
+00:10:29.400 --> 00:10:30.520
+<v Maya>That's the news.
+
+156
+00:10:30.520 --> 00:10:31.320
+<v Maya>Time for The Takeaway.
+
+157
+00:10:32.000 --> 00:10:35.840
+<v Maya>The jobs report is the story to remember: U.S.
+
+158
+00:10:35.840 --> 00:10:38.300
+<v Maya>payrolls fell, leaving the Fed with a murkier picture.
+
+159
+00:10:38.960 --> 00:10:41.960
+<v Maya>I think Amazon’s AI-toy rules may be underrated,
+
+160
+00:10:41.960 --> 00:10:46.120
+<v Maya>because sellers now need pre-approval and child-focused safeguards.
+
+161
+00:10:46.840 --> 00:10:51.420
+<v Maya>I'll be watching whether Nvidia files its delayed report and what its investigation
+
+162
+00:10:51.420 --> 00:10:52.000
+<v Maya>finds.
+
+163
+00:10:52.540 --> 00:10:57.360
+<v Maya>I'm keeping an eye on TSMC’s Arizona buildout and what that investment produces.
+
+164
+00:10:59.192 --> 00:11:00.660
+<v Maya>And that's First Tick.
+
+165
+00:11:00.660 --> 00:11:03.890
+<v Maya>Every story I talked about is linked in the show notes.
+
+166
+00:11:03.890 --> 00:11:05.590
+<v Maya>Got a question for the show?
+
+167
+00:11:05.590 --> 00:11:07.100
+<v Maya>The link to send it is there too.
+
+168
+00:11:07.660 --> 00:11:09.780
+<v Maya>Next up is First Tick, tomorrow.
+
+169
+00:11:09.780 --> 00:11:15.420
+<v Maya>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+170
+00:11:15.420 --> 00:11:17.420
+<v Maya>From Bits and Tickers, I'm Maya.
+
+171
+00:11:17.420 --> 00:11:17.940
+<v Maya>Keep counting.

@@ -13,11 +13,11 @@ What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and m
 
 ## Latest episodes
 
+- [First Tick: Jobs report jolts the Fed picture, plus TSMC puts another $100 billion into Arizona](https://juw12.github.io/bits-and-tickers/episodes/2026-12-05-ep019.html)
 - [First Tick: US banks are sharing Social Security numbers with advertising giants Reddit and X, plus Tesla and SpaceX talk merger by Christmas](https://juw12.github.io/bits-and-tickers/episodes/2026-12-04-ep018.html)
 - [First Tick: SpaceX’s orbital chip bill, plus Salesforce beats, but the forecast misses](https://juw12.github.io/bits-and-tickers/episodes/2026-12-03-ep017.html)
 - [First Tick: Amazon opens up its new AI model, plus BAAJA aims to clear the way for infrastructure](https://juw12.github.io/bits-and-tickers/episodes/2026-12-02-ep016.html)
 - [First Tick: Anthropic pushes back its next training run, plus U.S. warns new Chinese rules pose 'heightened risks' for businesses](https://juw12.github.io/bits-and-tickers/episodes/2026-12-01-ep015.html)
-- [First Tick: China-U.S. AI gap could widen as Washington cracks down on chip access, plus Jensen Huang heads to Congress](https://juw12.github.io/bits-and-tickers/episodes/2026-11-30-ep014.html)
 
 ## Get it on your device
 
