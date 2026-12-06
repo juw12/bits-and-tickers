@@ -1,0 +1,555 @@
+1
+00:00:00,020 --> 00:00:04,670
+Maya: How Nvidia got started, what nearly stopped it, and what you can take from it.
+
+2
+00:00:04,670 --> 00:00:06,150
+Maya: That's today, on Day One.
+
+3
+00:00:15,537 --> 00:00:17,130
+Alex: This is Bits and Tickers.
+
+4
+00:00:17,130 --> 00:00:18,910
+Alex: What got built, and what it's worth.
+
+5
+00:00:18,910 --> 00:00:19,370
+Alex: I'm Alex.
+
+6
+00:00:19,950 --> 00:00:21,130
+Maya: And I'm Maya.
+
+7
+00:00:21,130 --> 00:00:25,650
+Maya: It's Sunday, December 6th, and this is Day One: how one company went from nothing
+
+8
+00:00:25,650 --> 00:00:29,390
+Maya: to a name everyone knows, and what you can borrow from it.
+
+9
+00:00:29,390 --> 00:00:31,150
+Maya: Today, Nvidia.
+
+10
+00:00:31,150 --> 00:00:34,830
+Maya: The history comes from its Wikipedia article, linked in the show notes.
+
+11
+00:00:35,940 --> 00:00:37,800
+Alex: Three chapters: The start.
+
+12
+00:00:37,800 --> 00:00:38,530
+Alex: The middle years.
+
+13
+00:00:38,530 --> 00:00:40,060
+Alex: And the later years.
+
+14
+00:00:40,060 --> 00:00:42,470
+Alex: Then The Playbook: what you can use yourself.
+
+15
+00:00:42,470 --> 00:00:43,230
+Alex: Let's get into it.
+
+16
+00:00:44,770 --> 00:00:51,190
+Alex: It began in late 1992, over a sketch at a Denny’s in East San Jose.
+
+17
+00:00:51,190 --> 00:00:54,390
+Alex: Nvidia was founded the next April by three engineers.
+
+18
+00:00:54,960 --> 00:00:56,010
+Maya: What were they trying to build?
+
+19
+00:00:56,470 --> 00:01:01,110
+Alex: They thought 3D graphics could tackle computing problems that general-purpose
+
+20
+00:01:01,110 --> 00:01:03,040
+Alex: methods struggled with.
+
+21
+00:01:03,040 --> 00:01:05,990
+Alex: And video games gave them a demanding first use.
+
+22
+00:01:06,650 --> 00:01:08,490
+Maya: A diner napkin and a big ambition.
+
+23
+00:01:09,070 --> 00:01:14,150
+Alex: The founders were Jensen Huang, Chris Malachowsky, and Curtis Priem.
+
+24
+00:01:14,150 --> 00:01:19,050
+Alex: Huang was running a division at LSI Logic; the other two were looking to leave Sun.
+
+25
+00:01:19,170 --> 00:01:19,820
+Maya: Hold on.
+
+26
+00:01:19,820 --> 00:01:20,390
+Maya: Who quit first?
+
+27
+00:01:20,930 --> 00:01:25,390
+Alex: Priem resigned first, and that nudged the other two to give notice.
+
+28
+00:01:25,390 --> 00:01:30,430
+Alex: Huang joined him on his 30th birthday; Malachowsky left Sun in early March.
+
+29
+00:01:31,100 --> 00:01:32,530
+Maya: And what did they have to start with?
+
+30
+00:01:32,930 --> 00:01:38,130
+Alex: They began working from Priem’s townhouse with $40,000 in the bank.
+
+31
+00:01:38,130 --> 00:01:41,350
+Alex: Later, they got $20 million in venture funding.
+
+32
+00:01:41,850 --> 00:01:44,150
+Maya: That’s a lean start beside the funding.
+
+33
+00:01:44,150 --> 00:01:49,710
+Maya: But plenty of companies chased gaming graphics; by the late 1990s,
+
+34
+00:01:49,710 --> 00:01:52,370
+Maya: Nvidia and ATI were the two that survived.
+
+35
+00:01:53,050 --> 00:01:57,770
+Maya: The copyable move, to me, is picking a hard problem and a first use that can fund
+
+36
+00:01:57,770 --> 00:01:58,190
+Maya: the work.
+
+37
+00:01:58,190 --> 00:01:59,930
+Maya: What would you take from that?
+
+38
+00:02:00,180 --> 00:02:04,670
+Alex: Make the first application demanding, but useful to a lot of people.
+
+39
+00:02:04,670 --> 00:02:06,930
+Alex: I think that’s the bit you can actually choose.
+
+40
+00:02:07,620 --> 00:02:10,970
+Maya: The fact that they were one of only two left standing isn’t a recipe.
+
+41
+00:02:11,690 --> 00:02:12,270
+Alex: No.
+
+42
+00:02:12,270 --> 00:02:15,370
+Alex: Gaming graphics was a bet on where things were headed,
+
+43
+00:02:15,370 --> 00:02:16,980
+Alex: and timing did some of the work.
+
+44
+00:02:17,620 --> 00:02:18,970
+Maya: Convenient when the bet survives.
+
+45
+00:02:19,620 --> 00:02:24,430
+Alex: You can copy the focus; you can’t copy the timing, or promise the same ending.
+
+46
+00:02:26,030 --> 00:02:30,790
+Maya: After the Xbox deal, Nvidia had to choose where its engineers went—and what it
+
+47
+00:02:30,790 --> 00:02:31,770
+Maya: wanted to build next.
+
+48
+00:02:32,150 --> 00:02:35,940
+Alex: The contract brought a $200 million advance,
+
+49
+00:02:35,940 --> 00:02:39,970
+Alex: but the work pulled top engineers away from other projects.
+
+50
+00:02:39,970 --> 00:02:43,070
+Alex: The GeForce 2 GTS still shipped that summer.
+
+51
+00:02:43,070 --> 00:02:43,890
+Maya: Then 3dfx?
+
+52
+00:02:44,460 --> 00:02:50,170
+Alex: They agreed to acquire its intellectual assets in December 2000; the deal wrapped
+
+53
+00:02:50,170 --> 00:02:51,970
+Alex: up in April 2002.
+
+54
+00:02:52,610 --> 00:02:57,570
+Maya: And the bigger bet was CUDA, a software platform that let GPUs tackle highly
+
+55
+00:02:57,570 --> 00:02:59,740
+Maya: parallel computing jobs.
+
+56
+00:02:59,740 --> 00:03:02,420
+Maya: Nvidia spent over a billion dollars developing it.
+
+57
+00:03:02,760 --> 00:03:05,090
+Alex: Hold on, how does software sell more chips?
+
+58
+00:03:05,500 --> 00:03:09,930
+Maya: More CUDA support drew in developers; their work helped bring further research,
+
+59
+00:03:09,930 --> 00:03:14,290
+Maya: which attracted more developers and raised demand for Nvidia hardware.
+
+60
+00:03:14,290 --> 00:03:20,650
+Maya: The developer count grew from 1 million in 2018 to 5 million by 2024.
+
+61
+00:03:20,650 --> 00:03:22,010
+Alex: That’s a long game.
+
+62
+00:03:22,380 --> 00:03:25,920
+Maya: They also kept adding businesses and buying capabilities,
+
+63
+00:03:25,920 --> 00:03:29,860
+Maya: from MediaQ to Ageia’s PhysX technology.
+
+64
+00:03:29,860 --> 00:03:36,550
+Maya: In 2001, Nvidia joined the S&P 500, so index funds had to hold its shares.
+
+65
+00:03:37,130 --> 00:03:43,130
+Alex: My read is the lasting move was making gaming GPUs useful for AI computing.
+
+66
+00:03:43,130 --> 00:03:50,650
+Alex: By 2025, Nvidia had more than 80% of the GPU market for training and deploying AI
+
+67
+00:03:50,650 --> 00:03:51,090
+Alex: models.
+
+68
+00:03:51,710 --> 00:03:53,610
+Alex: What can you copy if you’re starting today?
+
+69
+00:03:53,990 --> 00:03:58,040
+Maya: Build the thing that makes your core product useful for a neighboring job,
+
+70
+00:03:58,040 --> 00:04:00,510
+Maya: then give people a reason to keep building on it.
+
+71
+00:04:00,910 --> 00:04:02,690
+Alex: But timing did work here, didn’t it?
+
+72
+00:04:03,090 --> 00:04:03,810
+Maya: Sure.
+
+73
+00:04:03,810 --> 00:04:06,330
+Maya: Nvidia already had gaming GPUs,
+
+74
+00:04:06,330 --> 00:04:10,180
+Maya: and AI tasks turned out to suit their parallel design.
+
+75
+00:04:10,180 --> 00:04:12,170
+Maya: You can copy the bet, not the timing.
+
+76
+00:04:12,310 --> 00:04:13,410
+Alex: No magic recipe.
+
+77
+00:04:13,960 --> 00:04:19,130
+Maya: My read is, make a real platform and keep backing it—but don’t confuse a long game
+
+78
+00:04:19,130 --> 00:04:20,330
+Maya: with a guaranteed win.
+
+79
+00:04:21,970 --> 00:04:26,110
+Alex: They folded Cumulus into networking alongside Mellanox,
+
+80
+00:04:26,110 --> 00:04:29,860
+Alex: then went after Arm for $40 billion.
+
+81
+00:04:29,860 --> 00:04:32,890
+Alex: That deal stalled over UK competition concerns.
+
+82
+00:04:33,650 --> 00:04:37,810
+Maya: Hold on, how did they make the jump from buying companies to becoming the market’s
+
+83
+00:04:37,810 --> 00:04:38,690
+Maya: center of gravity?
+
+84
+00:04:39,160 --> 00:04:41,350
+Alex: The chips became cargo for an armored car.
+
+85
+00:04:41,860 --> 00:04:49,310
+Maya: By 2023 they’d crossed a trillion-dollar valuation; in 2024 they passed $2 trillion
+
+86
+00:04:49,310 --> 00:04:53,690
+Maya: and then $3.3 trillion, and joined the Dow.
+
+87
+00:04:54,170 --> 00:05:00,710
+Alex: And Morgan Stanley said the whole 2025 Blackwell production run was already sold.
+
+88
+00:05:00,710 --> 00:05:03,570
+Alex: That’s demand booked before the chips were even made.
+
+89
+00:05:04,100 --> 00:05:06,200
+Maya: The money was showing up in the workforce,
+
+90
+00:05:06,200 --> 00:05:12,670
+Maya: too: half the employees earned over $228,000 in 2023,
+
+91
+00:05:12,670 --> 00:05:15,420
+Maya: and Forbes ranked it third among best places to work.
+
+92
+00:05:15,930 --> 00:05:20,730
+Alex: Then DeepSeek built an advanced model with less cost and computing power,
+
+93
+00:05:20,730 --> 00:05:25,830
+Alex: and Nvidia lost $600 billion in market value in one day.
+
+94
+00:05:25,830 --> 00:05:29,410
+Alex: Was the market suddenly questioning how much hardware AI needs?
+
+95
+00:05:29,970 --> 00:05:36,450
+Maya: That’s the tension: in 2026, Nvidia and Micron were reported to account for about a
+
+96
+00:05:36,450 --> 00:05:40,020
+Maya: third of S&P 500 earnings growth,
+
+97
+00:05:40,020 --> 00:05:44,510
+Maya: while Nvidia was also lining up a major Israeli infrastructure expansion.
+
+98
+00:05:45,010 --> 00:05:51,850
+Alex: More than 200,000 GPUs planned there by 2030, across facilities using its chips,
+
+99
+00:05:51,850 --> 00:05:54,790
+Alex: CPUs, networking gear and software.
+
+100
+00:05:54,790 --> 00:05:58,010
+Alex: From Arm to AI factories, the bet kept getting bigger.
+
+101
+00:05:58,410 --> 00:06:00,040
+Maya: What’s the copyable move for you,
+
+102
+00:06:00,040 --> 00:06:03,510
+Maya: starting today: build something the market already needs,
+
+103
+00:06:03,510 --> 00:06:05,190
+Maya: or keep widening what you can offer?
+
+104
+00:06:05,560 --> 00:06:09,860
+Alex: Copy the focus, not the scale: they kept building around the chips,
+
+105
+00:06:09,860 --> 00:06:12,150
+Alex: from networking to whole AI facilities.
+
+106
+00:06:12,910 --> 00:06:14,440
+Maya: That’s the tidy lesson.
+
+107
+00:06:14,440 --> 00:06:16,560
+Maya: The messy one is that timing did a lot of work.
+
+108
+00:06:17,050 --> 00:06:17,850
+Alex: A lot.
+
+109
+00:06:17,850 --> 00:06:20,200
+Alex: AI demand, Blackwell sold out,
+
+110
+00:06:20,200 --> 00:06:24,170
+Alex: then a trillion-dollar run—none of that was something you could just schedule.
+
+111
+00:06:24,600 --> 00:06:28,800
+Maya: And DeepSeek showed how quickly the market could question the hardware bill.
+
+112
+00:06:28,800 --> 00:06:32,240
+Maya: You can learn from the direction, not count on the same ride.
+
+113
+00:06:32,950 --> 00:06:35,860
+Alex: My read: build toward a real need,
+
+114
+00:06:35,860 --> 00:06:39,870
+Alex: but don’t mistake being in the right place at the right time for a repeatable
+
+115
+00:06:39,870 --> 00:06:40,270
+Alex: blueprint.
+
+116
+00:06:41,990 --> 00:06:43,890
+Alex: That's the story of Nvidia.
+
+117
+00:06:43,890 --> 00:06:44,690
+Alex: Time for The Playbook.
+
+118
+00:06:45,300 --> 00:06:50,080
+Maya: You don’t need the whole plan today; pick one hard problem people actually have,
+
+119
+00:06:50,080 --> 00:06:52,110
+Maya: like Nvidia picked demanding graphics.
+
+120
+00:06:52,310 --> 00:06:54,350
+Alex: What could you build that helps with it?
+
+121
+00:06:54,530 --> 00:06:55,150
+Alex: That’s the spark.
+
+122
+00:06:55,810 --> 00:07:00,510
+Maya: Hold on, don’t try to become everything at once; Nvidia kept building around its
+
+123
+00:07:00,510 --> 00:07:04,930
+Maya: chips, but timing and luck helped, and copying its story guarantees nothing.
+
+124
+00:07:05,450 --> 00:07:05,910
+Alex: Fair.
+
+125
+00:07:05,910 --> 00:07:08,760
+Alex: But you can still take a small step toward a real need.
+
+126
+00:07:08,910 --> 00:07:09,710
+Maya: Small beats grand.
+
+127
+00:07:10,280 --> 00:07:14,710
+Alex: This week, write down one problem you’d like to solve and sketch the simplest thing
+
+128
+00:07:14,710 --> 00:07:16,070
+Alex: that might help.
+
+129
+00:07:16,070 --> 00:07:16,750
+Alex: Start there.
+
+130
+00:07:18,330 --> 00:07:19,610
+Maya: And that's Day One.
+
+131
+00:07:19,610 --> 00:07:22,910
+Maya: Every story we talked about is linked in the show notes.
+
+132
+00:07:22,910 --> 00:07:24,370
+Maya: Got a question for us?
+
+133
+00:07:24,370 --> 00:07:25,930
+Maya: The link to send it is there too.
+
+134
+00:07:26,480 --> 00:07:28,830
+Alex: Next up is First Tick, tomorrow.
+
+135
+00:07:28,830 --> 00:07:34,790
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+136
+00:07:34,790 --> 00:07:37,110
+Alex: From Bits and Tickers, I'm Alex.
+
+137
+00:07:37,110 --> 00:07:37,690
+Alex: Keep building.
+
+138
+00:07:37,830 --> 00:07:38,250
+Maya: I'm Maya.
+
+139
+00:07:38,250 --> 00:07:39,270
+Maya: And keep counting.

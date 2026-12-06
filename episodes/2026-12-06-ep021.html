@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Day One: How Nvidia started, and what to take from it | Bits &amp; Tickers</title>
+<meta name="description" content="In this episode: 0:15 Intro 0:45 Nvidia: the start (Wikipedia) 2:26 Nvidia: the middle years (Wikipedia) 4:22 Nvidia: the later years (Wikipedia) 6:42">
+<meta name="theme-color" content="#1b1a17">
+<link rel="canonical" href="https://juw12.github.io/bits-and-tickers/episodes/2026-12-06-ep021.html">
+<link rel="alternate" type="application/rss+xml" title="Bits &amp; Tickers" href="../feed.xml">
+<link rel="preload" href="../fonts/instrument-serif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:title" content="Day One: How Nvidia started, and what to take from it">
+<meta property="og:image" content="https://juw12.github.io/bits-and-tickers/cover.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "Day One: How Nvidia started, and what to take from it", "url": "https://juw12.github.io/bits-and-tickers/episodes/2026-12-06-ep021.html", "datePublished": "2026-12-06T14:33:32+07:00", "description": "In this episode: 0:15 Intro 0:45 Nvidia: the start (Wikipedia) 2:26 Nvidia: the middle years (Wikipedia) 4:22 Nvidia: the later years (Wikipedia) 6:42 The Playbook Got a question for the show? Send it in and we may answer it on First Tick. Nothing in this episode is financial advice.", "timeRequired": "PT471S", "associatedMedia": {"@type": "AudioObject", "contentUrl": "https://juw12.github.io/bits-and-tickers/audio/2026-12-06-ep021.mp3", "encodingFormat": "audio/mpeg"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Bits & Tickers", "url": "https://juw12.github.io/bits-and-tickers/"}}</script>
+<style>
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("../fonts/geist-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("../fonts/geist-mono-normal.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
+:root {
+  --bg: #f4f1ea; --surface: #fffdf8; --surface-2: #faf7f0; --sunken: #ebe6db; --line: #e1dbcf; --line-strong: #cbc3b3;
+  --ink: #1b1a17; --ink-2: #4a463e; --muted: #6c665d; --accent: #d9481f; --accent-ink: #a8340f; --accent-soft: #f8e3d9;
+  --task: #2f5b8c; --task-soft: #e3ebf4; --journal: #2e7566; --journal-soft: #e0efea; --idea: #b07415; --idea-soft: #f6ead4;
+  --display: "Instrument Serif", Georgia, serif; --font: "Geist", "Segoe UI", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151412; --surface: #1c1b18; --surface-2: #201f1b; --sunken: #121110; --line: #2e2c28; --line-strong: #3d3a35;
+    --ink: #efebe3; --ink-2: #c8c2b6; --muted: #968f83; --accent: #f0764d; --accent-ink: #f59b7a; --accent-soft: #3a2118;
+    --task: #8db4e0; --task-soft: #1d2a38; --journal: #7cc4b1; --journal-soft: #18302a; --idea: #e0b062; --idea-soft: #352a17;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; }
+main { max-width: 780px; margin: 0 auto; padding: 56px 22px 72px; overflow-wrap: anywhere; }
+a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); }
+.eyebrow { margin: 0 0 14px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent-ink); }
+.hero { display: grid; grid-template-columns: 1fr 150px; gap: 28px; align-items: end; padding-bottom: 28px;
+  border-bottom: 1px solid var(--line); }
+.hero img { width: 150px; height: 150px; border-radius: 10px; border: 1px solid var(--line); display: block; }
+h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(52px, 9vw, 84px); line-height: .95;
+  letter-spacing: -0.02em; }
+h1 em { color: var(--accent); }
+.tagline { margin: 14px 0 0; font-family: var(--display); font-style: italic; font-size: 26px; line-height: 1.2; color: var(--ink-2); }
+.about { margin: 22px 0 0; color: var(--ink-2); max-width: 62ch; }
+.listen { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.listen a { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border: 1px solid var(--line-strong);
+  border-radius: 6px; background: var(--surface); color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; }
+.listen a:hover { border-color: var(--accent); color: var(--accent-ink); }
+.listen a.primary { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.section-title { margin: 40px 0 12px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); }
+.formats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.formats li { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  border-top: 3px solid var(--t); font-size: 14px; color: var(--muted); }
+.formats b { display: block; font-family: var(--display); font-weight: 400; font-size: 22px; color: var(--ink); line-height: 1.1; }
+.formats span { display: block; margin-top: 4px; color: var(--ink-2); }
+article { margin: 0 0 14px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.series { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 4px; font-size: 12px;
+  font-weight: 550; background: var(--t-soft, var(--sunken)); color: var(--t, var(--ink-2)); }
+h2 { margin: 10px 0 4px; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.1; letter-spacing: -0.01em; }
+.meta { margin: 0 0 14px; font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+audio { display: block; width: 100%; height: 40px; accent-color: var(--accent); }
+details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+summary:hover { color: var(--ink); }
+.notes { color: var(--ink-2); font-size: 15px; }
+.notes ul { padding-left: 18px; }
+.notes li { margin: 4px 0; }
+.tr-link { margin: 14px 0 0; font-size: 14px; }
+.extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.extras li { padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: 14px; }
+.extras b { display: block; font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.1; color: var(--ink); }
+.extras span { display: block; margin: 6px 0 10px; color: var(--ink-2); }
+.extras a { font-weight: 500; }
+.empty { color: var(--muted); }
+footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--muted); }
+footer a { color: var(--muted); }
+.t-task { --t: var(--task); --t-soft: var(--task-soft); }
+.t-journal { --t: var(--journal); --t-soft: var(--journal-soft); }
+.t-idea { --t: var(--idea); --t-soft: var(--idea-soft); }
+@media (max-width: 560px) {
+  main { padding-top: 32px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero img { width: 104px; height: 104px; order: -1; }
+  .formats { grid-template-columns: 1fr; }
+  article { padding: 16px; }
+  h2 { font-size: 26px; }
+}
+ 
+.ep-back { display: inline-block; margin: 0 0 18px; font-family: var(--mono); font-size: 12px;
+  letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.ep-back:hover { color: var(--accent-ink); }
+h1.ep-title { font-size: clamp(40px, 7vw, 60px); }
+.tr-heading { margin: 30px 0 6px; font-family: var(--mono); font-size: 12px; font-weight: 500;
+  letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.tr-body { margin-top: 4px; }
+.tr-seg { padding: 16px 0; border-top: 1px solid var(--line); }
+.tr-seg:first-child { border-top: none; padding-top: 4px; }
+.tr-seg h3 { margin: 0 0 8px; font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.15; }
+.tr-seg p { margin: 8px 0; color: var(--ink-2); }
+.tr-sp { display: inline-block; min-width: 4.5ch; margin-right: 10px; font-family: var(--mono); font-size: 12px;
+  font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); }
+video.ep-video { display: block; width: 100%; margin: 2px 0 4px; border-radius: 10px; background: #1b1a17; aspect-ratio: 16 / 9; }
+.video-sub { margin: 0 0 18px; font-family: var(--mono); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+<a class="ep-back" href="../">&#8592; All episodes</a>
+<article class="t-idea">
+<span class="series">Day One</span>
+<h1 class="ep-title">How Nvidia started, and what to take from it</h1>
+<p class="meta">Episode 21 · Sun 06 Dec 2026 · 8 min · Day One</p>
+<audio controls preload="none" src="../audio/2026-12-06-ep021.mp3"></audio>
+
+<h2 class="tr-heading">Transcript</h2><div class="tr-body"><section class="tr-seg"><p><span class="tr-sp">Maya</span> How Nvidia got started, what nearly stopped it, and what you can take from it. That&#x27;s today, on Day One.</p></section><section class="tr-seg"><h3>Intro</h3><p><span class="tr-sp">Alex</span> This is Bits and Tickers. What got built, and what it&#x27;s worth. I&#x27;m Alex.</p><p><span class="tr-sp">Maya</span> And I&#x27;m Maya. It&#x27;s Sunday, December 6th, and this is Day One: how one company went from nothing to a name everyone knows, and what you can borrow from it. Today, Nvidia. The history comes from its Wikipedia article, linked in the show notes.</p><p><span class="tr-sp">Alex</span> Three chapters: The start. The middle years. And the later years. Then The Playbook: what you can use yourself. Let&#x27;s get into it.</p></section><section class="tr-seg"><h3><a href="https://en.wikipedia.org/wiki/Nvidia#the-start">Nvidia: the start</a></h3><p><span class="tr-sp">Alex</span> It began in late 1992, over a sketch at a Denny’s in East San Jose. Nvidia was founded the next April by three engineers.</p><p><span class="tr-sp">Maya</span> What were they trying to build?</p><p><span class="tr-sp">Alex</span> They thought 3D graphics could tackle computing problems that general-purpose methods struggled with. And video games gave them a demanding first use.</p><p><span class="tr-sp">Maya</span> A diner napkin and a big ambition.</p><p><span class="tr-sp">Alex</span> The founders were Jensen Huang, Chris Malachowsky, and Curtis Priem. Huang was running a division at LSI Logic; the other two were looking to leave Sun.</p><p><span class="tr-sp">Maya</span> Hold on. Who quit first?</p><p><span class="tr-sp">Alex</span> Priem resigned first, and that nudged the other two to give notice. Huang joined him on his 30th birthday; Malachowsky left Sun in early March.</p><p><span class="tr-sp">Maya</span> And what did they have to start with?</p><p><span class="tr-sp">Alex</span> They began working from Priem’s townhouse with $40,000 in the bank. Later, they got $20 million in venture funding.</p><p><span class="tr-sp">Maya</span> That’s a lean start beside the funding. But plenty of companies chased gaming graphics; by the late 1990s, Nvidia and ATI were the two that survived.</p><p><span class="tr-sp">Maya</span> The copyable move, to me, is picking a hard problem and a first use that can fund the work. What would you take from that?</p><p><span class="tr-sp">Alex</span> Make the first application demanding, but useful to a lot of people. I think that’s the bit you can actually choose.</p><p><span class="tr-sp">Maya</span> The fact that they were one of only two left standing isn’t a recipe.</p><p><span class="tr-sp">Alex</span> No. Gaming graphics was a bet on where things were headed, and timing did some of the work.</p><p><span class="tr-sp">Maya</span> Convenient when the bet survives.</p><p><span class="tr-sp">Alex</span> You can copy the focus; you can’t copy the timing, or promise the same ending.</p></section><section class="tr-seg"><h3><a href="https://en.wikipedia.org/wiki/Nvidia#the-middle-years">Nvidia: the middle years</a></h3><p><span class="tr-sp">Maya</span> After the Xbox deal, Nvidia had to choose where its engineers went—and what it wanted to build next.</p><p><span class="tr-sp">Alex</span> The contract brought a $200 million advance, but the work pulled top engineers away from other projects. The GeForce 2 GTS still shipped that summer.</p><p><span class="tr-sp">Maya</span> Then 3dfx?</p><p><span class="tr-sp">Alex</span> They agreed to acquire its intellectual assets in December 2000; the deal wrapped up in April 2002.</p><p><span class="tr-sp">Maya</span> And the bigger bet was CUDA, a software platform that let GPUs tackle highly parallel computing jobs. Nvidia spent over a billion dollars developing it.</p><p><span class="tr-sp">Alex</span> Hold on, how does software sell more chips?</p><p><span class="tr-sp">Maya</span> More CUDA support drew in developers; their work helped bring further research, which attracted more developers and raised demand for Nvidia hardware. The developer count grew from 1 million in 2018 to 5 million by 2024.</p><p><span class="tr-sp">Alex</span> That’s a long game.</p><p><span class="tr-sp">Maya</span> They also kept adding businesses and buying capabilities, from MediaQ to Ageia’s PhysX technology. In 2001, Nvidia joined the S&amp;P 500, so index funds had to hold its shares.</p><p><span class="tr-sp">Alex</span> My read is the lasting move was making gaming GPUs useful for AI computing. By 2025, Nvidia had more than 80% of the GPU market for training and deploying AI models.</p><p><span class="tr-sp">Alex</span> What can you copy if you’re starting today?</p><p><span class="tr-sp">Maya</span> Build the thing that makes your core product useful for a neighboring job, then give people a reason to keep building on it.</p><p><span class="tr-sp">Alex</span> But timing did work here, didn’t it?</p><p><span class="tr-sp">Maya</span> Sure. Nvidia already had gaming GPUs, and AI tasks turned out to suit their parallel design. You can copy the bet, not the timing.</p><p><span class="tr-sp">Alex</span> No magic recipe.</p><p><span class="tr-sp">Maya</span> My read is, make a real platform and keep backing it—but don’t confuse a long game with a guaranteed win.</p></section><section class="tr-seg"><h3><a href="https://en.wikipedia.org/wiki/Nvidia#the-later-years">Nvidia: the later years</a></h3><p><span class="tr-sp">Alex</span> They folded Cumulus into networking alongside Mellanox, then went after Arm for $40 billion. That deal stalled over UK competition concerns.</p><p><span class="tr-sp">Maya</span> Hold on, how did they make the jump from buying companies to becoming the market’s center of gravity?</p><p><span class="tr-sp">Alex</span> The chips became cargo for an armored car.</p><p><span class="tr-sp">Maya</span> By 2023 they’d crossed a trillion-dollar valuation; in 2024 they passed $2 trillion and then $3.3 trillion, and joined the Dow.</p><p><span class="tr-sp">Alex</span> And Morgan Stanley said the whole 2025 Blackwell production run was already sold. That’s demand booked before the chips were even made.</p><p><span class="tr-sp">Maya</span> The money was showing up in the workforce, too: half the employees earned over $228,000 in 2023, and Forbes ranked it third among best places to work.</p><p><span class="tr-sp">Alex</span> Then DeepSeek built an advanced model with less cost and computing power, and Nvidia lost $600 billion in market value in one day. Was the market suddenly questioning how much hardware AI needs?</p><p><span class="tr-sp">Maya</span> That’s the tension: in 2026, Nvidia and Micron were reported to account for about a third of S&amp;P 500 earnings growth, while Nvidia was also lining up a major Israeli infrastructure expansion.</p><p><span class="tr-sp">Alex</span> More than 200,000 GPUs planned there by 2030, across facilities using its chips, CPUs, networking gear and software. From Arm to AI factories, the bet kept getting bigger.</p><p><span class="tr-sp">Maya</span> What’s the copyable move for you, starting today: build something the market already needs, or keep widening what you can offer?</p><p><span class="tr-sp">Alex</span> Copy the focus, not the scale: they kept building around the chips, from networking to whole AI facilities.</p><p><span class="tr-sp">Maya</span> That’s the tidy lesson. The messy one is that timing did a lot of work.</p><p><span class="tr-sp">Alex</span> A lot. AI demand, Blackwell sold out, then a trillion-dollar run—none of that was something you could just schedule.</p><p><span class="tr-sp">Maya</span> And DeepSeek showed how quickly the market could question the hardware bill. You can learn from the direction, not count on the same ride.</p><p><span class="tr-sp">Alex</span> My read: build toward a real need, but don’t mistake being in the right place at the right time for a repeatable blueprint.</p></section><section class="tr-seg"><h3>The Playbook</h3><p><span class="tr-sp">Alex</span> That&#x27;s the story of Nvidia. Time for The Playbook.</p><p><span class="tr-sp">Maya</span> You don’t need the whole plan today; pick one hard problem people actually have, like Nvidia picked demanding graphics.</p><p><span class="tr-sp">Alex</span> What could you build that helps with it?</p><p><span class="tr-sp">Alex</span> That’s the spark.</p><p><span class="tr-sp">Maya</span> Hold on, don’t try to become everything at once; Nvidia kept building around its chips, but timing and luck helped, and copying its story guarantees nothing.</p><p><span class="tr-sp">Alex</span> Fair. But you can still take a small step toward a real need.</p><p><span class="tr-sp">Maya</span> Small beats grand.</p><p><span class="tr-sp">Alex</span> This week, write down one problem you’d like to solve and sketch the simplest thing that might help. Start there.</p></section><section class="tr-seg"><p><span class="tr-sp">Maya</span> And that&#x27;s Day One. Every story we talked about is linked in the show notes. Got a question for us? The link to send it is there too.</p><p><span class="tr-sp">Alex</span> Next up is First Tick, tomorrow. Two reminders: our voices are made with AI, and nothing here is financial advice. From Bits and Tickers, I&#x27;m Alex. Keep building.</p><p><span class="tr-sp">Maya</span> I&#x27;m Maya. And keep counting.</p></section></div>
+<details open><summary>Show notes</summary><div class="notes"><p>In this episode:</p><ul><li>0:15 Intro</li><li>0:45 <a href="https://en.wikipedia.org/wiki/Nvidia#the-start">Nvidia: the start</a> (Wikipedia)</li><li>2:26 <a href="https://en.wikipedia.org/wiki/Nvidia#the-middle-years">Nvidia: the middle years</a> (Wikipedia)</li><li>4:22 <a href="https://en.wikipedia.org/wiki/Nvidia#the-later-years">Nvidia: the later years</a> (Wikipedia)</li><li>6:42 The Playbook</li></ul><p>Got a question for the show? <a href="mailto:juwpegatron@gmail.com?subject=Question%20for%20Bits%20%26%20Tickers">Send it in</a> and we may answer it on First Tick.</p><p>Nothing in this episode is financial advice.</p></div></details>
+</article>
+<footer>© 2026 Juwen Lie · Nothing in this show is financial advice. · <a href="../feed.xml">RSS</a></footer>
+</main>
+</body>
+</html>
