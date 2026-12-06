@@ -1,0 +1,643 @@
+1
+00:00:00,010 --> 00:00:05,340
+Maya: OpenAI and Anthropic said newly identified cryptography vulnerabilities “aren’t an
+
+2
+00:00:05,340 --> 00:00:06,860
+Maya: immediate threat.”.
+
+3
+00:00:06,860 --> 00:00:09,460
+Maya: That, and nine more stories, on First Tick.
+
+4
+00:00:18,959 --> 00:00:20,580
+Alex: This is Bits and Tickers.
+
+5
+00:00:20,580 --> 00:00:22,440
+Alex: What got built, and what it's worth.
+
+6
+00:00:22,440 --> 00:00:22,840
+Alex: I'm Alex.
+
+7
+00:00:23,490 --> 00:00:24,680
+Maya: And I'm Maya.
+
+8
+00:00:24,680 --> 00:00:28,810
+Maya: It's Sunday, December 6th, and this is First Tick: the day's tech,
+
+9
+00:00:28,810 --> 00:00:33,180
+Maya: AI and market news in about ten minutes, biggest story first.
+
+10
+00:00:33,180 --> 00:00:35,380
+Maya: Everything we talk about is linked in the show notes.
+
+11
+00:00:35,960 --> 00:00:37,660
+Alex: On today's show.
+
+12
+00:00:37,660 --> 00:00:41,420
+Alex: OpenAI and Anthropic find cryptography weaknesses.
+
+13
+00:00:41,420 --> 00:00:44,900
+Alex: Bitcoin slides as AI encryption fears grow.
+
+14
+00:00:44,900 --> 00:00:48,020
+Alex: Nvidia’s filing points back to its own bosses.
+
+15
+00:00:48,020 --> 00:00:52,500
+Alex: Business leaders warn AI boom could be leaving Black Americans behind.
+
+16
+00:00:52,500 --> 00:00:56,820
+Alex: And AI is changing the labor market — even if it’s not killing jobs.
+
+17
+00:00:56,820 --> 00:00:58,040
+Alex: Plus five more.
+
+18
+00:00:58,040 --> 00:00:58,810
+Alex: Let's get into it.
+
+19
+00:01:00,400 --> 00:01:01,990
+Maya: Time for The Ticker.
+
+20
+00:01:01,990 --> 00:01:10,060
+Maya: At Friday's close, the S&P 500 finished at 7,297, down 1.5 percent.
+
+21
+00:01:10,060 --> 00:01:15,840
+Maya: The Nasdaq Composite was down 2.4 percent and the Dow was down 0.8 percent.
+
+22
+00:01:16,270 --> 00:01:20,560
+Alex: And in big tech, Apple had the best day, down 0.3 percent,
+
+23
+00:01:20,560 --> 00:01:25,120
+Alex: while Nvidia was at the other end, down 7.8 percent.
+
+24
+00:01:25,120 --> 00:01:26,740
+Alex: That's a snapshot, not advice.
+
+25
+00:01:27,350 --> 00:01:31,960
+Maya: And from the companies in today's stories: Alphabet closed down 2.2 percent.
+
+26
+00:01:33,520 --> 00:01:38,720
+Alex: TechCrunch reports OpenAI and Anthropic say newly found cryptography
+
+27
+00:01:38,720 --> 00:01:41,470
+Alex: vulnerabilities aren’t an immediate threat.
+
+28
+00:01:41,910 --> 00:01:46,180
+Maya: They say they found the weaknesses separately, while testing unreleased models,
+
+29
+00:01:46,180 --> 00:01:48,680
+Maya: in cryptography that protects the internet.
+
+30
+00:01:49,500 --> 00:01:54,580
+Alex: And the flaw isn’t new: they say it’s in the underlying mathematics and has always
+
+31
+00:01:54,580 --> 00:01:55,200
+Alex: been there.
+
+32
+00:01:55,556 --> 00:01:57,370
+Maya: Who did they disclose their findings to?
+
+33
+00:01:57,940 --> 00:02:02,920
+Alex: OpenAI and Anthropic say they disclosed their findings to the US government.
+
+34
+00:02:03,390 --> 00:02:08,000
+Maya: They also identified themselves as the “frontier SI companies” in the NSA
+
+35
+00:02:08,000 --> 00:02:10,080
+Maya: announcement from December 2nd.
+
+36
+00:02:10,900 --> 00:02:14,770
+Alex: And they say the vulnerabilities don’t affect NIST’s post-quantum standards.
+
+37
+00:02:15,440 --> 00:02:20,220
+Maya: On the back of that, OpenAI and Anthropic say they’re speeding up their move to
+
+38
+00:02:20,220 --> 00:02:21,560
+Maya: post-quantum cryptography.
+
+39
+00:02:21,560 --> 00:02:24,200
+Alex: They won’t share how they found the weaknesses,
+
+40
+00:02:24,200 --> 00:02:29,580
+Alex: and say they’ll tighten security around frontier models and guardrails on
+
+41
+00:02:29,580 --> 00:02:30,760
+Alex: commercial models.
+
+42
+00:02:31,160 --> 00:02:35,510
+Maya: First half of 2027—that’s the migration target now,
+
+43
+00:02:35,510 --> 00:02:38,130
+Maya: and it’s a much firmer horizon than “several years out.”
+
+44
+00:02:39,060 --> 00:02:43,350
+Alex: What nobody has said is how OpenAI’s migration will be carried out.
+
+45
+00:02:43,800 --> 00:02:49,020
+Maya: As we said on Thursday, the unresolved piece is what the NSA’s warning means for
+
+46
+00:02:49,020 --> 00:02:50,720
+Maya: information already collected.
+
+47
+00:02:51,160 --> 00:02:56,240
+Alex: The “aren’t an immediate threat” claim doesn’t fully convince me; the NSA’s warning
+
+48
+00:02:56,240 --> 00:02:57,670
+Alex: leaves the risk hanging.
+
+49
+00:02:59,400 --> 00:03:03,860
+Maya: CNBC reports Bitcoin dropped under $41,000,
+
+50
+00:03:03,860 --> 00:03:08,580
+Maya: nearly losing half its value in a month as fears grew that AI could crack
+
+51
+00:03:08,580 --> 00:03:09,160
+Maya: encryption.
+
+52
+00:03:09,650 --> 00:03:15,840
+Alex: Coin Metrics clocked an early Saturday low of $40,906.74,
+
+53
+00:03:15,840 --> 00:03:22,120
+Alex: before Bitcoin traded back at $42,886.86.
+
+54
+00:03:23,030 --> 00:03:26,760
+Maya: And that dip took it to a level last seen in January 2024.
+
+55
+00:03:27,520 --> 00:03:29,100
+Alex: What’s behind the encryption fears?
+
+56
+00:03:29,530 --> 00:03:33,180
+Maya: The NSA called on businesses to upgrade encryption,
+
+57
+00:03:33,180 --> 00:03:37,120
+Maya: pointing to frontier AI models solving difficult maths problems.
+
+58
+00:03:37,580 --> 00:03:42,710
+Alex: The agency said those abilities could affect digital security systems that protect
+
+59
+00:03:42,710 --> 00:03:44,340
+Alex: communications and infrastructure.
+
+60
+00:03:44,920 --> 00:03:48,420
+Maya: And on Thursday, big tech companies joined in,
+
+61
+00:03:48,420 --> 00:03:51,440
+Maya: urging people to take the NSA’s warning seriously.
+
+62
+00:03:52,020 --> 00:03:56,180
+Alex: The reports leave out what the NSA says businesses should upgrade first.
+
+63
+00:03:56,880 --> 00:04:03,440
+Maya: $100,000—Standard Chartered’s 2027 forecast is still a hefty number,
+
+64
+00:04:03,440 --> 00:04:05,100
+Maya: but that cut is hard to ignore.
+
+65
+00:04:05,660 --> 00:04:10,340
+Alex: As we said yesterday, the next thing to watch is whether Bitcoin’s decentralized
+
+66
+00:04:10,340 --> 00:04:14,140
+Alex: governance can coordinate a response to the encryption risks.
+
+67
+00:04:15,700 --> 00:04:21,760
+Alex: TechCrunch reports that Nvidia’s late 10-Q filing faults senior management as the
+
+68
+00:04:21,760 --> 00:04:25,000
+Alex: investigation involving Jensen Huang continues.
+
+69
+00:04:25,650 --> 00:04:30,760
+Maya: And the filing says senior management didn’t set an appropriate “tone at the top,”
+
+70
+00:04:30,760 --> 00:04:34,060
+Maya: leaving a material weakness in financial-reporting controls.
+
+71
+00:04:34,620 --> 00:04:40,080
+Alex: The company also says senior managers didn’t report relationships that could create
+
+72
+00:04:40,080 --> 00:04:43,000
+Alex: an actual or apparent conflict of interest.
+
+73
+00:04:43,590 --> 00:04:45,210
+Maya: What happened to the hotline reports?
+
+74
+00:04:45,900 --> 00:04:51,540
+Alex: Nvidia said reports to its “Speak Up Hotline” about “the former executive” weren’t
+
+75
+00:04:51,540 --> 00:04:53,800
+Alex: escalated to appropriate personnel.
+
+76
+00:04:54,250 --> 00:05:00,100
+Maya: And the investigation, Nvidia says, is examining possible export-control violations.
+
+77
+00:05:01,700 --> 00:05:07,500
+Maya: CNBC reports business leaders warned the AI boom could leave Black Americans behind.
+
+78
+00:05:08,133 --> 00:05:13,060
+Alex: Ken Chenault said AI’s job should be to “dramatically improve the lives of human
+
+79
+00:05:13,060 --> 00:05:13,660
+Alex: beings.”
+
+80
+00:05:14,000 --> 00:05:16,720
+Maya: And Thasunda Brown Duckett said AI,
+
+81
+00:05:16,720 --> 00:05:19,920
+Maya: culture and human power need to work together for good outcomes.
+
+82
+00:05:20,800 --> 00:05:23,420
+Alex: What did John Hope Bryant call this cultural shift?
+
+83
+00:05:23,910 --> 00:05:28,040
+Maya: He described AI’s potential cultural shift as a “Third Reconstruction.”
+
+84
+00:05:28,690 --> 00:05:30,680
+Alex: On another front, Rev.
+
+85
+00:05:30,680 --> 00:05:35,760
+Alex: Al Sharpton said minority institutions had little meaningful participation in the
+
+86
+00:05:35,760 --> 00:05:37,990
+Alex: Anthropic initial public offering.
+
+87
+00:05:38,480 --> 00:05:43,840
+Maya: And a September McKinsey report projected automation and AI could replace 36
+
+88
+00:05:43,840 --> 00:05:44,840
+Maya: million jobs.
+
+89
+00:05:45,460 --> 00:05:50,560
+Alex: What’s still undecided is whether AI’s potential cultural shift will deliver
+
+90
+00:05:50,560 --> 00:05:52,930
+Alex: positive outcomes for Black Americans.
+
+91
+00:05:54,740 --> 00:06:00,380
+Alex: CNBC reports AI is changing hiring, job hunting and people’s workdays,
+
+92
+00:06:00,380 --> 00:06:03,270
+Alex: without causing massive U.S.
+
+93
+00:06:03,270 --> 00:06:04,120
+Alex: job losses.
+
+94
+00:06:04,750 --> 00:06:10,100
+Maya: Evercore ISI estimates AI can handle 49% of the average U.S.
+
+95
+00:06:10,100 --> 00:06:14,720
+Maya: worker’s job, up from 32% in 2023.
+
+96
+00:06:15,070 --> 00:06:19,120
+Alex: But that earlier figure is still closer to what companies actually use,
+
+97
+00:06:19,120 --> 00:06:22,110
+Alex: since corporate AI rollout is lagging.
+
+98
+00:06:22,630 --> 00:06:24,530
+Maya: What skills are employers valuing more?
+
+99
+00:06:24,770 --> 00:06:30,420
+Alex: ADP chief economist Nela Richardson says employers increasingly value tasks and
+
+100
+00:06:30,420 --> 00:06:32,770
+Alex: skills AI can’t do well.
+
+101
+00:06:33,160 --> 00:06:39,280
+Maya: And Ernst & Young announced $100 million in bonuses for employees with skills like
+
+102
+00:06:39,280 --> 00:06:40,660
+Maya: adaptability and judgement.
+
+103
+00:06:41,420 --> 00:06:43,980
+Alex: That shift shows up in daily routines,
+
+104
+00:06:43,980 --> 00:06:49,480
+Alex: too: Gallup found nearly nine out of 10 frequent workplace AI users said it had
+
+105
+00:06:49,480 --> 00:06:51,220
+Alex: reshaped how they spent their time.
+
+106
+00:06:51,730 --> 00:06:57,720
+Maya: More than 7% of job postings in September mentioned AI—that’s a strikingly large
+
+107
+00:06:57,720 --> 00:06:58,680
+Maya: slice of hiring.
+
+108
+00:06:59,210 --> 00:07:03,910
+Alex: Still unanswered is how Indeed counts an AI-related term in a job posting.
+
+109
+00:07:04,400 --> 00:07:09,300
+Maya: The open question is whether AI keeps adding more jobs than it automates away.
+
+110
+00:07:10,850 --> 00:07:16,380
+Maya: CNBC reports that Otter, Zoom and Granola are making it easier to record and
+
+111
+00:07:16,380 --> 00:07:19,380
+Maya: transcribe work meetings, as legal risks grow.
+
+112
+00:07:19,850 --> 00:07:25,100
+Alex: And Otter CEO Sam Liang calls it “the system of record for meetings.” Does an
+
+113
+00:07:25,100 --> 00:07:26,600
+Alex: attendee list mean consent?
+
+114
+00:07:27,140 --> 00:07:31,300
+Maya: Mark Rasch says it doesn’t—and a host’s consent doesn’t cover people who aren’t
+
+115
+00:07:31,300 --> 00:07:31,940
+Maya: Otter users.
+
+116
+00:07:32,510 --> 00:07:35,580
+Alex: The legal backdrop is California law,
+
+117
+00:07:35,580 --> 00:07:40,360
+Alex: which generally requires everyone’s consent to record a confidential conversation.
+
+118
+00:07:40,980 --> 00:07:46,580
+Maya: And Ryan Eddings says inviting an AI notetaker doesn’t establish that everyone in
+
+119
+00:07:46,580 --> 00:07:48,120
+Maya: the meeting agreed to be recorded.
+
+120
+00:07:48,120 --> 00:07:53,320
+Alex: What I can't find in the reporting is how Otter handles a meeting when someone
+
+121
+00:07:53,320 --> 00:07:55,040
+Alex: hasn’t agreed to be recorded.
+
+122
+00:07:55,540 --> 00:08:01,280
+Maya: $5,000 per violation—that’s the general amount a person injured by a California
+
+123
+00:08:01,280 --> 00:08:07,770
+Maya: Invasion of Privacy Act violation can sue for without proving actual damages.
+
+124
+00:08:07,770 --> 00:08:10,960
+Maya: That price makes the consent question feel less abstract.
+
+125
+00:08:11,970 --> 00:08:16,620
+Alex: With Otter, I’d look for whether participants are asked for permission and told
+
+126
+00:08:16,620 --> 00:08:19,840
+Alex: when a conversation is being recorded and transcribed.
+
+127
+00:08:21,560 --> 00:08:22,820
+Maya: Now, Quick Ticks.
+
+128
+00:08:22,820 --> 00:08:24,080
+Maya: Four more stories, in brief.
+
+129
+00:08:26,000 --> 00:08:31,360
+Alex: Ars Technica reports Chrome will stop trusting certificate authority keys that use
+
+130
+00:08:31,360 --> 00:08:32,720
+Alex: P-256.
+
+131
+00:08:33,750 --> 00:08:38,080
+Maya: After the cutoff, certificate chains with those keys will trigger a full-page
+
+132
+00:08:38,080 --> 00:08:39,020
+Maya: warning in Chrome.
+
+133
+00:08:39,470 --> 00:08:41,720
+Alex: That changes what Chrome trusts,
+
+134
+00:08:41,720 --> 00:08:44,840
+Alex: but the risks of keeping those keys are still unclear.
+
+135
+00:08:46,460 --> 00:08:51,260
+Maya: TechCrunch reports YouTube won’t include fully AI-made tracks in subscription
+
+136
+00:08:51,260 --> 00:08:52,630
+Maya: payouts to artists.
+
+137
+00:08:53,140 --> 00:08:58,100
+Alex: But YouTube isn’t removing or fully demonetizing AI-generated music.
+
+138
+00:08:58,620 --> 00:09:01,940
+Maya: YouTube’s drawing a line around payouts, not the music itself.
+
+139
+00:09:03,680 --> 00:09:09,120
+Alex: Ars Technica reports TikTok can steer teenage boys worried about their looks toward
+
+140
+00:09:09,120 --> 00:09:11,510
+Alex: looksmaxxing and self-harm content.
+
+141
+00:09:12,200 --> 00:09:16,580
+Maya: The Center for Countering Digital Harm blames platforms for spreading harmful
+
+142
+00:09:16,580 --> 00:09:20,080
+Maya: looksmaxxing content, not figures such as Clavicular.
+
+143
+00:09:20,730 --> 00:09:24,120
+Alex: That puts TikTok’s role in the spread at the centre,
+
+144
+00:09:24,120 --> 00:09:28,480
+Alex: while the report says these practices carry serious health risks and offer little
+
+145
+00:09:28,480 --> 00:09:29,020
+Alex: benefit.
+
+146
+00:09:30,590 --> 00:09:36,000
+Maya: The Verge reports Brooklyn art space Pioneer Works is facing backlash after hosting
+
+147
+00:09:36,000 --> 00:09:37,690
+Maya: a Palantir holiday party.
+
+148
+00:09:38,090 --> 00:09:43,280
+Alex: Pioneer Works apologized, saying it “should not have accepted this booking” and
+
+149
+00:09:43,280 --> 00:09:45,980
+Alex: Palantir’s mission is “misaligned with ours.”
+
+150
+00:09:46,740 --> 00:09:49,220
+Maya: That apology sets a clear line,
+
+151
+00:09:49,220 --> 00:09:53,620
+Maya: but how Pioneer Works will judge future corporate rentals is still taking shape.
+
+152
+00:09:54,759 --> 00:09:56,160
+Maya: And that's First Tick.
+
+153
+00:09:56,160 --> 00:09:59,380
+Maya: Every story we talked about is linked in the show notes.
+
+154
+00:09:59,380 --> 00:10:01,000
+Maya: Got a question for us?
+
+155
+00:10:01,000 --> 00:10:03,020
+Maya: The link to send it is there too.
+
+156
+00:10:03,450 --> 00:10:05,180
+Alex: Next up is First Tick, tomorrow.
+
+157
+00:10:05,180 --> 00:10:11,060
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+158
+00:10:11,060 --> 00:10:13,490
+Alex: From Bits and Tickers, I'm Alex.
+
+159
+00:10:13,490 --> 00:10:14,540
+Alex: Keep building.
+
+160
+00:10:14,540 --> 00:10:15,040
+Maya: I'm Maya.
+
+161
+00:10:15,040 --> 00:10:16,100
+Maya: And keep counting.
