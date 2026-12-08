@@ -1,0 +1,651 @@
+1
+00:00:00,010 --> 00:00:06,040
+Maya: A DoorDash data breach exposed more than 273 million users’ addresses.
+
+2
+00:00:06,040 --> 00:00:08,870
+Maya: That, and nine more stories, on First Tick.
+
+3
+00:00:18,330 --> 00:00:20,020
+Alex: This is Bits and Tickers.
+
+4
+00:00:20,020 --> 00:00:21,740
+Alex: What got built, and what it's worth.
+
+5
+00:00:21,740 --> 00:00:22,170
+Alex: I'm Alex.
+
+6
+00:00:22,880 --> 00:00:24,000
+Maya: And I'm Maya.
+
+7
+00:00:24,000 --> 00:00:28,240
+Maya: It's Tuesday, December 8th, and this is First Tick: the day's tech,
+
+8
+00:00:28,240 --> 00:00:32,590
+Maya: AI and market news in about ten minutes, biggest story first.
+
+9
+00:00:32,590 --> 00:00:34,750
+Maya: Everything we talk about is linked in the show notes.
+
+10
+00:00:35,450 --> 00:00:36,960
+Alex: On today's show.
+
+11
+00:00:36,960 --> 00:00:40,260
+Alex: DoorDash addresses exposed in breach.
+
+12
+00:00:40,260 --> 00:00:43,880
+Alex: SpaceX and Tesla talks hit a valuation wall.
+
+13
+00:00:43,880 --> 00:00:46,900
+Alex: Blue Origin brings in a mountain of money.
+
+14
+00:00:46,900 --> 00:00:49,920
+Alex: Nvidia’s deal and DeepSeek’s catch-up.
+
+15
+00:00:49,920 --> 00:00:53,680
+Alex: And Vance says Huang’s testimony backs export controls.
+
+16
+00:00:53,680 --> 00:00:54,940
+Alex: Plus five more.
+
+17
+00:00:54,940 --> 00:00:55,690
+Alex: Let's get into it.
+
+18
+00:00:57,260 --> 00:00:58,880
+Maya: Time for The Ticker.
+
+19
+00:00:58,880 --> 00:01:06,900
+Maya: At Monday's close, the S&P 500 finished at 7,223, down 1.0 percent.
+
+20
+00:01:06,900 --> 00:01:12,900
+Maya: The Nasdaq Composite was down 1.5 percent and the Dow was down 0.7 percent.
+
+21
+00:01:13,320 --> 00:01:17,840
+Alex: And in big tech, Meta had the best day, up 4.0 percent,
+
+22
+00:01:17,840 --> 00:01:21,920
+Alex: while Tesla was at the other end, down 10.4 percent.
+
+23
+00:01:21,920 --> 00:01:23,540
+Alex: That's a snapshot, not advice.
+
+24
+00:01:24,535 --> 00:01:29,700
+Maya: And from the companies in today's stories: Nvidia closed down 5.7 percent.
+
+25
+00:01:31,210 --> 00:01:37,440
+Alex: TechCrunch reports that a DoorDash breach exposed the addresses of more than 273
+
+26
+00:01:37,440 --> 00:01:38,900
+Alex: million users.
+
+27
+00:01:39,550 --> 00:01:43,740
+Maya: And the stolen records had more than addresses: they included names,
+
+28
+00:01:43,740 --> 00:01:46,860
+Maya: email addresses, phone numbers, and delivery locations.
+
+29
+00:01:47,540 --> 00:01:52,100
+Alex: Have I Been Pwned, run by security researcher Troy Hunt,
+
+30
+00:01:52,100 --> 00:01:54,320
+Alex: got hold of a copy of the stolen data.
+
+31
+00:01:54,320 --> 00:01:55,400
+Maya: When did the breach happen?
+
+32
+00:01:55,560 --> 00:01:56,580
+Alex: It happened in November.
+
+33
+00:01:57,010 --> 00:02:02,300
+Maya: DoorDash says hackers used AI tools to get access to information about its users.
+
+34
+00:02:02,940 --> 00:02:08,260
+Alex: And DoorDash says they got in through an unspecified vulnerability; the company
+
+35
+00:02:08,260 --> 00:02:12,150
+Alex: shut down the unauthorized access and patched affected systems.
+
+36
+00:02:12,980 --> 00:02:16,640
+Maya: The company says it doesn’t know who the hackers were or what they wanted.
+
+37
+00:02:17,240 --> 00:02:22,580
+Alex: As for the response, a spokesperson didn’t say how many users were notified or
+
+38
+00:02:22,580 --> 00:02:26,340
+Alex: whether DoorDash disputes Have I Been Pwned’s figure.
+
+39
+00:02:27,220 --> 00:02:32,560
+Maya: 4.9 million records—that’s a lot of information in a separate DoorDash incident.
+
+40
+00:02:32,960 --> 00:02:38,460
+Alex: The AI-tools claim doesn’t convince me yet; DoorDash hasn’t said how they were used.
+
+41
+00:02:40,030 --> 00:02:45,660
+Maya: CNBC reports SpaceX and Tesla have ended merger talks; their special committees
+
+42
+00:02:45,660 --> 00:02:48,580
+Maya: couldn’t agree on terms, including valuation.
+
+43
+00:02:49,400 --> 00:02:53,040
+Alex: SpaceX said it’d keep pursuing its stand-alone strategy and mission.
+
+44
+00:02:53,470 --> 00:02:57,240
+Maya: And those committees were set up to examine a possible merger,
+
+45
+00:02:57,240 --> 00:02:59,960
+Maya: as Musk said on Tesla’s October earnings call.
+
+46
+00:03:00,440 --> 00:03:01,800
+Alex: Was price where they got stuck?
+
+47
+00:03:02,200 --> 00:03:06,700
+Maya: That’s what people involved told CNBC: the two sides couldn’t agree on price.
+
+48
+00:03:07,210 --> 00:03:12,150
+Alex: And in regular trading Monday, Tesla shares fell 10.36%,
+
+49
+00:03:12,150 --> 00:03:17,360
+Alex: while SpaceX shares dropped 2.89%, CNBC reported.
+
+50
+00:03:18,220 --> 00:03:24,700
+Maya: CNBC also reported the proposed premium for Tesla stock ranged from 10% to 30%.
+
+51
+00:03:25,670 --> 00:03:30,300
+Alex: What nobody has said is what SpaceX and Tesla each valued the other at.
+
+52
+00:03:30,800 --> 00:03:35,540
+Maya: Before Christmas—that hoped-for deadline stands out, even with no agreed price.
+
+53
+00:03:36,210 --> 00:03:41,210
+Alex: The terms of a possible merger are still undecided; that’s the piece to watch.
+
+54
+00:03:42,840 --> 00:03:47,580
+Alex: TechCrunch reports Blue Origin brought in more than $10 billion in its first
+
+55
+00:03:47,580 --> 00:03:49,700
+Alex: outside funding round.
+
+56
+00:03:49,700 --> 00:03:57,400
+Alex: TechCrunch puts its value above $140 billion; CNBC puts it at roughly $140 billion.
+
+57
+00:03:58,280 --> 00:04:04,600
+Maya: Jeff Bezos and Coatue led the round, joined by Nvidia, OpenAI, Accel,
+
+58
+00:04:04,600 --> 00:04:08,220
+Maya: Fidelity Management & Research Company, and major investment banks.
+
+59
+00:04:08,570 --> 00:04:13,070
+Alex: And Bezos had been paying for Blue Origin for more than two decades,
+
+60
+00:04:13,070 --> 00:04:16,080
+Alex: historically using money from selling Amazon stock.
+
+61
+00:04:16,660 --> 00:04:18,340
+Maya: What did Dave Limp call it?
+
+62
+00:04:18,340 --> 00:04:18,760
+Maya: “Confidence”?
+
+63
+00:04:19,230 --> 00:04:23,680
+Alex: The CEO called the funding “a vote of confidence in our mission and our team.”
+
+64
+00:04:24,100 --> 00:04:29,060
+Maya: Beyond that vote, Blue Origin plans to speed up New Glenn manufacturing and launch
+
+65
+00:04:29,060 --> 00:04:35,220
+Maya: more often; CNBC also reports plans for TeraWave satellite internet and Project
+
+66
+00:04:35,220 --> 00:04:35,700
+Maya: Sunrise.
+
+67
+00:04:36,400 --> 00:04:42,640
+Alex: And New Glenn’s already had a start: its first launch was in January 2025,
+
+68
+00:04:42,640 --> 00:04:47,880
+Alex: with two early successes, including landing a first-stage booster on a drone ship.
+
+69
+00:04:48,460 --> 00:04:55,270
+Maya: May 2026—a rocket exploding during a test makes that price feel like a serious bet,
+
+70
+00:04:55,270 --> 00:04:56,680
+Maya: not a clean victory lap.
+
+71
+00:04:57,172 --> 00:05:01,880
+Alex: The reports leave out what the May test failure means for Blue Origin’s New Glenn.
+
+72
+00:05:02,370 --> 00:05:07,160
+Maya: For Blue Origin, the next thing to watch is whether New Glenn returns to flight in
+
+73
+00:05:07,160 --> 00:05:08,440
+Maya: 2027.
+
+74
+00:05:10,140 --> 00:05:14,780
+Maya: TechCrunch reports that Nvidia’s private arrangement with Chinese regulators over
+
+75
+00:05:14,780 --> 00:05:18,160
+Maya: Mellanox helped Chinese AI labs catch up.
+
+76
+00:05:18,640 --> 00:05:24,620
+Alex: DeepSeek said it used tech covered by that deal to train a frontier LLM in 2024.
+
+77
+00:05:25,404 --> 00:05:30,540
+Maya: And that access was built into the approval: Chinese regulators cleared Nvidia’s
+
+78
+00:05:30,540 --> 00:05:37,020
+Maya: $6.9 billion Mellanox acquisition only after Nvidia agreed to private provisions
+
+79
+00:05:37,020 --> 00:05:39,800
+Maya: protecting China’s access to the technology.
+
+80
+00:05:40,360 --> 00:05:42,590
+Alex: What did one provision keep from being moved?
+
+81
+00:05:43,020 --> 00:05:48,160
+Maya: One term kept Mellanox’s critical technology from being moved to the United States.
+
+82
+00:05:48,750 --> 00:05:55,160
+Alex: The hardware in the picture was Nvidia H800 chips; DeepSeek used them for V3
+
+83
+00:05:55,160 --> 00:05:59,820
+Alex: training, though exports to China were restricted in 2023.
+
+84
+00:06:00,420 --> 00:06:03,860
+Maya: And DeepSeek put V3’s training bill at just under $6 million.
+
+85
+00:06:04,900 --> 00:06:08,280
+Alex: Still unanswered is whether Nvidia will comment on the deal.
+
+86
+00:06:09,120 --> 00:06:14,160
+Maya: Nvidia had not responded to TechCrunch’s request for comment—that silence leaves
+
+87
+00:06:14,160 --> 00:06:16,620
+Maya: the money story without Nvidia’s side.
+
+88
+00:06:17,120 --> 00:06:21,720
+Alex: What to watch is whether Nvidia responds to TechCrunch’s request for comment.
+
+89
+00:06:23,460 --> 00:06:30,200
+Alex: CNBC reports JD Vance says Jensen Huang’s testimony is a reason for Congress to
+
+90
+00:06:30,200 --> 00:06:31,900
+Alex: tighten export controls.
+
+91
+00:06:32,260 --> 00:06:37,120
+Maya: Huang told lawmakers Vance had said the administration would reassure Nvidia’s
+
+92
+00:06:37,120 --> 00:06:39,780
+Maya: board that Huang could return to his former role.
+
+93
+00:06:40,220 --> 00:06:44,980
+Alex: Vance’s account was narrower: Huang had only been told he wasn’t under
+
+94
+00:06:44,980 --> 00:06:47,500
+Alex: investigation by the Department of Justice.
+
+95
+00:06:48,130 --> 00:06:49,620
+Maya: And what did Vance say about the truth?
+
+96
+00:06:50,100 --> 00:06:54,500
+Alex: He said, “We just told the truth,” and argued people shouldn’t be tried in “the
+
+97
+00:06:54,500 --> 00:06:55,660
+Alex: court of public opinion.”
+
+98
+00:06:56,090 --> 00:07:00,780
+Maya: And Vance said Huang’s hearings showed “everybody” should focus on keeping advanced
+
+99
+00:07:00,780 --> 00:07:02,800
+Maya: technology out of “the wrong hands.”
+
+100
+00:07:03,220 --> 00:07:07,920
+Alex: That lines up with a push from the House Foreign Affairs Committee’s Republican
+
+101
+00:07:07,920 --> 00:07:11,620
+Alex: majority to put export controls in this year’s NDAA.
+
+102
+00:07:12,060 --> 00:07:16,900
+Maya: Tuesday and Thursday — Huang’s testimony came in two very different settings,
+
+103
+00:07:16,900 --> 00:07:18,170
+Maya: and that split stands out.
+
+104
+00:07:19,790 --> 00:07:24,940
+Maya: TechCrunch reports Reddit is narrowing teens’ access to chat, mature content,
+
+105
+00:07:24,940 --> 00:07:27,880
+Maya: public profiles, followers, and other features.
+
+106
+00:07:28,480 --> 00:07:34,160
+Alex: Those limits cover accounts Reddit predicts belong to users aged 13 to 17,
+
+107
+00:07:34,160 --> 00:07:36,360
+Alex: and anyone who says they’re under 18.
+
+108
+00:07:36,730 --> 00:07:41,780
+Maya: And Reddit’s age-prediction model looks at account age and the associated email; it
+
+109
+00:07:41,780 --> 00:07:44,560
+Maya: may also weigh posts, comments, and subscriptions.
+
+110
+00:07:45,240 --> 00:07:46,980
+Alex: What can teens do with chat requests?
+
+111
+00:07:47,508 --> 00:07:51,180
+Maya: They can send requests, but other users can’t send requests to them.
+
+112
+00:07:51,580 --> 00:07:57,160
+Alex: And under that age, NSFW content is blocked, and Safe Search can’t be switched off.
+
+113
+00:07:57,680 --> 00:08:00,200
+Maya: For adults wrongly flagged as teens,
+
+114
+00:08:00,200 --> 00:08:04,980
+Maya: age checks are available through app stores where offered or Persona; TechCrunch
+
+115
+00:08:04,980 --> 00:08:09,220
+Maya: says Reddit plans to add k-ID in early 2027.
+
+116
+00:08:09,770 --> 00:08:14,480
+Alex: What I can't find in the reporting is how Reddit handles an adult who can’t use
+
+117
+00:08:14,480 --> 00:08:15,540
+Alex: those age checks.
+
+118
+00:08:17,200 --> 00:08:18,520
+Maya: Now, Quick Ticks.
+
+119
+00:08:18,520 --> 00:08:19,840
+Maya: Four more stories, in brief.
+
+120
+00:08:21,580 --> 00:08:27,270
+Alex: TechCrunch reports the New York Times is buying Letterboxd for $330 million,
+
+121
+00:08:27,270 --> 00:08:28,100
+Alex: all in cash.
+
+122
+00:08:29,060 --> 00:08:33,560
+Maya: Letterboxd has more than 35 million members, and over half are under 35.
+
+123
+00:08:34,220 --> 00:08:37,060
+Alex: That gives the Times a younger audience,
+
+124
+00:08:37,060 --> 00:08:40,720
+Alex: but what Letterboxd’s independence means for the deal isn’t clear.
+
+125
+00:08:42,330 --> 00:08:48,240
+Maya: MIT Technology Review reports that mixed messages made it hard to tell how worried
+
+126
+00:08:48,240 --> 00:08:50,760
+Maya: people should be about AI and encryption.
+
+127
+00:08:51,300 --> 00:08:56,190
+Alex: Anthropic researchers using Claude cracked lattice-based cryptography,
+
+128
+00:08:56,190 --> 00:09:00,340
+Alex: but only with a quantum computer far larger than anyone could build.
+
+129
+00:09:00,930 --> 00:09:04,130
+Maya: That leaves Claude’s cryptography work as a warning,
+
+130
+00:09:04,130 --> 00:09:07,520
+Maya: not evidence that internet encryption is under immediate threat.
+
+131
+00:09:09,180 --> 00:09:14,700
+Alex: Ars Technica reports California wants wireless providers to map expected signal
+
+132
+00:09:14,700 --> 00:09:17,380
+Alex: indoors, in vehicles and outdoors.
+
+133
+00:09:17,970 --> 00:09:22,520
+Maya: The California Public Utilities Commission adopted the requirement in a
+
+134
+00:09:22,520 --> 00:09:24,280
+Maya: five-to-zero vote on Thursday.
+
+135
+00:09:24,760 --> 00:09:28,310
+Alex: That gives people a clearer picture of expected coverage,
+
+136
+00:09:28,310 --> 00:09:31,170
+Alex: but the rule’s enforcement could still face a challenge.
+
+137
+00:09:32,890 --> 00:09:38,100
+Maya: CNBC reports Musk says SpaceX could get its first shares to Trump Accounts in about
+
+138
+00:09:38,100 --> 00:09:38,400
+Maya: a week.
+
+139
+00:09:39,000 --> 00:09:44,510
+Alex: SpaceX pledged a newly issued Class A common share to every active Trump Account,
+
+140
+00:09:44,510 --> 00:09:46,600
+Alex: and Musk is matching the gift himself.
+
+141
+00:09:47,110 --> 00:09:51,700
+Maya: That sets out the offer, but how many accounts qualify as active is still unclear.
+
+142
+00:09:53,380 --> 00:09:54,500
+Alex: That's the news.
+
+143
+00:09:54,500 --> 00:09:55,320
+Alex: Time for The Takeaway.
+
+144
+00:09:55,970 --> 00:10:00,820
+Maya: The New York Times’ Letterboxd deal shows how much value a loyal audience can carry.
+
+145
+00:10:01,160 --> 00:10:05,980
+Alex: I see the risk differently: Letterboxd’s identity depends on its members,
+
+146
+00:10:05,980 --> 00:10:06,960
+Alex: not just its owner.
+
+147
+00:10:07,580 --> 00:10:12,140
+Maya: I think Reddit’s teen restrictions will be underrated because they reshape access
+
+148
+00:10:12,140 --> 00:10:13,480
+Maya: across so many features.
+
+149
+00:10:14,300 --> 00:10:19,520
+Alex: I agree, but DoorDash’s breach stands out to me because delivery locations were
+
+150
+00:10:19,520 --> 00:10:20,020
+Alex: exposed.
+
+151
+00:10:20,720 --> 00:10:25,140
+Maya: I'll be watching how Reddit applies its teen restrictions to public profiles and
+
+152
+00:10:25,140 --> 00:10:25,420
+Maya: chat.
+
+153
+00:10:26,320 --> 00:10:31,220
+Alex: I'm keeping an eye on whether DoorDash explains how the exposed data was protected.
+
+154
+00:10:32,850 --> 00:10:34,160
+Maya: And that's First Tick.
+
+155
+00:10:34,160 --> 00:10:37,420
+Maya: Every story we talked about is linked in the show notes.
+
+156
+00:10:37,420 --> 00:10:38,850
+Maya: Got a question for us?
+
+157
+00:10:38,850 --> 00:10:40,320
+Maya: The link to send it is there too.
+
+158
+00:10:40,900 --> 00:10:43,080
+Alex: Next up is First Tick, tomorrow.
+
+159
+00:10:43,080 --> 00:10:48,790
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+160
+00:10:48,790 --> 00:10:51,020
+Alex: From Bits and Tickers, I'm Alex.
+
+161
+00:10:51,020 --> 00:10:51,560
+Alex: Keep building.
+
+162
+00:10:51,720 --> 00:10:52,160
+Maya: I'm Maya.
+
+163
+00:10:52,160 --> 00:10:53,180
+Maya: And keep counting.
