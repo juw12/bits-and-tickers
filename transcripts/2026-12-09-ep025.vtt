@@ -1,0 +1,721 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:03.060
+<v Alex>Utah can pursue Kalshi over gambling laws.
+
+2
+00:00:03.060 --> 00:00:05.440
+<v Alex>That, and nine more stories, on First Tick.
+
+3
+00:00:14.245 --> 00:00:16.100
+<v Alex>This is Bits and Tickers.
+
+4
+00:00:16.100 --> 00:00:18.260
+<v Alex>What got built, and what it's worth.
+
+5
+00:00:18.260 --> 00:00:18.730
+<v Alex>I'm Alex.
+
+6
+00:00:19.280 --> 00:00:20.440
+<v Maya>And I'm Maya.
+
+7
+00:00:20.440 --> 00:00:24.630
+<v Maya>It's Wednesday, December 9th, and this is First Tick: the day's tech,
+
+8
+00:00:24.630 --> 00:00:28.980
+<v Maya>AI and market news in about ten minutes, biggest story first.
+
+9
+00:00:28.980 --> 00:00:31.110
+<v Maya>Everything we talk about is linked in the show notes.
+
+10
+00:00:31.780 --> 00:00:36.000
+<v Alex>Today is an interview edition: Maya has read the reports, and I ask the questions.
+
+11
+00:00:36.000 --> 00:00:37.140
+<v Alex>On today's show.
+
+12
+00:00:37.140 --> 00:00:40.390
+<v Alex>Utah can pursue Kalshi over gambling laws.
+
+13
+00:00:40.390 --> 00:00:43.500
+<v Alex>Microsoft says AI needs safety rules.
+
+14
+00:00:43.500 --> 00:00:46.800
+<v Alex>Nvidia hears about chip diversions from reporters.
+
+15
+00:00:46.800 --> 00:00:50.380
+<v Alex>Anthropic draws a line around Claude and cryptography.
+
+16
+00:00:50.380 --> 00:00:53.240
+<v Alex>And Mecka’s fast-moving robot data round.
+
+17
+00:00:53.240 --> 00:00:54.460
+<v Alex>Plus five more.
+
+18
+00:00:54.460 --> 00:00:55.220
+<v Alex>Let's get into it.
+
+19
+00:00:56.800 --> 00:00:58.380
+<v Maya>Time for The Ticker.
+
+20
+00:00:58.380 --> 00:01:05.800
+<v Maya>At Tuesday's close, the S&amp;P 500 finished at 7,257, up 0.5 percent.
+
+21
+00:01:05.800 --> 00:01:12.200
+<v Maya>The Nasdaq Composite was up 0.8 percent and the Dow was up 0.6 percent.
+
+22
+00:01:12.960 --> 00:01:17.080
+<v Alex>And in big tech, Meta had the best day, up 4.0 percent,
+
+23
+00:01:17.080 --> 00:01:21.460
+<v Alex>while Tesla was at the other end, down 10.4 percent.
+
+24
+00:01:21.460 --> 00:01:23.100
+<v Alex>That's a snapshot, not advice.
+
+25
+00:01:23.610 --> 00:01:29.320
+<v Maya>And from the companies in today's stories: Microsoft closed up 1.9 percent and
+
+26
+00:01:29.320 --> 00:01:32.180
+<v Maya>Nvidia closed down 5.7 percent.
+
+27
+00:01:33.690 --> 00:01:39.610
+<v Alex>Ars Technica reports that a federal judge ruled the Trump administration can’t stop
+
+28
+00:01:39.610 --> 00:01:43.080
+<v Alex>Utah from enforcing its gambling laws against Kalshi.
+
+29
+00:01:43.500 --> 00:01:48.300
+<v Maya>And the government’s request for a temporary restraining order was turned down by
+
+30
+00:01:48.300 --> 00:01:51.240
+<v Maya>US District Judge Robert Shelby.
+
+31
+00:01:51.240 --> 00:01:56.490
+<v Maya>It wanted to stop Utah from taking criminal or civil action against Kalshi.
+
+32
+00:01:56.490 --> 00:01:59.850
+<v Maya>Utah has filed a civil lawsuit against the company,
+
+33
+00:01:59.850 --> 00:02:03.200
+<v Maya>along with criminal charges against Kalshi and its founders.
+
+34
+00:02:03.900 --> 00:02:05.680
+<v Alex>What was the administration’s argument?
+
+35
+00:02:06.270 --> 00:02:11.040
+<v Maya>The administration said only the Commodity Futures Trading Commission can regulate
+
+36
+00:02:11.040 --> 00:02:12.650
+<v Maya>prediction markets.
+
+37
+00:02:12.650 --> 00:02:14.060
+<v Maya>Shelby rejected that claim.
+
+38
+00:02:14.660 --> 00:02:16.400
+<v Alex>What did Shelby say about the contracts?
+
+39
+00:02:16.960 --> 00:02:21.900
+<v Maya>He wrote that Kalshi’s sports event contracts “lack the underlying economic nexus
+
+40
+00:02:21.900 --> 00:02:27.540
+<v Maya>that distinguishes swaps from ordinary wagers.” The ruling came down on Friday.
+
+41
+00:02:28.020 --> 00:02:32.680
+<v Alex>What nobody’s said is whether Kalshi’s sports event contracts are treated the same
+
+42
+00:02:32.680 --> 00:02:36.360
+<v Alex>way across Utah’s civil lawsuit and criminal charges.
+
+43
+00:02:36.980 --> 00:02:42.320
+<v Maya>Utah’s civil lawsuit and criminal charges put Kalshi on the receiving end here;
+
+44
+00:02:42.320 --> 00:02:45.440
+<v Maya>that price is the legal exposure named in the story.
+
+45
+00:02:47.060 --> 00:02:53.300
+<v Alex>CNBC reports Microsoft president Brad Smith says AI is “slipping beyond our
+
+46
+00:02:53.300 --> 00:02:56.520
+<v Alex>control,” and he’s calling for safety regulation.
+
+47
+00:02:57.030 --> 00:03:02.380
+<v Maya>He wants the government to evaluate advanced AI models and have legal power to stop
+
+48
+00:03:02.380 --> 00:03:04.760
+<v Maya>releases it judges too dangerous.
+
+49
+00:03:05.380 --> 00:03:07.040
+<v Alex>What limits does Nadella support?
+
+50
+00:03:07.390 --> 00:03:13.180
+<v Maya>Microsoft CEO Satya Nadella backs legal limits on developing and using the most
+
+51
+00:03:13.180 --> 00:03:15.960
+<v Maya>dangerous AI capabilities.
+
+52
+00:03:15.960 --> 00:03:21.820
+<v Maya>And Smith says the AI sector has built a system no one inside it controls or feels
+
+53
+00:03:21.820 --> 00:03:23.480
+<v Maya>fully accountable for addressing.
+
+54
+00:03:23.980 --> 00:03:27.210
+<v Alex>What else does Microsoft want cloud providers to do?
+
+55
+00:03:27.560 --> 00:03:32.440
+<v Maya>Microsoft also wants cloud providers to know which customers are accessing AI
+
+56
+00:03:32.440 --> 00:03:35.020
+<v Maya>models, Nadella said.
+
+57
+00:03:35.020 --> 00:03:40.080
+<v Maya>Smith points to approaches used in frontier industries like nuclear and biological
+
+58
+00:03:40.080 --> 00:03:42.500
+<v Maya>sectors for regulating AI.
+
+59
+00:03:43.090 --> 00:03:48.160
+<v Alex>What nobody has said is whether Microsoft’s own AI models would face the same
+
+60
+00:03:48.160 --> 00:03:48.660
+<v Alex>standard.
+
+61
+00:03:49.070 --> 00:03:53.360
+<v Maya>Smith said government should be able to delay a model’s release and require
+
+62
+00:03:53.360 --> 00:03:57.420
+<v Maya>additional safety improvements before public availability.
+
+63
+00:03:57.420 --> 00:04:00.800
+<v Maya>That’s a lot of authority over the moment a model reaches the public.
+
+64
+00:04:01.650 --> 00:04:07.180
+<v Alex>The claim that AI is slipping beyond control doesn’t convince me yet; the reports
+
+65
+00:04:07.180 --> 00:04:09.660
+<v Alex>give no example of what’s out of control.
+
+66
+00:04:11.400 --> 00:04:16.320
+<v Alex>TechCrunch reports Nvidia has been learning about chip diversion from journalists.
+
+67
+00:04:17.013 --> 00:04:23.300
+<v Maya>And a New York Times story in October 2025 alerted many senior executives to
+
+68
+00:04:23.300 --> 00:04:24.340
+<v Maya>trouble at Megaspeed.
+
+69
+00:04:24.800 --> 00:04:26.580
+<v Alex>Where did Bloomberg find the processors?
+
+70
+00:04:27.160 --> 00:04:32.160
+<v Maya>Bloomberg journalists traced diverted Blackwell processors linked to Megaspeed to a
+
+71
+00:04:32.160 --> 00:04:35.090
+<v Maya>data center on the Yangtze River Delta.
+
+72
+00:04:35.090 --> 00:04:38.810
+<v Maya>The report says the Commerce Department enforces U.S.
+
+73
+00:04:38.810 --> 00:04:39.720
+<v Maya>export controls.
+
+74
+00:04:40.300 --> 00:04:42.060
+<v Alex>What did lawmakers ask Teter about?
+
+75
+00:04:42.430 --> 00:04:47.860
+<v Maya>Lawmakers asked Nvidia general counsel Tim Teter why newspaper stories had revealed
+
+76
+00:04:47.860 --> 00:04:52.460
+<v Maya>information that seemed new to Nvidia and its CEO.
+
+77
+00:04:52.460 --> 00:04:56.940
+<v Maya>He said reporters had uncovered links between people and entities that were “not as
+
+78
+00:04:56.940 --> 00:04:58.480
+<v Maya>easily seen on the surface.”
+
+79
+00:04:59.050 --> 00:05:03.580
+<v Alex>The reports leave out what Nvidia knew about Megaspeed before the Times story.
+
+80
+00:05:04.100 --> 00:05:08.880
+<v Maya>“Much better than the investigative reporters” is a big claim from Teter; the
+
+81
+00:05:08.880 --> 00:05:11.240
+<v Maya>reports don’t say how that judgment was reached.
+
+82
+00:05:11.950 --> 00:05:17.260
+<v Alex>The claim about Nvidia’s team doesn’t convince yet; the reports don’t show that it
+
+83
+00:05:17.260 --> 00:05:19.230
+<v Alex>can spot what the journalists found.
+
+84
+00:05:21.060 --> 00:05:26.800
+<v Alex>CNBC reports Anthropic has widened Claude’s safeguards to keep its models from
+
+85
+00:05:26.800 --> 00:05:30.240
+<v Alex>finding new ways to break widely used cryptography.
+
+86
+00:05:30.920 --> 00:05:35.850
+<v Maya>That covers attacks on today’s algorithms, their post-quantum replacements,
+
+87
+00:05:35.850 --> 00:05:38.000
+<v Maya>and protocols for secure communication.
+
+88
+00:05:38.880 --> 00:05:40.500
+<v Alex>What work do the rules leave alone?
+
+89
+00:05:40.860 --> 00:05:44.170
+<v Maya>They’re not meant to stop people adding encryption to apps,
+
+90
+00:05:44.170 --> 00:05:46.890
+<v Maya>spotting bugs in cryptography code,
+
+91
+00:05:46.890 --> 00:05:51.540
+<v Maya>or working on quantum algorithms that aren’t about cryptography.
+
+92
+00:05:51.540 --> 00:05:56.520
+<v Maya>Anthropic cautions that some maths research and cryptography design work could
+
+93
+00:05:56.520 --> 00:05:58.000
+<v Maya>still get caught by mistake.
+
+94
+00:05:58.700 --> 00:06:03.140
+<v Alex>Still unanswered is whether Anthropic can keep the safeguards from catching the
+
+95
+00:06:03.140 --> 00:06:07.240
+<v Alex>cryptography design work it says could be blocked by mistake.
+
+96
+00:06:08.120 --> 00:06:13.410
+<v Maya>Anthropic and OpenAI said their models had found cryptographic weaknesses,
+
+97
+00:06:13.410 --> 00:06:18.140
+<v Maya>but the findings posed no “immediate threat to the public.” That’s a strikingly
+
+98
+00:06:18.140 --> 00:06:19.550
+<v Maya>narrow reassurance.
+
+99
+00:06:20.520 --> 00:06:25.600
+<v Alex>The claim that these safeguards draw a clean line doesn’t convince me yet;
+
+100
+00:06:25.600 --> 00:06:28.920
+<v Alex>Anthropic itself says some legitimate work could get caught.
+
+101
+00:06:30.570 --> 00:06:36.350
+<v Alex>TechCrunch reports Mecka’s raised $126 million in a Series C,
+
+102
+00:06:36.350 --> 00:06:41.830
+<v Alex>putting its valuation at $1.4 billion just two months after its last round.
+
+103
+00:06:42.460 --> 00:06:46.140
+<v Maya>And Lightspeed Ventures was in the lead; Mecka announced the round Tuesday.
+
+104
+00:06:46.670 --> 00:06:48.440
+<v Alex>What does Mecka provide AI labs?
+
+105
+00:06:48.870 --> 00:06:52.810
+<v Maya>It gives AI labs data to help them build robot models.
+
+106
+00:06:52.810 --> 00:06:57.480
+<v Maya>The material comes from first-person videos of people doing physical tasks.
+
+107
+00:06:57.480 --> 00:07:03.200
+<v Maya>The company says its annualized run rate has recently topped $100 million.
+
+108
+00:07:03.200 --> 00:07:08.380
+<v Maya>CEO Josh Gao wrote, “We continue to accelerate towards a future of abundant general
+
+109
+00:07:08.380 --> 00:07:11.280
+<v Maya>purpose robotics and it seems closer than ever,”
+
+110
+00:07:11.575 --> 00:07:16.840
+<v Alex>What I can't find in the reporting is how Mecka gets from those videos to data AI
+
+111
+00:07:16.840 --> 00:07:17.980
+<v Alex>labs can use.
+
+112
+00:07:18.600 --> 00:07:23.800
+<v Maya>Founded in April, 2025, Mecka’s a very young company; that jumps out.
+
+113
+00:07:24.360 --> 00:07:31.220
+<v Alex>Mecka’s $300 million ARR target doesn’t convince me yet; a target isn’t evidence
+
+114
+00:07:31.220 --> 00:07:32.700
+<v Alex>that the revenue is there.
+
+115
+00:07:34.280 --> 00:07:40.260
+<v Alex>TechCrunch reports Formal raised $35 million in a Series A led by Andreessen
+
+116
+00:07:40.260 --> 00:07:43.540
+<v Alex>Horowitz to tackle cybersecurity risks from AI.
+
+117
+00:07:44.250 --> 00:07:50.110
+<v Maya>The company was founded in 2023 by Mokhtar Bacha, now 26.
+
+118
+00:07:50.110 --> 00:07:53.000
+<v Maya>He met Ethereum co-founder Joseph Lubin at 16,
+
+119
+00:07:53.000 --> 00:07:57.430
+<v Maya>and Lubin hired him at 17 to work at ConsenSys.
+
+120
+00:07:57.430 --> 00:08:02.280
+<v Maya>Here’s how that connects: Formal’s system uses device clients and a programmable
+
+121
+00:08:02.280 --> 00:08:07.140
+<v Maya>proxy to enforce access policies where agents communicate with other systems.
+
+122
+00:08:07.650 --> 00:08:09.840
+<v Alex>What does that access control mean in practice?
+
+123
+00:08:10.330 --> 00:08:15.460
+<v Maya>Bacha says least privilege means systems and identities get only the access their
+
+124
+00:08:15.460 --> 00:08:16.820
+<v Maya>jobs need.
+
+125
+00:08:16.820 --> 00:08:21.380
+<v Maya>And Formal says its technology can limit which systems agents access,
+
+126
+00:08:21.380 --> 00:08:24.000
+<v Maya>what actions they take, and where they send data.
+
+127
+00:08:24.510 --> 00:08:29.280
+<v Alex>Nobody has explained what Formal’s access controls look like when they’re put to
+
+128
+00:08:29.280 --> 00:08:30.020
+<v Alex>work at Cursor.
+
+129
+00:08:30.860 --> 00:08:34.500
+<v Maya>Cursor, Notion, Decagon, Lovable, Granola, Asana,
+
+130
+00:08:34.500 --> 00:08:37.860
+<v Maya>and Mercury are Formal customers; that’s a striking list.
+
+131
+00:08:38.320 --> 00:08:43.540
+<v Alex>The claim that Formal solves AI’s fundamental cybersecurity problem doesn’t
+
+132
+00:08:43.540 --> 00:08:48.030
+<v Alex>convince me yet; the reports describe access controls,
+
+133
+00:08:48.030 --> 00:08:49.900
+<v Alex>not a solution to the whole problem.
+
+134
+00:08:51.510 --> 00:08:52.820
+<v Alex>Now, Quick Ticks.
+
+135
+00:08:52.820 --> 00:08:54.190
+<v Alex>Four more stories, in brief.
+
+136
+00:08:55.850 --> 00:08:58.650
+<v Maya>TechCrunch reports Canva launched Cora,
+
+137
+00:08:58.650 --> 00:09:01.580
+<v Maya>an assistant that works across the platform to make designs.
+
+138
+00:09:02.300 --> 00:09:08.620
+<v Alex>Canva says Cora’s models will cut design-generation costs by 90% versus other
+
+139
+00:09:08.620 --> 00:09:10.140
+<v Alex>companies’ frontier models.
+
+140
+00:09:10.760 --> 00:09:13.800
+<v Maya>That could make AI design cheaper for Canva,
+
+141
+00:09:13.800 --> 00:09:16.100
+<v Maya>but the claim doesn’t tell us how Cora performs.
+
+142
+00:09:17.920 --> 00:09:25.040
+<v Maya>TechCrunch reports Uber led a $125 million deal that values Mottu at $1.2 billion.
+
+143
+00:09:26.040 --> 00:09:33.240
+<v Alex>Mottu rents out about 250,000 motorcycles across more than 500 locations in Brazil
+
+144
+00:09:33.240 --> 00:09:34.140
+<v Alex>and Mexico.
+
+145
+00:09:35.180 --> 00:09:39.060
+<v Maya>Mottu’s fleet gives Uber a foothold in motorcycle taxis,
+
+146
+00:09:39.060 --> 00:09:42.300
+<v Maya>but the agreement’s scope and duration are undisclosed.
+
+147
+00:09:43.990 --> 00:09:48.320
+<v Maya>CNBC reports Tesla and SpaceX have ended their merger talks.
+
+148
+00:09:48.710 --> 00:09:54.060
+<v Alex>Tesla shares fell 10% Monday, closing at $368.12,
+
+149
+00:09:54.060 --> 00:09:57.680
+<v Alex>below where they stood before Musk’s merger comments.
+
+150
+00:09:58.080 --> 00:10:03.350
+<v Maya>With auto revenue down in each of the two years since its 2023 peak,
+
+151
+00:10:03.350 --> 00:10:06.040
+<v Maya>Tesla still needs a growth driver beyond cars.
+
+152
+00:10:07.640 --> 00:10:13.660
+<v Maya>CNBC reports that Nvidia’s sales to China are just one piece of a much broader tech
+
+153
+00:10:13.660 --> 00:10:14.180
+<v Maya>rivalry.
+
+154
+00:10:14.620 --> 00:10:18.000
+<v Alex>How much bigger is the industrial-policy spending?
+
+155
+00:10:18.000 --> 00:10:21.020
+<v Alex>China spent over five times what the U.S.
+
+156
+00:10:21.020 --> 00:10:21.280
+<v Alex>did.
+
+157
+00:10:21.660 --> 00:10:26.900
+<v Maya>That puts Jensen Huang’s sales in a wider frame: China’s coordinated technology
+
+158
+00:10:26.900 --> 00:10:31.520
+<v Maya>push goes beyond subsidies, but the broader impact isn’t established here.
+
+159
+00:10:33.080 --> 00:10:34.200
+<v Maya>That's the news.
+
+160
+00:10:34.200 --> 00:10:35.060
+<v Maya>Time for The Takeaway.
+
+161
+00:10:36.060 --> 00:10:40.340
+<v Alex>I’m less focused on the ruling than the judge rejecting a temporary restraining
+
+162
+00:10:40.340 --> 00:10:42.760
+<v Alex>order; that’s the concrete outcome.
+
+163
+00:10:43.220 --> 00:10:47.100
+<v Maya>I think people will underrate Nvidia’s chip-diversion story,
+
+164
+00:10:47.100 --> 00:10:50.460
+<v Maya>because executives learned about Megaspeed’s problems from journalists.
+
+165
+00:10:51.120 --> 00:10:55.290
+<v Alex>I agree, though I’d pick Anthropic’s cryptography safeguards,
+
+166
+00:10:55.290 --> 00:10:59.640
+<v Alex>because they cover attacks on current algorithms and post-quantum replacements.
+
+167
+00:11:00.350 --> 00:11:04.060
+<v Maya>I'll be watching whether Canva’s Cora delivers on its claim to cut
+
+168
+00:11:04.060 --> 00:11:05.400
+<v Maya>design-generation costs.
+
+169
+00:11:06.040 --> 00:11:10.720
+<v Alex>I'm keeping an eye on whether Nvidia learns about chip diversion before journalists
+
+170
+00:11:10.720 --> 00:11:11.170
+<v Alex>do.
+
+171
+00:11:12.730 --> 00:11:14.100
+<v Maya>And that's First Tick.
+
+172
+00:11:14.100 --> 00:11:17.440
+<v Maya>Every story we talked about is linked in the show notes.
+
+173
+00:11:17.440 --> 00:11:18.900
+<v Maya>Got a question for us?
+
+174
+00:11:18.900 --> 00:11:20.480
+<v Maya>The link to send it is there too.
+
+175
+00:11:21.410 --> 00:11:23.100
+<v Alex>Next up is First Tick, tomorrow.
+
+176
+00:11:23.100 --> 00:11:28.940
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+177
+00:11:28.940 --> 00:11:31.370
+<v Alex>From Bits and Tickers, I'm Alex.
+
+178
+00:11:31.370 --> 00:11:32.440
+<v Alex>Keep building.
+
+179
+00:11:32.442 --> 00:11:32.920
+<v Maya>I'm Maya.
+
+180
+00:11:32.920 --> 00:11:33.940
+<v Maya>And keep counting.
