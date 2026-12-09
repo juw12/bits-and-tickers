@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{EE66E0A7-CA19-5C3C-9712-7ED2DC229B61}
 AppName=BitsTickers
 AppVersion={#AppVersion}
 AppVerName=BitsTickers {#AppVersion}
