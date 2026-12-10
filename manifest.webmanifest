@@ -1,7 +1,7 @@
 {
   "name": "Bits & Tickers",
   "short_name": "Bits & Tickers",
-  "description": "What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and markets. First Tick is the day's news in about ten minutes, every morning: the biggest story first, each one told once, n",
+  "description": "What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and markets. First Tick is the day's news in about ten minutes, Monday to Saturday: the biggest story first, each one told on",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
