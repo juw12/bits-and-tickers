@@ -1,0 +1,767 @@
+1
+00:00:00,010 --> 00:00:04,400
+Maya: Apple closed at 341 dollars, down 3 percent.
+
+2
+00:00:04,400 --> 00:00:06,660
+Maya: The rules read that as a sell signal,
+
+3
+00:00:06,660 --> 00:00:11,670
+Maya: and they also say the price that would cancel it: 357 dollars.
+
+4
+00:00:11,670 --> 00:00:14,020
+Maya: That, and the rest of the board, on The Setup.
+
+5
+00:00:23,367 --> 00:00:25,070
+Alex: This is Bits and Tickers.
+
+6
+00:00:25,070 --> 00:00:26,930
+Alex: What got built, and what it's worth.
+
+7
+00:00:26,930 --> 00:00:27,410
+Alex: I'm Alex.
+
+8
+00:00:28,010 --> 00:00:29,150
+Maya: And I'm Maya.
+
+9
+00:00:29,150 --> 00:00:32,570
+Maya: It's Friday, December 11th, and this is The Setup.
+
+10
+00:00:32,570 --> 00:00:36,990
+Maya: What the charts say after each close: buy and sell signals from fixed rules,
+
+11
+00:00:36,990 --> 00:00:40,270
+Maya: with the price where each one would be wrong, in plain words.
+
+12
+00:00:41,140 --> 00:00:42,850
+Alex: Here is how it works.
+
+13
+00:00:42,850 --> 00:00:46,840
+Alex: After every close, the same fixed rules read 14 charts.
+
+14
+00:00:46,840 --> 00:00:52,810
+Alex: For each one they give one of four readings: buy signal, sell signal, hold, or wait.
+
+15
+00:00:52,810 --> 00:00:55,910
+Alex: Hold means an uptrend is still in one piece.
+
+16
+00:00:55,910 --> 00:00:58,380
+Alex: Wait means the rules see no reason to act.
+
+17
+00:00:58,910 --> 00:01:01,520
+Maya: And every signal comes with two prices.
+
+18
+00:01:01,520 --> 00:01:04,950
+Maya: A cut-loss: the price where the rules say the idea was wrong,
+
+19
+00:01:04,950 --> 00:01:06,350
+Maya: set before anything else.
+
+20
+00:01:06,350 --> 00:01:11,250
+Maya: And a target: how far the rules reach, always twice the distance to the cut-loss.
+
+21
+00:01:11,250 --> 00:01:15,150
+Maya: The rules are a way to read a chart, not a plan for your money.
+
+22
+00:01:15,150 --> 00:01:18,310
+Maya: They do not know what you own, what you can afford to lose,
+
+23
+00:01:18,310 --> 00:01:20,180
+Maya: or what tomorrow's news will be.
+
+24
+00:01:20,590 --> 00:01:21,590
+Alex: On today's show.
+
+25
+00:01:21,590 --> 00:01:23,650
+Alex: A sell signal on Apple.
+
+26
+00:01:23,650 --> 00:01:25,610
+Alex: A sell signal on Amazon.
+
+27
+00:01:25,610 --> 00:01:28,410
+Alex: And a sell signal on Palantir.
+
+28
+00:01:28,410 --> 00:01:32,970
+Alex: Then the quick reads, The Scorecard and The Word, and The Levels to close.
+
+29
+00:01:32,970 --> 00:01:33,720
+Alex: Let's get into it.
+
+30
+00:01:35,330 --> 00:01:36,710
+Maya: First, The Board.
+
+31
+00:01:36,710 --> 00:01:39,560
+Maya: Every number today is from Thursday's close.
+
+32
+00:01:39,560 --> 00:01:45,120
+Maya: The S&P 500 finished at 7,047, down 2.9 percent.
+
+33
+00:01:45,490 --> 00:01:50,420
+Alex: The Nasdaq Composite was down 3 percent and the Dow was down 3 percent.
+
+34
+00:01:50,420 --> 00:01:51,790
+Alex: But that is one day.
+
+35
+00:01:51,790 --> 00:01:52,610
+Alex: What about the trend?
+
+36
+00:01:53,150 --> 00:01:57,330
+Maya: The S&P 500 closed below its 50-day average.
+
+37
+00:01:57,330 --> 00:02:01,250
+Maya: That is simply the average closing price of the last fifty sessions,
+
+38
+00:02:01,250 --> 00:02:02,720
+Maya: about ten weeks.
+
+39
+00:02:02,720 --> 00:02:08,170
+Maya: And it closed below its 200-day average, the same sum over roughly ten months.
+
+40
+00:02:08,170 --> 00:02:12,930
+Maya: Under both the short one and the long one: that is what the rules call a downtrend.
+
+41
+00:02:13,380 --> 00:02:18,700
+Alex: On our own board, none of the 14 charts closed above its 50-day average.
+
+42
+00:02:18,700 --> 00:02:21,090
+Alex: The rules gave three sell signals today.
+
+43
+00:02:22,720 --> 00:02:24,090
+Maya: Our first chart.
+
+44
+00:02:24,090 --> 00:02:28,570
+Maya: Apple closed at 341 dollars, down 3 percent.
+
+45
+00:02:28,570 --> 00:02:32,150
+Maya: That is its lowest close in twenty sessions, about a month of trading.
+
+46
+00:02:32,970 --> 00:02:34,490
+Alex: And what do the rules make of that?
+
+47
+00:02:34,880 --> 00:02:39,530
+Maya: The rules call that a breakdown: a new one-month closing low while the price is
+
+48
+00:02:39,530 --> 00:02:41,790
+Maya: under its 50-day average.
+
+49
+00:02:41,790 --> 00:02:44,260
+Maya: Sellers took less than at any close in a month.
+
+50
+00:02:44,260 --> 00:02:45,810
+Maya: The reading is a sell signal.
+
+51
+00:02:46,400 --> 00:02:47,690
+Alex: Where would that reading be wrong?
+
+52
+00:02:48,090 --> 00:02:54,380
+Maya: The rule is cancelled by a close back above 357 dollars, 5 percent up from here.
+
+53
+00:02:54,380 --> 00:02:57,010
+Maya: For a sell signal, that is the cut-loss side.
+
+54
+00:02:57,010 --> 00:02:57,770
+Alex: And if it works?
+
+55
+00:02:58,490 --> 00:03:02,060
+Maya: 311 dollars, 9 percent below the close.
+
+56
+00:03:02,060 --> 00:03:06,750
+Maya: That is twice the distance to the cancel level: the rules always aim for twice what
+
+57
+00:03:06,750 --> 00:03:07,230
+Maya: they risk.
+
+58
+00:03:07,960 --> 00:03:09,570
+Alex: I looked up the record.
+
+59
+00:03:09,570 --> 00:03:14,810
+Alex: In the last four years this rule fired on Apple 21 times before today.
+
+60
+00:03:14,810 --> 00:03:18,870
+Alex: Of those, 4 reached the target and 17 were cancelled first.
+
+61
+00:03:19,420 --> 00:03:23,180
+Maya: Even with a target paying twice what a cancel level costs,
+
+62
+00:03:23,180 --> 00:03:26,440
+Maya: the rule has lost more than it made on this chart.
+
+63
+00:03:26,440 --> 00:03:28,400
+Maya: That belongs next to the signal,
+
+64
+00:03:28,400 --> 00:03:31,270
+Maya: and it is why the cancel level matters more than the target.
+
+65
+00:03:31,800 --> 00:03:34,170
+Alex: I am not convinced by this one.
+
+66
+00:03:34,170 --> 00:03:39,380
+Alex: It is still above its 200-day average, at 309 dollars.
+
+67
+00:03:39,380 --> 00:03:42,750
+Alex: Only the short trend has given way, not the long one.
+
+68
+00:03:43,210 --> 00:03:44,860
+Maya: I read it the other way.
+
+69
+00:03:44,860 --> 00:03:49,190
+Maya: The S&P 500 itself closed below its 50-day average,
+
+70
+00:03:49,190 --> 00:03:51,350
+Maya: so this is not one weak chart on its own.
+
+71
+00:03:51,700 --> 00:03:55,170
+Alex: Then we read it differently, and the price will settle it.
+
+72
+00:03:55,170 --> 00:04:00,075
+Alex: The one thing we agree on is the level that cancels it: 357 dollars.
+
+73
+00:04:02,270 --> 00:04:07,490
+Alex: Next, Amazon closed at 250 dollars, down 3 percent.
+
+74
+00:04:07,490 --> 00:04:12,235
+Alex: That dropped it below its 50-day average, which sits at 256 dollars.
+
+75
+00:04:12,550 --> 00:04:13,330
+Maya: Which rule is that?
+
+76
+00:04:13,680 --> 00:04:15,370
+Alex: The rule is simple.
+
+77
+00:04:15,370 --> 00:04:18,990
+Alex: A close below the 50-day average, after trading above it,
+
+78
+00:04:18,990 --> 00:04:22,500
+Alex: means the trend of the last ten weeks has given way.
+
+79
+00:04:22,500 --> 00:04:24,290
+Alex: The reading is a sell signal.
+
+80
+00:04:24,800 --> 00:04:26,230
+Maya: Then the numbers that matter.
+
+81
+00:04:26,230 --> 00:04:26,850
+Maya: What does it risk?
+
+82
+00:04:27,240 --> 00:04:33,310
+Alex: The rule is cancelled by a close back above 268 dollars, 7 percent up from here.
+
+83
+00:04:33,330 --> 00:04:33,830
+Maya: To make what?
+
+84
+00:04:34,490 --> 00:04:37,930
+Alex: 214 dollars, 14 percent below the close.
+
+85
+00:04:37,930 --> 00:04:44,920
+Alex: Before that sits the 200-day average at 248 dollars, where falls often pause.
+
+86
+00:04:45,580 --> 00:04:46,770
+Maya: And the record.
+
+87
+00:04:46,770 --> 00:04:51,630
+Maya: In the last four years this rule fired on Amazon 31 times before today,
+
+88
+00:04:51,630 --> 00:04:54,090
+Maya: not counting two that are still running.
+
+89
+00:04:54,090 --> 00:04:57,810
+Maya: Of those, 7 reached the target and 21 were cancelled first.
+
+90
+00:04:58,450 --> 00:05:00,870
+Alex: The other 3 ran out of time.
+
+91
+00:05:00,870 --> 00:05:04,120
+Alex: So here too the rule has lost more than it made,
+
+92
+00:05:04,120 --> 00:05:06,160
+Alex: and the cancel level is the number to keep.
+
+93
+00:05:06,670 --> 00:05:10,770
+Maya: And the rules are blind to everything outside the chart: the news,
+
+94
+00:05:10,770 --> 00:05:13,240
+Maya: the next earnings date, what Amazon is worth.
+
+95
+00:05:14,900 --> 00:05:16,210
+Maya: Third chart.
+
+96
+00:05:16,210 --> 00:05:20,470
+Maya: Palantir closed at 181 dollars, down 4 percent.
+
+97
+00:05:20,470 --> 00:05:24,855
+Maya: That dropped it below its 50-day average, which sits at 181 dollars.
+
+98
+00:05:25,400 --> 00:05:28,350
+Alex: Before the levels: has that ever paid on Palantir?
+
+99
+00:05:28,700 --> 00:05:29,770
+Maya: First the rule.
+
+100
+00:05:29,770 --> 00:05:35,030
+Maya: The same rule as before: a close below the 50-day average, after trading above it.
+
+101
+00:05:35,030 --> 00:05:36,510
+Maya: The reading is a sell signal.
+
+102
+00:05:37,070 --> 00:05:39,690
+Alex: Then I'll read the record myself.
+
+103
+00:05:39,690 --> 00:05:45,040
+Alex: In the last four years this rule fired on Palantir 31 times before today,
+
+104
+00:05:45,040 --> 00:05:47,580
+Alex: not counting one that is still running.
+
+105
+00:05:47,580 --> 00:05:51,540
+Alex: Of those, 4 reached the target and 21 were cancelled first.
+
+106
+00:05:52,110 --> 00:05:54,200
+Maya: The other 6 ran out of time.
+
+107
+00:05:54,200 --> 00:05:56,810
+Maya: So here too the rule has lost more than it made,
+
+108
+00:05:56,810 --> 00:05:59,090
+Maya: and the cancel level is the number to keep.
+
+109
+00:05:59,090 --> 00:05:59,990
+Alex: The levels, then.
+
+110
+00:06:03,910 --> 00:06:06,010
+Maya: The rule is cancelled by a close back above 199 dollars, 10 percent up from here.
+
+111
+00:06:06,010 --> 00:06:06,670
+Alex: And the target?
+
+112
+00:06:07,530 --> 00:06:11,170
+Maya: 145 dollars, 20 percent below the close.
+
+113
+00:06:11,170 --> 00:06:15,255
+Maya: Before that sits the 200-day average at 157 dollars.
+
+114
+00:06:15,800 --> 00:06:20,990
+Alex: The same blind spot goes for Palantir: the rules see the chart and nothing outside
+
+115
+00:06:20,990 --> 00:06:21,240
+Alex: it.
+
+116
+00:06:22,770 --> 00:06:23,590
+Alex: Quick reads.
+
+117
+00:06:23,590 --> 00:06:25,290
+Alex: Three more charts, one breath each.
+
+118
+00:06:25,870 --> 00:06:27,390
+Maya: Alphabet: wait.
+
+119
+00:06:27,390 --> 00:06:31,660
+Maya: It closed at 272 dollars, down 4 percent.
+
+120
+00:06:31,660 --> 00:06:36,395
+Maya: The rules look again on a close above the 50-day average at 306 dollars.
+
+121
+00:06:36,850 --> 00:06:38,930
+Alex: Microsoft: wait.
+
+122
+00:06:38,930 --> 00:06:43,260
+Alex: It closed at 442 dollars, down 4 percent.
+
+123
+00:06:43,260 --> 00:06:49,000
+Alex: The price that would change the reading is its 50-day average at 512 dollars,
+
+124
+00:06:49,000 --> 00:06:49,910
+Alex: a long way up.
+
+125
+00:06:50,450 --> 00:06:51,930
+Maya: Broadcom: wait.
+
+126
+00:06:51,930 --> 00:06:56,010
+Maya: It closed at 323 dollars, up 2 percent.
+
+127
+00:06:56,010 --> 00:07:00,375
+Maya: Its 50-day average, the one to get back above, is at 334 dollars.
+
+128
+00:07:01,030 --> 00:07:03,680
+Alex: And the rest of the board, each with its reason.
+
+129
+00:07:03,680 --> 00:07:11,370
+Alex: Under both averages, so wait: Nvidia, Tesla, AMD, TSMC, Netflix, Bitcoin and Gold.
+
+130
+00:07:11,370 --> 00:07:16,220
+Alex: Under the 50-day average but over the 200-day, so wait: Meta.
+
+131
+00:07:16,220 --> 00:07:17,720
+Alex: Their prices come in The Levels.
+
+132
+00:07:19,510 --> 00:07:20,610
+Alex: Time for The Scorecard.
+
+133
+00:07:20,610 --> 00:07:25,710
+Alex: In the last few months the show has read out four buy or sell signals in full.
+
+134
+00:07:26,150 --> 00:07:28,850
+Maya: None reached the target, none hit the cut-loss first.
+
+135
+00:07:29,410 --> 00:07:31,930
+Alex: None ran out of time, and four are still open.
+
+136
+00:07:32,470 --> 00:07:38,130
+Maya: Still open: Palantir, down 1.5 percent since its buy signal; Amazon,
+
+137
+00:07:38,130 --> 00:07:43,890
+Maya: down 4 percent since its buy signal; TSMC, down 5 percent since its sell signal.
+
+138
+00:07:44,310 --> 00:07:48,270
+Alex: That is far too few finished signals to say whether the rules are any good.
+
+139
+00:07:48,270 --> 00:07:50,580
+Alex: We keep counting, in the open.
+
+140
+00:07:52,170 --> 00:07:56,510
+Alex: Time for The Word: one piece of market language, in plain words.
+
+141
+00:07:56,510 --> 00:07:57,410
+Alex: Today, the breakout.
+
+142
+00:07:58,090 --> 00:08:02,920
+Maya: A breakout is a price closing above a level it could not get past for a while.
+
+143
+00:08:02,920 --> 00:08:06,150
+Maya: Our rule uses the highest close of the last twenty sessions.
+
+144
+00:08:06,670 --> 00:08:07,870
+Alex: Why would that matter?
+
+145
+00:08:07,870 --> 00:08:09,450
+Alex: It's just a slightly higher price.
+
+146
+00:08:10,070 --> 00:08:13,530
+Maya: Because everyone who sold at the old high has been proved early,
+
+147
+00:08:13,530 --> 00:08:17,680
+Maya: and buyers were willing to pay more than at any time in a month.
+
+148
+00:08:17,680 --> 00:08:19,570
+Maya: That's a change in who is in a hurry.
+
+149
+00:08:20,030 --> 00:08:24,190
+Alex: And when it fails, the price falls straight back under the old level.
+
+150
+00:08:24,190 --> 00:08:27,170
+Alex: Which is why a breakout always comes with a cut-loss.
+
+151
+00:08:27,930 --> 00:08:30,530
+Maya: Today's board has one: Apple.
+
+152
+00:08:30,530 --> 00:08:34,990
+Maya: Its close of 341 dollars was its lowest in twenty sessions,
+
+153
+00:08:34,990 --> 00:08:35,930
+Maya: about a month of trading.
+
+154
+00:08:37,640 --> 00:08:40,710
+Maya: Before we go, The Levels: the whole board once more.
+
+155
+00:08:40,710 --> 00:08:42,180
+Maya: The signals first, then the waits.
+
+156
+00:08:43,050 --> 00:08:43,410
+Alex: Apple.
+
+157
+00:08:43,410 --> 00:08:44,570
+Alex: Sell signal.
+
+158
+00:08:44,570 --> 00:08:47,710
+Alex: Cancelled above 357 dollars.
+
+159
+00:08:47,710 --> 00:08:50,330
+Alex: Target below, at 311 dollars.
+
+160
+00:08:51,260 --> 00:08:52,270
+Maya: Amazon.
+
+161
+00:08:52,270 --> 00:08:53,300
+Maya: Sell signal.
+
+162
+00:08:53,300 --> 00:08:56,190
+Maya: Cancelled above 268 dollars.
+
+163
+00:08:56,190 --> 00:08:58,615
+Maya: Target below, at 214 dollars.
+
+164
+00:08:59,270 --> 00:08:59,850
+Alex: Palantir.
+
+165
+00:08:59,850 --> 00:09:01,090
+Alex: Sell signal.
+
+166
+00:09:01,090 --> 00:09:04,130
+Alex: Cancelled above 199 dollars.
+
+167
+00:09:04,130 --> 00:09:07,041
+Alex: Target below, at 145 dollars.
+
+168
+00:09:07,390 --> 00:09:08,750
+Maya: Eleven waits.
+
+169
+00:09:08,750 --> 00:09:12,210
+Maya: Each one stays a wait until it closes above its 50-day average.
+
+170
+00:09:12,210 --> 00:09:16,710
+Maya: Nvidia, until above 187 dollars.
+
+171
+00:09:16,710 --> 00:09:19,970
+Maya: Microsoft, until above 512 dollars.
+
+172
+00:09:19,970 --> 00:09:22,830
+Maya: Alphabet, until above 306 dollars.
+
+173
+00:09:23,610 --> 00:09:27,500
+Alex: Then Meta, until above 655 dollars.
+
+174
+00:09:27,500 --> 00:09:31,440
+Alex: Tesla, until above 382 dollars.
+
+175
+00:09:31,440 --> 00:09:34,635
+Alex: AMD, until above 516 dollars.
+
+176
+00:09:35,850 --> 00:09:39,970
+Maya: Then Broadcom, until above 334 dollars.
+
+177
+00:09:39,970 --> 00:09:43,570
+Maya: TSMC, until above 400 dollars.
+
+178
+00:09:43,570 --> 00:09:45,960
+Maya: Netflix, until above 64 dollars.
+
+179
+00:09:46,410 --> 00:09:51,110
+Alex: And Bitcoin, until above 66,400 dollars.
+
+180
+00:09:51,110 --> 00:09:54,110
+Alex: Gold, until above 3,950 dollars.
+
+181
+00:09:55,320 --> 00:09:59,190
+Maya: Those are the rules' levels, not a plan for anyone's money.
+
+182
+00:09:59,190 --> 00:10:02,270
+Maya: From the next episode on, The Scorecard says how they did.
+
+183
+00:10:03,398 --> 00:10:05,270
+Maya: And that's The Setup.
+
+184
+00:10:05,270 --> 00:10:09,520
+Maya: Every level we gave is written out in the show notes, with the rule behind it.
+
+185
+00:10:09,520 --> 00:10:11,030
+Maya: Got a question for us?
+
+186
+00:10:11,030 --> 00:10:12,610
+Maya: The link to send it is there too.
+
+187
+00:10:13,120 --> 00:10:15,390
+Alex: Next up is First Tick, tomorrow.
+
+188
+00:10:15,390 --> 00:10:21,210
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+189
+00:10:21,210 --> 00:10:23,450
+Alex: From Bits and Tickers, I'm Alex.
+
+190
+00:10:23,450 --> 00:10:24,010
+Alex: Keep building.
+
+191
+00:10:24,170 --> 00:10:24,530
+Maya: I'm Maya.
+
+192
+00:10:24,530 --> 00:10:25,550
+Maya: And keep counting.
