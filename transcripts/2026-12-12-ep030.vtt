@@ -1,0 +1,685 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:03.330
+<v Alex>Passport data exposed in border system flaws.
+
+2
+00:00:03.330 --> 00:00:05.770
+<v Alex>That, and nine more stories, on First Tick.
+
+3
+00:00:15.190 --> 00:00:16.530
+<v Alex>This is Bits and Tickers.
+
+4
+00:00:16.530 --> 00:00:18.750
+<v Alex>What got built, and what it's worth.
+
+5
+00:00:18.750 --> 00:00:19.150
+<v Alex>I'm Alex.
+
+6
+00:00:20.010 --> 00:00:24.500
+<v Alex>It's Saturday, December 12th, and this is First Tick: the day's tech,
+
+7
+00:00:24.500 --> 00:00:29.370
+<v Alex>AI and market news in about ten minutes, biggest story first.
+
+8
+00:00:29.370 --> 00:00:32.470
+<v Alex>Today is a solo edition, so it's just me.
+
+9
+00:00:32.470 --> 00:00:35.150
+<v Alex>Everything I talk about is linked in the show notes.
+
+10
+00:00:35.700 --> 00:00:37.210
+<v Alex>On today's show.
+
+11
+00:00:37.210 --> 00:00:40.470
+<v Alex>Passport data exposed in border system flaws.
+
+12
+00:00:40.470 --> 00:00:43.230
+<v Alex>Trump and Huang’s Nvidia return.
+
+13
+00:00:43.230 --> 00:00:46.660
+<v Alex>Jensen Huang faces tough questions in Congress.
+
+14
+00:00:46.660 --> 00:00:49.670
+<v Alex>Court clears path for Carr’s TV cap repeal.
+
+15
+00:00:49.670 --> 00:00:52.670
+<v Alex>And LiveWire heads into bankruptcy.
+
+16
+00:00:52.670 --> 00:00:54.010
+<v Alex>Plus five more.
+
+17
+00:00:54.010 --> 00:00:54.700
+<v Alex>Let's get into it.
+
+18
+00:00:56.350 --> 00:00:57.890
+<v Alex>Time for The Ticker.
+
+19
+00:00:57.890 --> 00:01:05.900
+<v Alex>At Friday's close, the S&amp;P 500 finished at 7,066, up 0.3 percent.
+
+20
+00:01:05.900 --> 00:01:11.880
+<v Alex>The Nasdaq Composite was up 1.1 percent and the Dow was down 0.3 percent.
+
+21
+00:01:12.300 --> 00:01:16.310
+<v Alex>And in big tech, Meta had the best day, up 5.9 percent,
+
+22
+00:01:16.310 --> 00:01:20.910
+<v Alex>while Alphabet was at the other end, down 1.2 percent.
+
+23
+00:01:20.910 --> 00:01:22.540
+<v Alex>That's a snapshot, not advice.
+
+24
+00:01:23.220 --> 00:01:28.280
+<v Alex>And from the companies in today's stories: Nvidia closed up 1.6 percent.
+
+25
+00:01:29.930 --> 00:01:32.930
+<v Alex>CNBC reports that U.S.
+
+26
+00:01:32.930 --> 00:01:37.070
+<v Alex>researcher Eaton Zveare uncovered flaws in border systems,
+
+27
+00:01:37.070 --> 00:01:42.210
+<v Alex>exposing passport data belonging to Sam Altman, Bill Gates and British royals.
+
+28
+00:01:42.720 --> 00:01:48.510
+<v Alex>And the data at risk ranged from passport images and biometric details to visa
+
+29
+00:01:48.510 --> 00:01:51.980
+<v Alex>applications and travel records, according to the reports.
+
+30
+00:01:52.730 --> 00:01:57.710
+<v Alex>Zveare said some weaknesses went beyond exposing information: attackers could
+
+31
+00:01:57.710 --> 00:02:02.490
+<v Alex>approve or reject visas, alter fees and visa durations,
+
+32
+00:02:02.490 --> 00:02:04.440
+<v Alex>and handle deportation applications.
+
+33
+00:02:05.030 --> 00:02:09.790
+<v Alex>The records also covered people including heads of state, prime ministers,
+
+34
+00:02:09.790 --> 00:02:14.210
+<v Alex>diplomats, national security advisers and prominent business executives.
+
+35
+00:02:14.920 --> 00:02:20.050
+<v Alex>In Nigeria, Zveare located the back-end immigration system through web search
+
+36
+00:02:20.050 --> 00:02:22.190
+<v Alex>results, TechCrunch reported.
+
+37
+00:02:22.920 --> 00:02:29.070
+<v Alex>There’s a caveat on the documents: CNBC said it hadn’t independently confirmed that
+
+38
+00:02:29.070 --> 00:02:32.310
+<v Alex>the redacted records Zveare published were authentic.
+
+39
+00:02:32.810 --> 00:02:38.270
+<v Alex>And according to TechCrunch, OpenAI told Wired that Altman has since changed his
+
+40
+00:02:38.270 --> 00:02:38.770
+<v Alex>passport.
+
+41
+00:02:39.290 --> 00:02:44.610
+<v Alex>What nobody has said is whether Nigeria’s immigration system had any evidence of
+
+42
+00:02:44.610 --> 00:02:44.970
+<v Alex>misuse.
+
+43
+00:02:45.800 --> 00:02:50.230
+<v Alex>For the affected systems, the next thing to look for is whether the visa and
+
+44
+00:02:50.230 --> 00:02:53.820
+<v Alex>deportation controls Zveare described were also fixed.
+
+45
+00:02:54.430 --> 00:02:59.530
+<v Alex>The claim that the flaws are fixed doesn’t fully convince me without details on
+
+46
+00:02:59.530 --> 00:03:00.410
+<v Alex>what was repaired.
+
+47
+00:03:02.310 --> 00:03:09.010
+<v Alex>CNBC reports that Trump’s part in Jensen Huang’s return as Nvidia CEO is getting
+
+48
+00:03:09.010 --> 00:03:12.050
+<v Alex>more scrutiny as the company’s crisis deepens.
+
+49
+00:03:12.530 --> 00:03:15.550
+<v Alex>Trump told CNBC on Nov.
+
+50
+00:03:15.550 --> 00:03:20.390
+<v Alex>23 that he’d spoken with Nvidia’s board and strongly backed Huang coming back.
+
+51
+00:03:20.980 --> 00:03:26.030
+<v Alex>Then Huang told the House Intelligence Committee that Vice President JD Vance said
+
+52
+00:03:26.030 --> 00:03:30.790
+<v Alex>the administration supported his return and would tell the board it raised no
+
+53
+00:03:30.790 --> 00:03:32.400
+<v Alex>national security risk.
+
+54
+00:03:32.810 --> 00:03:37.470
+<v Alex>Nvidia’s delayed quarterly filing said senior White House staff had offered
+
+55
+00:03:37.470 --> 00:03:42.430
+<v Alex>assurances through outside legal counsel, but didn’t name Trump or Vance.
+
+56
+00:03:43.190 --> 00:03:48.350
+<v Alex>Nvidia’s board is at the center of this, but the facts don’t say who’s paying whom,
+
+57
+00:03:48.350 --> 00:03:51.000
+<v Alex>so there’s no money trail to call here.
+
+58
+00:03:51.780 --> 00:03:56.970
+<v Alex>The reports leave out what specific national security risk Nvidia’s return was
+
+59
+00:03:56.970 --> 00:03:57.930
+<v Alex>assessed against.
+
+60
+00:03:58.470 --> 00:04:03.410
+<v Alex>The unresolved point is whether the assurances from senior White House staff are
+
+61
+00:04:03.410 --> 00:04:08.660
+<v Alex>enough to establish that Nvidia’s return posed no national security risk.
+
+62
+00:04:10.310 --> 00:04:14.210
+<v Alex>TechCrunch reports Jensen Huang had another rough day in Congress.
+
+63
+00:04:14.870 --> 00:04:20.350
+<v Alex>Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a
+
+64
+00:04:20.350 --> 00:04:21.300
+<v Alex>classified hearing.
+
+65
+00:04:21.710 --> 00:04:26.790
+<v Alex>And Pat Fallon said, “I don't know if it's criminal activity or just incredible
+
+66
+00:04:26.790 --> 00:04:30.310
+<v Alex>neglience,” describing the situation as “nothing good.”
+
+67
+00:04:30.770 --> 00:04:33.560
+<v Alex>Dan Crenshaw said he was still concerned after the hearing.
+
+68
+00:04:34.290 --> 00:04:39.550
+<v Alex>On Nvidia’s side, the company had put together a detailed explanation of how its
+
+69
+00:04:39.550 --> 00:04:41.410
+<v Alex>chips could be protected from smuggling.
+
+70
+00:04:41.857 --> 00:04:46.550
+<v Alex>And the Wall Street Journal reported lawmakers were using Nvidia’s Megaspeed
+
+71
+00:04:46.550 --> 00:04:51.690
+<v Alex>problems to launch a wider investigation into how the Commerce Department manages
+
+72
+00:04:51.690 --> 00:04:52.850
+<v Alex>export controls.
+
+73
+00:04:53.570 --> 00:04:58.790
+<v Alex>As the show said on Tuesday, Jensen Huang’s hearing was tied to stronger export
+
+74
+00:04:58.790 --> 00:05:03.500
+<v Alex>controls; now the Commerce Department is also in the frame,
+
+75
+00:05:03.500 --> 00:05:05.990
+<v Alex>and that makes this bigger than Nvidia’s chips.
+
+76
+00:05:06.780 --> 00:05:11.370
+<v Alex>Still unanswered is whether Nvidia’s explanation of how its chips could be guarded
+
+77
+00:05:11.370 --> 00:05:14.830
+<v Alex>against smuggling addressed Dan Crenshaw’s concerns.
+
+78
+00:05:16.610 --> 00:05:22.370
+<v Alex>Ars Technica reports that a federal appeals court has turned down a request to stop
+
+79
+00:05:22.370 --> 00:05:26.330
+<v Alex>the FCC from repealing the National Television Ownership Rule.
+
+80
+00:05:26.850 --> 00:05:31.010
+<v Alex>The judges haven’t ruled on whether the Trump FCC’s move is legal.
+
+81
+00:05:31.410 --> 00:05:34.430
+<v Alex>The backstory is that, in August,
+
+82
+00:05:34.430 --> 00:05:39.090
+<v Alex>the FCC scrapped the rule that capped one broadcast station owner’s reach at 39
+
+83
+00:05:39.090 --> 00:05:41.210
+<v Alex>percent of US TV households.
+
+84
+00:05:41.900 --> 00:05:47.030
+<v Alex>For now, the court’s order lets the FCC finish repealing it while the legal fight
+
+85
+00:05:47.030 --> 00:05:47.720
+<v Alex>carries on.
+
+86
+00:05:48.090 --> 00:05:52.830
+<v Alex>That doesn’t clear the way for any merger automatically; each one would still need
+
+87
+00:05:52.830 --> 00:05:53.770
+<v Alex>its own approval.
+
+88
+00:05:54.330 --> 00:05:59.670
+<v Alex>And FCC Chairman Brendan Carr’s office says the revised approach is due to take
+
+89
+00:05:59.670 --> 00:06:01.070
+<v Alex>effect in the coming weeks.
+
+90
+00:06:01.590 --> 00:06:05.120
+<v Alex>Carr said the cap was adopted to restrain networks,
+
+91
+00:06:05.120 --> 00:06:10.510
+<v Alex>which he said have since used it to overpower local broadcast TV stations; that
+
+92
+00:06:10.510 --> 00:06:11.770
+<v Alex>framing stands out.
+
+93
+00:06:12.470 --> 00:06:16.950
+<v Alex>What I can't find in the reporting is what the revised approach means for a
+
+94
+00:06:16.950 --> 00:06:19.010
+<v Alex>specific merger by a named company.
+
+95
+00:06:19.560 --> 00:06:24.270
+<v Alex>The legal question still ahead is whether the FCC’s repeal is legal.
+
+96
+00:06:25.870 --> 00:06:31.810
+<v Alex>The Verge reports Harley-Davidson’s electric motorcycle spin-off, LiveWire,
+
+97
+00:06:31.810 --> 00:06:33.970
+<v Alex>has filed for Chapter 11 bankruptcy.
+
+98
+00:06:34.570 --> 00:06:37.630
+<v Alex>And it plans to sell “substantially all” of its assets.
+
+99
+00:06:38.270 --> 00:06:43.090
+<v Alex>That follows what LiveWire said in October: there was “substantial doubt” it could
+
+100
+00:06:43.090 --> 00:06:43.670
+<v Alex>continue.
+
+101
+00:06:44.210 --> 00:06:49.270
+<v Alex>The company pointed to “recurring operating losses” and “negative cash flows.”
+
+102
+00:06:49.813 --> 00:06:53.850
+<v Alex>The filing covers the spin-off and its subsidiaries, including STACYC.
+
+103
+00:06:54.780 --> 00:06:59.190
+<v Alex>And Harley-Davidson has agreed to buy some LiveWire assets,
+
+104
+00:06:59.190 --> 00:07:02.290
+<v Alex>potentially including intellectual property and inventory.
+
+105
+00:07:03.130 --> 00:07:08.530
+<v Alex>$25 million credit bid—that’s a lot of the offer tied to credit, not cash.
+
+106
+00:07:09.210 --> 00:07:13.250
+<v Alex>Nobody has explained what LiveWire’s asset sale means for STACYC.
+
+107
+00:07:13.760 --> 00:07:19.110
+<v Alex>What’s still undecided is whether competing bids emerge and LiveWire holds the
+
+108
+00:07:19.110 --> 00:07:19.550
+<v Alex>auction.
+
+109
+00:07:21.370 --> 00:07:27.610
+<v Alex>TechCrunch reports Karman Industries has secured $320 million at a post-money
+
+110
+00:07:27.610 --> 00:07:30.250
+<v Alex>valuation of $1.6 billion.
+
+111
+00:07:31.550 --> 00:07:36.310
+<v Alex>The company has moved on from industrial heat pumps and is now aiming at data
+
+112
+00:07:36.310 --> 00:07:37.110
+<v Alex>center cooling.
+
+113
+00:07:37.550 --> 00:07:41.240
+<v Alex>For that, its heat processing unit, or HPU,
+
+114
+00:07:41.240 --> 00:07:44.970
+<v Alex>relies on turbomachinery of the kind used in rocket engines.
+
+115
+00:07:45.550 --> 00:07:50.250
+<v Alex>And Karman says a single HPU can handle 10 megawatts of heat,
+
+116
+00:07:50.250 --> 00:07:54.950
+<v Alex>take the place of five conventional chillers, and draw 10% less power.
+
+117
+00:07:55.660 --> 00:07:59.230
+<v Alex>The setup moves heat with carbon dioxide, rather than water.
+
+118
+00:07:59.790 --> 00:08:05.150
+<v Alex>On top of that, Karman says its equipment needs 80% less space than conventional
+
+119
+00:08:05.150 --> 00:08:05.590
+<v Alex>gear.
+
+120
+00:08:06.150 --> 00:08:12.050
+<v Alex>Google, Microsoft and Jane Street joined the Series B led by Interlagos and Riot
+
+121
+00:08:12.050 --> 00:08:15.810
+<v Alex>Ventures; that’s a striking roster for a cooling startup.
+
+122
+00:08:16.340 --> 00:08:19.930
+<v Alex>What nobody has said is how much Karman’s equipment will cost.
+
+123
+00:08:20.670 --> 00:08:25.410
+<v Alex>The next thing to watch is whether Karman produces its first commercial units at
+
+124
+00:08:25.410 --> 00:08:26.250
+<v Alex>Gigawerx-1.
+
+125
+00:08:27.860 --> 00:08:29.130
+<v Alex>Now, Quick Ticks.
+
+126
+00:08:29.130 --> 00:08:30.470
+<v Alex>Four more stories, in brief.
+
+127
+00:08:32.170 --> 00:08:38.450
+<v Alex>Ars Technica reports NASA restored communications with Voyager 1 by Thursday night,
+
+128
+00:08:38.450 --> 00:08:41.370
+<v Alex>after it stopped sending science and engineering data.
+
+129
+00:08:41.690 --> 00:08:46.650
+<v Alex>It had kept sending a radio carrier signal after data transmission stopped on
+
+130
+00:08:46.650 --> 00:08:47.750
+<v Alex>November 14.
+
+131
+00:08:48.290 --> 00:08:50.950
+<v Alex>NASA can hear Voyager 1 again,
+
+132
+00:08:50.950 --> 00:08:55.020
+<v Alex>but the mission team is still gathering information about the spacecraft’s health.
+
+133
+00:08:56.710 --> 00:09:01.090
+<v Alex>TechCrunch reports Anthropic co-founder Tom Brown and his wife, Michelle,
+
+134
+00:09:01.090 --> 00:09:06.730
+<v Alex>are giving personal Anthropic shares to nearly 20 million American kids born from
+
+135
+00:09:06.730 --> 00:09:09.840
+<v Alex>2022 through 2026.
+
+136
+00:09:10.390 --> 00:09:14.730
+<v Alex>At Friday’s price, the gift is worth about $2.4 billion,
+
+137
+00:09:14.730 --> 00:09:20.100
+<v Alex>or roughly 8% of Brown’s shares after Anthropic went public.
+
+138
+00:09:20.670 --> 00:09:23.640
+<v Alex>That gives children a stake in Anthropic,
+
+139
+00:09:23.640 --> 00:09:28.630
+<v Alex>though the shares generally have to stay in Trump Accounts for five years or until
+
+140
+00:09:28.630 --> 00:09:32.170
+<v Alex>the year they turn 17, whichever comes first.
+
+141
+00:09:34.030 --> 00:09:40.490
+<v Alex>CNBC reports that 48% of registered voters want banning government officials from
+
+142
+00:09:40.490 --> 00:09:44.030
+<v Alex>owning stocks to be a top priority for Congress.
+
+143
+00:09:44.980 --> 00:09:48.830
+<v Alex>That puts a stock-trading ban ahead of growing the economy,
+
+144
+00:09:48.830 --> 00:09:52.170
+<v Alex>lowering prices and ending military action in Iran.
+
+145
+00:09:52.630 --> 00:09:56.690
+<v Alex>The survey shows strong concern about government stock ownership,
+
+146
+00:09:56.690 --> 00:09:58.760
+<v Alex>but not whether Congress will act on it.
+
+147
+00:10:00.280 --> 00:10:06.370
+<v Alex>MIT Technology Review reports that dim software factories leave key calls to people
+
+148
+00:10:06.370 --> 00:10:09.010
+<v Alex>and automate checks elsewhere,
+
+149
+00:10:09.010 --> 00:10:12.870
+<v Alex>aiming to scale agent-written code without losing accountability.
+
+150
+00:10:13.490 --> 00:10:21.410
+<v Alex>A National Bureau of Economic Research study found lines of code rose 2,450% after
+
+151
+00:10:21.410 --> 00:10:26.010
+<v Alex>developers adopted autonomous agents, while releases rose 30%.
+
+152
+00:10:27.030 --> 00:10:31.810
+<v Alex>That makes dim software factories a practical answer to the gap between writing
+
+153
+00:10:31.810 --> 00:10:34.270
+<v Alex>more code and shipping more of it,
+
+154
+00:10:34.270 --> 00:10:37.570
+<v Alex>though the report doesn’t establish how well the approach works.
+
+155
+00:10:39.210 --> 00:10:40.290
+<v Alex>That's the news.
+
+156
+00:10:40.290 --> 00:10:41.130
+<v Alex>Time for The Takeaway.
+
+157
+00:10:41.752 --> 00:10:46.910
+<v Alex>The Voyager One story reminds me that a carrier signal is not the same as useful
+
+158
+00:10:46.910 --> 00:10:47.290
+<v Alex>data.
+
+159
+00:10:47.830 --> 00:10:50.670
+<v Alex>I think LiveWire’s bankruptcy will be underrated,
+
+160
+00:10:50.670 --> 00:10:54.520
+<v Alex>because it plans to sell substantially all its assets.
+
+161
+00:10:55.210 --> 00:10:59.790
+<v Alex>I'll be watching whether Voyager One keeps sending science and engineering data.
+
+162
+00:11:00.290 --> 00:11:05.550
+<v Alex>I'm keeping an eye on the court’s decision about the Trump FCC’s repeal of the TV
+
+163
+00:11:05.550 --> 00:11:06.360
+<v Alex>ownership cap.
+
+164
+00:11:08.000 --> 00:11:09.490
+<v Alex>And that's First Tick.
+
+165
+00:11:09.490 --> 00:11:12.930
+<v Alex>Every story I talked about is linked in the show notes.
+
+166
+00:11:12.930 --> 00:11:14.630
+<v Alex>Got a question for the show?
+
+167
+00:11:14.630 --> 00:11:16.290
+<v Alex>The link to send it is there too.
+
+168
+00:11:16.830 --> 00:11:18.970
+<v Alex>Next up is Day One, tomorrow.
+
+169
+00:11:18.970 --> 00:11:24.910
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+170
+00:11:24.910 --> 00:11:26.670
+<v Alex>From Bits and Tickers, I'm Alex.
+
+171
+00:11:26.670 --> 00:11:27.670
+<v Alex>Keep building.

@@ -13,11 +13,11 @@ What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and m
 
 ## Latest episodes
 
+- [First Tick: Passport data exposed in border system flaws, plus Trump and Huang’s Nvidia return](https://juw12.github.io/bits-and-tickers/episodes/2026-12-12-ep030.html)
 - [The Setup: Apple breaks down, Amazon loses its 50-day average](https://juw12.github.io/bits-and-tickers/episodes/2026-12-11-ep029.html)
 - [First Tick: U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden, plus U.S. consumer prices dip in November, but annual rate still 3.7%](https://juw12.github.io/bits-and-tickers/episodes/2026-12-11-ep028.html)
 - [The Setup: A death cross for TSMC, Meta loses its 50-day average](https://juw12.github.io/bits-and-tickers/episodes/2026-12-10-ep027.html)
 - [First Tick: Trump wants the lowest rates worldwide, plus The closely watched CPI inflation report will be released Thursday. Here's what to expect](https://juw12.github.io/bits-and-tickers/episodes/2026-12-10-ep026.html)
-- [First Tick: Utah can pursue Kalshi over gambling laws, plus Microsoft says AI needs safety rules](https://juw12.github.io/bits-and-tickers/episodes/2026-12-09-ep025.html)
 
 ## Get it on your device
 
