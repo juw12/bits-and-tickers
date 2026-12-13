@@ -1,0 +1,519 @@
+1
+00:00:00,010 --> 00:00:02,660
+Maya: Gojek. From call centre to super app.
+
+2
+00:00:02,660 --> 00:00:03,670
+Maya: Today on Day One.
+
+3
+00:00:12,959 --> 00:00:14,240
+Alex: This is Bits and Tickers.
+
+4
+00:00:14,240 --> 00:00:15,120
+Alex: I'm Alex.
+
+5
+00:00:15,710 --> 00:00:18,820
+Maya: And I'm Maya. It's Sunday, December 13th.
+
+6
+00:00:18,820 --> 00:00:22,590
+Maya: Our source is Gojek's Wikipedia article, linked in the show notes.
+
+7
+00:00:22,590 --> 00:00:26,160
+Maya: Then we'll pull out one idea to try this week in The Playbook.
+
+8
+00:00:27,840 --> 00:00:31,800
+Alex: It started in Indonesia in 2009, in Jakarta,
+
+9
+00:00:31,800 --> 00:00:36,190
+Alex: as a call centre linking people with couriers and motorbike taxis.
+
+10
+00:00:36,795 --> 00:00:41,190
+Maya: The name came from “ojek,” the local term for those motorbike taxis.
+
+11
+00:00:41,190 --> 00:00:46,140
+Maya: Nadiem Makarim and his longtime school friend Michaelangelo Moran founded it.
+
+12
+00:00:46,400 --> 00:00:47,162
+Alex: What was broken?
+
+13
+00:00:47,760 --> 00:00:51,460
+Maya: Nadiem used ojek himself and saw drivers waiting around for
+
+14
+00:00:51,460 --> 00:00:55,420
+Maya: customers while riders had to hunt for an available driver.
+
+15
+00:00:55,420 --> 00:00:57,640
+Maya: The idea was to connect them through a platform
+
+16
+00:00:57,640 --> 00:01:00,120
+Maya: and help drivers improve their income.
+
+17
+00:01:00,680 --> 00:01:01,700
+Alex: Hold on, it was tiny.
+
+18
+00:01:02,320 --> 00:01:05,150
+Maya: In 2010, it had 20 drivers.
+
+19
+00:01:05,150 --> 00:01:07,950
+Maya: Nadiem started it from a small call centre;
+
+20
+00:01:07,950 --> 00:01:10,900
+Maya: Moran handled branding and designed the first logo.
+
+21
+00:01:11,500 --> 00:01:16,660
+Alex: Then the app arrived in January 2015, with four services:
+
+22
+00:01:16,660 --> 00:01:19,620
+Alex: rides, courier delivery, shopping and food.
+
+23
+00:01:19,620 --> 00:01:21,334
+Alex: That’s a pretty focused first build.
+
+24
+00:01:21,740 --> 00:01:23,380
+Maya: And growth wasn’t free.
+
+25
+00:01:23,380 --> 00:01:29,320
+Maya: Gojek secured its first financing from NSI Ventures in late 2014,
+
+26
+00:01:29,320 --> 00:01:32,040
+Maya: then drew investments from Sequoia India and
+
+27
+00:01:32,040 --> 00:01:34,600
+Maya: Northstar’s private equity fund as it grew.
+
+28
+00:01:34,910 --> 00:01:36,200
+Alex: Did the local angle matter?
+
+29
+00:01:36,620 --> 00:01:40,080
+Maya: The company says being Indonesian-run helped it navigate
+
+30
+00:01:40,080 --> 00:01:44,220
+Maya: local rules and understand what drivers and customers needed.
+
+31
+00:01:44,220 --> 00:01:47,800
+Maya: In less than two years, the app had nearly 30 million downloads.
+
+32
+00:01:48,410 --> 00:01:51,840
+Alex: From a call centre and 20 drivers to a platform with
+
+33
+00:01:51,840 --> 00:01:55,160
+Alex: more than 20 services—that’s the opening chapter.
+
+34
+00:01:55,540 --> 00:01:57,159
+Maya: What could you copy today—the app?
+
+35
+00:01:57,410 --> 00:01:58,920
+Alex: Not the whole super-app ambition.
+
+36
+00:01:58,920 --> 00:02:03,420
+Alex: Start with a specific mismatch: drivers waiting, riders searching.
+
+37
+00:02:04,010 --> 00:02:05,780
+Maya: Hold on, that’s not a growth formula.
+
+38
+00:02:06,400 --> 00:02:08,940
+Alex: No, it’s a problem worth building around.
+
+39
+00:02:08,940 --> 00:02:13,380
+Alex: You can copy the habit of looking closely at how both sides experience it.
+
+40
+00:02:13,860 --> 00:02:14,760
+Maya: And the timing?
+
+41
+00:02:14,760 --> 00:02:17,280
+Maya: The app took off fast, but that doesn’t tell you
+
+42
+00:02:17,280 --> 00:02:19,375
+Maya: every market was waiting for the same thing.
+
+43
+00:02:19,740 --> 00:02:22,430
+Alex: The useful move is noticing the friction;
+
+44
+00:02:22,430 --> 00:02:25,640
+Alex: the downloads were timing and luck you can’t just recreate.
+
+45
+00:02:27,420 --> 00:02:32,940
+Maya: Picking up in 2016, Gojek raised up to $550 million,
+
+46
+00:02:32,940 --> 00:02:36,580
+Maya: with Astra International and Blibli.com among the investors.
+
+47
+00:02:37,030 --> 00:02:38,260
+Alex: Google and Tencent too?
+
+48
+00:02:38,640 --> 00:02:39,590
+Maya: And Temasek.
+
+49
+00:02:39,590 --> 00:02:44,500
+Maya: A survey found Gojek was Indonesia’s most popular ride-hailing app;
+
+50
+00:02:44,500 --> 00:02:48,200
+Maya: by 2018, it was valued at about $5 billion.
+
+51
+00:02:49,100 --> 00:02:52,120
+Alex: Hold on, that’s a lot of money chasing a ride app.
+
+52
+00:02:52,725 --> 00:02:58,210
+Maya: They put $500 million toward international expansion in 2018,
+
+53
+00:02:58,210 --> 00:03:04,000
+Maya: then raised $2 billion the next year, reaching a $9.5 billion valuation.
+
+54
+00:03:04,630 --> 00:03:10,280
+Alex: Then came $1.2 billion in Series F funding in 2020,
+
+55
+00:03:10,280 --> 00:03:14,100
+Alex: while Gojek was seeking a $10 billion valuation.
+
+56
+00:03:14,100 --> 00:03:19,060
+Alex: WhatsApp and PayPal joined that round, but the investment details stayed private.
+
+57
+00:03:19,320 --> 00:03:22,463
+Maya: And they were buying their way into more than rides, weren’t they?
+
+58
+00:03:23,355 --> 00:03:27,000
+Alex: Yep. Engineering and app firms in India, ticketing and payments
+
+59
+00:03:27,000 --> 00:03:32,120
+Alex: businesses in Indonesia, a mobile wallet, an AI recruiting platform,
+
+60
+00:03:32,120 --> 00:03:35,560
+Alex: and a point-of-sale provider—quite a shopping list.
+
+61
+00:03:36,130 --> 00:03:40,470
+Maya: A possible Grab combination didn’t happen in the account we have;
+
+62
+00:03:40,470 --> 00:03:46,160
+Maya: instead, Gojek merged with Tokopedia in 2021 to form GoTo.
+
+63
+00:03:46,160 --> 00:03:51,220
+Maya: Its 2020 gross transaction volume was over $22 billion,
+
+64
+00:03:51,220 --> 00:03:55,100
+Maya: across more than 1.8 billion transactions.
+
+65
+00:03:55,810 --> 00:04:01,400
+Alex: Then Gojek sold its Coins.ph stake in 2022,
+
+66
+00:04:01,400 --> 00:04:06,650
+Alex: and AirAsia took over its Thailand business in 2021 for shares.
+
+67
+00:04:06,650 --> 00:04:10,980
+Alex: The middle years were about raising, buying, and eventually joining forces.
+
+68
+00:04:11,570 --> 00:04:12,680
+Alex: The copyable move?
+
+69
+00:04:12,680 --> 00:04:14,560
+Alex: Build beyond the first use case.
+
+70
+00:04:14,910 --> 00:04:17,600
+Maya: You mean the expansion into payments and other services?
+
+71
+00:04:18,010 --> 00:04:22,210
+Alex: There it is. But hold on—buying companies takes money you may not have.
+
+72
+00:04:22,880 --> 00:04:27,240
+Maya: And Gojek had major investors and a popular app behind it;
+
+73
+00:04:27,240 --> 00:04:29,050
+Maya: you can’t copy that starting position.
+
+74
+00:04:29,600 --> 00:04:30,580
+Alex: Or the timing.
+
+75
+00:04:30,580 --> 00:04:34,040
+Alex: I think the lesson is the direction, not a guaranteed playbook.
+
+76
+00:04:34,700 --> 00:04:38,070
+Maya: Find a real need you can serve, then look for the next one.
+
+77
+00:04:38,070 --> 00:04:40,780
+Maya: Luck helped decide how far Gojek could take it.
+
+78
+00:04:42,360 --> 00:04:46,250
+Alex: Picking up from the ride-hailing expansion, Gojek teamed with
+
+79
+00:04:46,250 --> 00:04:51,330
+Alex: Blue Bird and added car rides and on-demand mechanics in 2016.
+
+80
+00:04:51,330 --> 00:04:52,711
+Alex: That’s a lot more than bikes.
+
+81
+00:04:53,030 --> 00:04:58,540
+Maya: And by August, it was calling itself Indonesia’s first online transportation system.
+
+82
+00:04:58,540 --> 00:05:00,480
+Maya: Big claim—what did it build around that?
+
+83
+00:05:00,880 --> 00:05:05,860
+Alex: It used Google Maps for GPS, then added partners for entertainment,
+
+84
+00:05:05,860 --> 00:05:08,540
+Alex: bill payments, electricity and health insurance.
+
+85
+00:05:09,090 --> 00:05:09,900
+Maya: Quite the bundle.
+
+86
+00:05:10,190 --> 00:05:15,240
+Alex: In 2019, Garuda Indonesia said it was in advanced talks
+
+87
+00:05:15,240 --> 00:05:19,070
+Alex: with Gojek about delivering products across the islands.
+
+88
+00:05:19,070 --> 00:05:24,180
+Alex: Later that year, Amazon was reportedly only in preliminary partnership talks.
+
+89
+00:05:24,530 --> 00:05:26,100
+Maya: Hold on—did either deal happen?
+
+90
+00:05:26,460 --> 00:05:28,160
+Alex: The article doesn’t say.
+
+91
+00:05:28,160 --> 00:05:31,480
+Alex: Gojek did unveil a new logo in July,
+
+92
+00:05:31,480 --> 00:05:34,850
+Alex: with “Solv” meant to represent its shift toward a broader app.
+
+93
+00:05:35,250 --> 00:05:39,060
+Maya: And then it tried business-to-business sales: GoToko linked
+
+94
+00:05:39,060 --> 00:05:43,590
+Maya: small businesses with consumer-goods companies, including Unilever,
+
+95
+00:05:43,590 --> 00:05:46,140
+Maya: with competitive prices and affordable shipping.
+
+96
+00:05:46,710 --> 00:05:53,080
+Alex: But the lifestyle services were cut back from late 2019 into 2020;
+
+97
+00:05:53,080 --> 00:05:57,860
+Alex: GoClean and GoMassage went too, along with GoFood Festival.
+
+98
+00:05:57,860 --> 00:06:02,340
+Alex: A platform can keep widening, but every service still has to earn its place.
+
+99
+00:06:02,990 --> 00:06:08,140
+Maya: The article gives estimates of economic contributions from drivers and merchants,
+
+100
+00:06:08,140 --> 00:06:11,720
+Maya: but it doesn’t give the cost of these expansions—or the closures.
+
+101
+00:06:12,160 --> 00:06:14,950
+Maya: If you were starting today, what’s the copyable move here?
+
+102
+00:06:15,170 --> 00:06:17,140
+Alex: Build around a real use.
+
+103
+00:06:17,140 --> 00:06:21,900
+Alex: Gojek added services, but it also cut the lifestyle ones that didn’t stay.
+
+104
+00:06:22,260 --> 00:06:24,420
+Maya: Hold on—copy the expansion, or the pruning?
+
+105
+00:06:24,760 --> 00:06:25,960
+Alex: The pruning, maybe.
+
+106
+00:06:25,960 --> 00:06:28,140
+Alex: Don’t confuse a wider app with a better one.
+
+107
+00:06:28,460 --> 00:06:29,365
+Maya: And luck or timing?
+
+108
+00:06:29,810 --> 00:06:35,080
+Alex: That part’s plain: being early to online transport in Indonesia may have helped.
+
+109
+00:06:35,080 --> 00:06:37,260
+Alex: You can copy the discipline, not the timing.
+
+110
+00:06:38,920 --> 00:06:40,600
+Alex: That's the story of Gojek.
+
+111
+00:06:40,600 --> 00:06:41,648
+Alex: Time for The Playbook.
+
+112
+00:06:42,081 --> 00:06:44,450
+Maya: You don’t need the whole super-app idea;
+
+113
+00:06:44,450 --> 00:06:47,320
+Maya: start with one mismatch you can see from both sides.
+
+114
+00:06:47,570 --> 00:06:51,750
+Alex: What do you notice that leaves people waiting, searching, or doing extra work?
+
+115
+00:06:52,180 --> 00:06:56,900
+Maya: Hold on—Gojek’s timing and luck helped, and copying its story guarantees nothing.
+
+116
+00:06:57,440 --> 00:07:02,060
+Alex: Fair. But it began with a call centre and 20 drivers, not a perfect app.
+
+117
+00:07:02,510 --> 00:07:06,660
+Maya: Pick one small fix, then watch whether it actually helps the people using it.
+
+118
+00:07:07,040 --> 00:07:11,840
+Alex: And don’t fall in love with every add-on; Gojek cut services that didn’t stay.
+
+119
+00:07:12,140 --> 00:07:15,130
+Maya: What could you test this week, without building the whole thing?
+
+120
+00:07:15,180 --> 00:07:19,880
+Alex: Ask one person who feels that friction to try your simplest fix;
+
+121
+00:07:19,880 --> 00:07:23,180
+Alex: watch what they do and where they get stuck before you do more.
+
+122
+00:07:24,750 --> 00:07:25,580
+Maya: And that's Day One.
+
+123
+00:07:25,580 --> 00:07:28,820
+Maya: Every story we talked about is linked in the show notes.
+
+124
+00:07:28,820 --> 00:07:30,280
+Maya: Got a question for us?
+
+125
+00:07:30,280 --> 00:07:32,260
+Maya: The link to send it is there too.
+
+126
+00:07:32,570 --> 00:07:34,240
+Alex: Next up is First Tick, tomorrow.
+
+127
+00:07:34,240 --> 00:07:39,850
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+128
+00:07:39,850 --> 00:07:41,780
+Alex: From Bits and Tickers, I'm Alex.
+
+129
+00:07:41,780 --> 00:07:42,840
+Alex: Keep building.
+
+130
+00:07:43,399 --> 00:07:45,000
+Maya: I'm Maya. And keep counting.
