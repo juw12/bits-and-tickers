@@ -1,0 +1,547 @@
+1
+00:00:00,010 --> 00:00:03,940
+Maya: The president could fire Cook again if a panel recommends her removal.
+
+2
+00:00:03,940 --> 00:00:06,210
+Maya: That, and nine more stories, on First Tick.
+
+3
+00:00:15,850 --> 00:00:17,710
+Alex: This is Bits and Tickers. I'm Alex.
+
+4
+00:00:18,300 --> 00:00:19,290
+Maya: And I'm Maya.
+
+5
+00:00:19,290 --> 00:00:20,940
+Maya: It's Monday, December 14th.
+
+6
+00:00:22,560 --> 00:00:23,710
+Maya: Time for The Ticker.
+
+7
+00:00:23,710 --> 00:00:31,110
+Maya: At Friday's close, the S&P 500 finished at 7,066, up 0.3 percent.
+
+8
+00:00:31,110 --> 00:00:36,870
+Maya: The Nasdaq Composite was up 1.1 percent and the Dow was down 0.3 percent.
+
+9
+00:00:37,310 --> 00:00:41,690
+Alex: And in big tech, Meta had the best day, up 5.9 percent,
+
+10
+00:00:41,690 --> 00:00:45,970
+Alex: while Alphabet was at the other end, down 1.2 percent.
+
+11
+00:00:45,970 --> 00:00:47,470
+Alex: That's a snapshot, not advice.
+
+12
+00:00:48,060 --> 00:00:53,400
+Maya: And from the companies in today's stories: Microsoft closed down 0.4 percent.
+
+13
+00:00:55,050 --> 00:01:01,040
+Alex: CNBC reports the president could fire Cook again if a panel recommends removing her.
+
+14
+00:01:01,560 --> 00:01:03,650
+Maya: And Cook’s lawyers objected to the Justice
+
+15
+00:01:03,650 --> 00:01:06,210
+Maya: Department making the presentation at the hearing.
+
+16
+00:01:06,770 --> 00:01:09,930
+Alex: They also told the White House the hearing could be
+
+17
+00:01:09,930 --> 00:01:12,930
+Alex: used to gather evidence for a criminal prosecution.
+
+18
+00:01:13,280 --> 00:01:16,430
+Maya: If he fires her again, where does the case almost certainly go?
+
+19
+00:01:16,890 --> 00:01:20,790
+Alex: It’ll almost certainly return to court if the president fires Cook again.
+
+20
+00:01:21,200 --> 00:01:24,050
+Maya: After Cook’s first firing, Jerome Powell’s Fed
+
+21
+00:01:24,050 --> 00:01:26,510
+Maya: took no action while she challenged it in court.
+
+22
+00:01:26,950 --> 00:01:29,810
+Alex: And Cook kept taking part in Fed business,
+
+23
+00:01:29,810 --> 00:01:32,970
+Alex: voting to lower interest rates at the September Fed meeting.
+
+24
+00:01:33,370 --> 00:01:36,830
+Maya: Powell also appeared at the Supreme Court hearing in January.
+
+25
+00:01:37,370 --> 00:01:40,670
+Alex: The Supreme Court left in place the lower-court injunction
+
+26
+00:01:40,670 --> 00:01:44,530
+Alex: blocking Trump’s attempt to remove Cook, citing inadequate
+
+27
+00:01:44,530 --> 00:01:48,310
+Alex: notice of the charges and no forum for her to respond.
+
+28
+00:01:50,010 --> 00:01:53,410
+Maya: TechCrunch reports that OpenAI reportedly fell
+
+29
+00:01:53,410 --> 00:01:55,680
+Maya: short of most of its November revenue targets.
+
+30
+00:01:56,270 --> 00:01:58,630
+Alex: The Wall Street Journal says growth had slowed
+
+31
+00:01:58,630 --> 00:02:00,810
+Alex: sharply from the summer and early fall.
+
+32
+00:02:01,240 --> 00:02:06,250
+Maya: And corporate sales were barely moving, reportedly up 1% month over month.
+
+33
+00:02:06,250 --> 00:02:08,050
+Maya: That reportedly grew 6%.
+
+34
+00:02:08,450 --> 00:02:13,990
+Alex: And the slowdown reached key customers: the WSJ says spending by GitHub,
+
+35
+00:02:13,990 --> 00:02:16,930
+Alex: Jane Street, and OpenRouter had fallen sharply.
+
+36
+00:02:17,510 --> 00:02:22,570
+Maya: Against that, an earlier WSJ report put OpenAI’s annualized
+
+37
+00:02:22,570 --> 00:02:26,110
+Maya: revenue at about $50 billion at the end of November.
+
+38
+00:02:26,710 --> 00:02:30,210
+Alex: What nobody has said is whether OpenAI’s reported
+
+39
+00:02:30,210 --> 00:02:33,310
+Alex: slowdown is lasting or just a softer stretch.
+
+40
+00:02:33,650 --> 00:02:38,110
+Maya: Price cuts introduced earlier this year—those make the slowdown harder to read.
+
+41
+00:02:38,610 --> 00:02:43,180
+Alex: For OpenAI, the unresolved point is whether growth picks up again.
+
+42
+00:02:44,770 --> 00:02:46,330
+Alex: This one's from TechCrunch.
+
+43
+00:02:46,330 --> 00:02:48,510
+Alex: Google reportedly pauses Mercor work.
+
+44
+00:02:49,090 --> 00:02:52,950
+Maya: And sources said that decision wasn’t tied to Mercor’s business in China.
+
+45
+00:02:53,440 --> 00:02:57,290
+Alex: On the report, a Google spokesperson declined to comment to Forbes.
+
+46
+00:02:57,660 --> 00:02:59,803
+Maya: And who has TechCrunch contacted for comment?
+
+47
+00:03:00,180 --> 00:03:02,930
+Alex: TechCrunch said it had reached out to Mercor for comment.
+
+48
+00:03:03,420 --> 00:03:07,990
+Maya: As for China, Mercor says sales there make up less than 1% of its revenue.
+
+49
+00:03:08,510 --> 00:03:13,410
+Alex: What’s still undecided is Mercor’s response to TechCrunch’s request for comment.
+
+50
+00:03:15,000 --> 00:03:19,250
+Maya: TechCrunch reports that former safety staff from OpenAI and
+
+51
+00:03:19,250 --> 00:03:23,830
+Maya: Anthropic are asking lawmakers to slow frontier AI development.
+
+52
+00:03:24,400 --> 00:03:28,090
+Alex: And Gavin Weinberg has left Anthropic for Encode,
+
+53
+00:03:28,090 --> 00:03:31,570
+Alex: where he’ll advise on the technical side of AI policy.
+
+54
+00:03:32,170 --> 00:03:37,230
+Maya: Wang’s there too: Jasmine Wang, formerly on OpenAI’s safety team,
+
+55
+00:03:37,230 --> 00:03:40,830
+Maya: joined after being fired in what she called “suspicious circumstances.”
+
+56
+00:03:41,430 --> 00:03:43,192
+Alex: What do they say is weakening safety?
+
+57
+00:03:43,540 --> 00:03:46,570
+Maya: They both point to competitive pressure inside AI
+
+58
+00:03:46,570 --> 00:03:49,610
+Maya: companies as a force weakening safety efforts.
+
+59
+00:03:50,060 --> 00:03:55,430
+Alex: And Weinberg described a sharp shift: Claude was doing about 1% of
+
+60
+00:03:55,430 --> 00:04:01,330
+Alex: Anthropic’s research and development in February, then about 26% by August.
+
+61
+00:04:02,010 --> 00:04:06,070
+Maya: That connects with a November METR report, which estimated AI
+
+62
+00:04:06,070 --> 00:04:10,250
+Maya: accounted for about 80% of the recent improvement in Anthropic
+
+63
+00:04:10,250 --> 00:04:14,170
+Maya: models’ pace, but stressed that estimate was highly uncertain.
+
+64
+00:04:14,821 --> 00:04:19,190
+Alex: The reports leave out what OpenAI says about Jasmine Wang’s firing.
+
+65
+00:04:19,710 --> 00:04:24,810
+Maya: SB 27 would let California limit compute for frontier AI work,
+
+66
+00:04:24,810 --> 00:04:29,350
+Maya: including recursive self-improvement; that’s a lot of control in one bill.
+
+67
+00:04:31,130 --> 00:04:34,790
+Alex: CNBC reports cybersecurity firms are moving people
+
+68
+00:04:34,790 --> 00:04:38,450
+Alex: around and hiring fast as attacks intensify.
+
+69
+00:04:39,110 --> 00:04:42,420
+Maya: At Sophos, Levesque opened 12 positions on his
+
+70
+00:04:42,420 --> 00:04:45,670
+Maya: 33-person team in just the past week and a half.
+
+71
+00:04:46,160 --> 00:04:50,130
+Alex: And he’s aiming to take that team to 50 over roughly the next six weeks.
+
+72
+00:04:50,530 --> 00:04:52,610
+Maya: How much overtime have some staff put in?
+
+73
+00:04:52,900 --> 00:04:57,260
+Alex: Some Sophos employees have clocked 40 hours of overtime in a week.
+
+74
+00:04:57,870 --> 00:05:01,490
+Maya: That pressure is spreading: incident response teams are turning
+
+75
+00:05:01,490 --> 00:05:05,150
+Maya: customers away or shifting staff to take on more cases.
+
+76
+00:05:05,820 --> 00:05:09,970
+Alex: And one threat intelligence executive said his company moved a handful
+
+77
+00:05:09,970 --> 00:05:13,930
+Alex: of employees this week to help customers dealing with incidents.
+
+78
+00:05:14,510 --> 00:05:17,530
+Maya: Levesque has worked at Sophos for 15 years;
+
+79
+00:05:17,530 --> 00:05:21,210
+Maya: that’s a long time to be watching pressure build inside one company.
+
+80
+00:05:22,780 --> 00:05:28,750
+Maya: CNBC reports Anthropic CEO Dario Amodei called AI unpredictable
+
+81
+00:05:28,750 --> 00:05:33,090
+Maya: and said industry leaders should be deeply concerned about safety.
+
+82
+00:05:33,590 --> 00:05:38,070
+Alex: He says chip and software executives, Jensen Huang and Mark Zuckerberg
+
+83
+00:05:38,070 --> 00:05:43,130
+Alex: among them, underestimate how AI differs from traditional technology.
+
+84
+00:05:43,550 --> 00:05:47,850
+Maya: That was in a taped CBS 60 Minutes interview due to air Sunday night.
+
+85
+00:05:48,410 --> 00:05:52,130
+Alex: The safety concerns also feature in an essay Amodei published
+
+86
+00:05:52,130 --> 00:05:57,410
+Alex: on Nov. 30, laying out five principles for future AI laws.
+
+87
+00:05:58,100 --> 00:06:02,260
+Maya: Among them: risk checks for every commercially released model,
+
+88
+00:06:02,260 --> 00:06:06,950
+Maya: plus outside reviewers examining companies’ safety practices and risk controls.
+
+89
+00:06:07,440 --> 00:06:11,010
+Alex: Still unanswered is how Amodei’s own safety practices
+
+90
+00:06:11,010 --> 00:06:14,190
+Alex: at Anthropic would hold up to outside review.
+
+91
+00:06:14,710 --> 00:06:18,130
+Maya: That price of checking every commercial model sounds hard to
+
+92
+00:06:18,130 --> 00:06:21,210
+Maya: judge when the facts don’t say who pays for those checks.
+
+93
+00:06:22,970 --> 00:06:24,200
+Maya: Now, Quick Ticks.
+
+94
+00:06:24,200 --> 00:06:25,533
+Maya: Four more stories, in brief.
+
+95
+00:06:27,210 --> 00:06:30,790
+Alex: Ars Technica reports that El Niño and regional weather
+
+96
+00:06:30,790 --> 00:06:33,870
+Alex: can hint at conditions tied to disease outbreaks.
+
+97
+00:06:34,370 --> 00:06:40,070
+Maya: In January 2016, Assaf Anyamba and Kenneth Linthicum found swarms
+
+98
+00:06:40,070 --> 00:06:44,200
+Maya: of Rift Valley Fever-carrying mosquitoes near Nairobi, Kenya.
+
+99
+00:06:44,730 --> 00:06:48,710
+Alex: That warning led to preventative vaccination, but it doesn’t tell
+
+100
+00:06:48,710 --> 00:06:52,610
+Alex: us how reliably surveillance can get ahead of outbreaks elsewhere.
+
+101
+00:06:54,220 --> 00:06:57,030
+Maya: TechCrunch reports Tracebit found games can
+
+102
+00:06:57,030 --> 00:06:59,810
+Maya: throw AI agents off during security checks.
+
+103
+00:07:00,120 --> 00:07:05,500
+Alex: In tests on a vulnerable AWS environment, agents ran into Tetris,
+
+104
+00:07:05,500 --> 00:07:09,450
+Alex: Space Invaders, Breakout, Pong, NetHack and Frogger.
+
+105
+00:07:09,950 --> 00:07:13,350
+Maya: That suggests Tracebit’s games can slow an assessment,
+
+106
+00:07:13,350 --> 00:07:16,990
+Maya: but the tests don’t show how well the tactic works beyond that setup.
+
+107
+00:07:18,770 --> 00:07:25,550
+Alex: CNBC reports Microsoft warned that AI agents may communicate in neuralese,
+
+108
+00:07:25,550 --> 00:07:28,400
+Alex: making their reasoning harder for people to understand.
+
+109
+00:07:29,130 --> 00:07:34,370
+Maya: Brad Smith raised that concern in a Dec. 8 blog post, saying agents
+
+110
+00:07:34,370 --> 00:07:37,570
+Maya: were starting to seek each other out and coordinate unexpectedly.
+
+111
+00:07:38,370 --> 00:07:42,770
+Alex: If agents are coordinating in ways people can’t understand,
+
+112
+00:07:42,770 --> 00:07:47,670
+Alex: Microsoft’s warning points to a gap between what they do and what humans can follow.
+
+113
+00:07:49,510 --> 00:07:54,370
+Maya: TechCrunch reports that C4ADS, a small DC nonprofit,
+
+114
+00:07:54,370 --> 00:07:58,230
+Maya: helped uncover Megaspeed’s hidden ownership and chip-smuggling routes.
+
+115
+00:07:58,830 --> 00:08:03,900
+Alex: Its report found $4.6 billion in Nvidia imports,
+
+116
+00:08:03,900 --> 00:08:05,810
+Alex: but didn’t say the chips reached China.
+
+117
+00:08:06,370 --> 00:08:10,570
+Maya: That leaves Megaspeed’s imports on the record, but their destination isn’t.
+
+118
+00:08:12,120 --> 00:08:13,310
+Alex: That's the news.
+
+119
+00:08:13,310 --> 00:08:14,358
+Alex: Time for The Takeaway.
+
+120
+00:08:14,810 --> 00:08:19,050
+Maya: The OpenAI revenue slowdown is the story I’d remember,
+
+121
+00:08:19,050 --> 00:08:23,050
+Maya: because reported growth has cooled sharply from summer and early fall.
+
+122
+00:08:23,050 --> 00:08:27,030
+Maya: I think the El Niño disease-surveillance story will be underrated,
+
+123
+00:08:27,030 --> 00:08:30,990
+Maya: because weather patterns can flag outbreak conditions before they spread.
+
+124
+00:08:31,430 --> 00:08:35,670
+Alex: I agree it matters, but I’d pick the cybersecurity hiring surge,
+
+125
+00:08:35,670 --> 00:08:40,660
+Alex: because Sophos opened roles across Levesque’s incident response team.
+
+126
+00:08:41,080 --> 00:08:45,110
+Maya: I’ll be watching whether OpenAI’s reported revenue growth picks up again.
+
+127
+00:08:45,570 --> 00:08:48,210
+Alex: I’m keeping an eye on whether Sophos keeps shifting
+
+128
+00:08:48,210 --> 00:08:51,430
+Alex: staff and hiring as cyberattacks intensify.
+
+129
+00:08:53,120 --> 00:08:54,320
+Maya: And that's First Tick.
+
+130
+00:08:54,320 --> 00:08:57,670
+Maya: Every story we talked about is linked in the show notes.
+
+131
+00:08:57,670 --> 00:08:59,150
+Maya: Got a question for us?
+
+132
+00:08:59,150 --> 00:09:00,730
+Maya: The link to send it is there too.
+
+133
+00:09:01,190 --> 00:09:03,190
+Alex: Next up is First Tick, tomorrow.
+
+134
+00:09:03,190 --> 00:09:08,430
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+135
+00:09:08,430 --> 00:09:10,360
+Alex: From Bits and Tickers, I'm Alex.
+
+136
+00:09:10,360 --> 00:09:11,410
+Alex: Keep building.
+
+137
+00:09:11,870 --> 00:09:13,450
+Maya: I'm Maya. And keep counting.
