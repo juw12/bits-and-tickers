@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Tick: Microsoft flaw fuels AI-led government hacks, plus OpenAI gives your computer a voice | Bits &amp; Tickers</title>
+<meta name="description" content="In this episode: 0:16 Intro 0:23 The Ticker 0:55 A fresh wave of AI-led hacks hit dozens of US government websites (TechCrunch) 2:21 OpenAI rolls out ">
+<meta name="theme-color" content="#1b1a17">
+<link rel="canonical" href="https://juw12.github.io/bits-and-tickers/episodes/2026-12-15-ep034.html">
+<link rel="alternate" type="application/rss+xml" title="Bits &amp; Tickers" href="../feed.xml">
+<link rel="preload" href="../fonts/instrument-serif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="article">
+<meta property="og:title" content="First Tick: Microsoft flaw fuels AI-led government hacks, plus OpenAI gives your computer a voice">
+<meta property="og:image" content="https://juw12.github.io/bits-and-tickers/cover.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "PodcastEpisode", "name": "First Tick: Microsoft flaw fuels AI-led government hacks, plus OpenAI gives your computer a voice", "url": "https://juw12.github.io/bits-and-tickers/episodes/2026-12-15-ep034.html", "datePublished": "2026-12-15T07:00:19+07:00", "description": "In this episode: 0:16 Intro 0:23 The Ticker 0:55 A fresh wave of AI-led hacks hit dozens of US government websites (TechCrunch) 2:21 OpenAI rolls out AI that lets users control a computer by talking to it (CNBC, also TechCrunch , The Verge ) 3:26 Oracle beats on earnings and guidance as cloud revenu", "timeRequired": "PT473S", "associatedMedia": {"@type": "AudioObject", "contentUrl": "https://juw12.github.io/bits-and-tickers/audio/2026-12-15-ep034.mp3", "encodingFormat": "audio/mpeg"}, "partOfSeries": {"@type": "PodcastSeries", "name": "Bits & Tickers", "url": "https://juw12.github.io/bits-and-tickers/"}}</script>
+<style>
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Instrument Serif"; src: url("../fonts/instrument-serif-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("../fonts/geist-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
+@font-face { font-family: "Geist Mono"; src: url("../fonts/geist-mono-normal.woff2") format("woff2"); font-weight: 400 600; font-style: normal; font-display: swap; }
+:root {
+  --bg: #f4f1ea; --surface: #fffdf8; --surface-2: #faf7f0; --sunken: #ebe6db; --line: #e1dbcf; --line-strong: #cbc3b3;
+  --ink: #1b1a17; --ink-2: #4a463e; --muted: #6c665d; --accent: #d9481f; --accent-ink: #a8340f; --accent-soft: #f8e3d9;
+  --task: #2f5b8c; --task-soft: #e3ebf4; --journal: #2e7566; --journal-soft: #e0efea; --idea: #b07415; --idea-soft: #f6ead4;
+  --display: "Instrument Serif", Georgia, serif; --font: "Geist", "Segoe UI", system-ui, sans-serif;
+  --mono: "Geist Mono", ui-monospace, Consolas, monospace;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151412; --surface: #1c1b18; --surface-2: #201f1b; --sunken: #121110; --line: #2e2c28; --line-strong: #3d3a35;
+    --ink: #efebe3; --ink-2: #c8c2b6; --muted: #968f83; --accent: #f0764d; --accent-ink: #f59b7a; --accent-soft: #3a2118;
+    --task: #8db4e0; --task-soft: #1d2a38; --journal: #7cc4b1; --journal-soft: #18302a; --idea: #e0b062; --idea-soft: #352a17;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 16px; line-height: 1.55;
+  -webkit-font-smoothing: antialiased; }
+main { max-width: 780px; margin: 0 auto; padding: 56px 22px 72px; overflow-wrap: anywhere; }
+a { color: var(--accent-ink); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: var(--accent); }
+.eyebrow { margin: 0 0 14px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--accent-ink); }
+.hero { display: grid; grid-template-columns: 1fr 150px; gap: 28px; align-items: end; padding-bottom: 28px;
+  border-bottom: 1px solid var(--line); }
+.hero img { width: 150px; height: 150px; border-radius: 10px; border: 1px solid var(--line); display: block; }
+h1 { margin: 0; font-family: var(--display); font-weight: 400; font-size: clamp(52px, 9vw, 84px); line-height: .95;
+  letter-spacing: -0.02em; }
+h1 em { color: var(--accent); }
+.tagline { margin: 14px 0 0; font-family: var(--display); font-style: italic; font-size: 26px; line-height: 1.2; color: var(--ink-2); }
+.about { margin: 22px 0 0; color: var(--ink-2); max-width: 62ch; }
+.listen { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+.listen a { display: inline-flex; align-items: center; height: 34px; padding: 0 14px; border: 1px solid var(--line-strong);
+  border-radius: 6px; background: var(--surface); color: var(--ink); font-size: 14px; font-weight: 500; text-decoration: none; }
+.listen a:hover { border-color: var(--accent); color: var(--accent-ink); }
+.listen a.primary { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.section-title { margin: 40px 0 12px; font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--muted); }
+.formats { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.formats li { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  border-top: 3px solid var(--t); font-size: 14px; color: var(--muted); }
+.formats b { display: block; font-family: var(--display); font-weight: 400; font-size: 22px; color: var(--ink); line-height: 1.1; }
+.formats span { display: block; margin-top: 4px; color: var(--ink-2); }
+article { margin: 0 0 14px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.series { display: inline-flex; align-items: center; height: 22px; padding: 0 8px; border-radius: 4px; font-size: 12px;
+  font-weight: 550; background: var(--t-soft, var(--sunken)); color: var(--t, var(--ink-2)); }
+h2 { margin: 10px 0 4px; font-family: var(--display); font-weight: 400; font-size: 30px; line-height: 1.1; letter-spacing: -0.01em; }
+.meta { margin: 0 0 14px; font-family: var(--mono); font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+audio { display: block; width: 100%; height: 40px; accent-color: var(--accent); }
+details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+summary { cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+summary:hover { color: var(--ink); }
+.notes { color: var(--ink-2); font-size: 15px; }
+.notes ul { padding-left: 18px; }
+.notes li { margin: 4px 0; }
+.tr-link { margin: 14px 0 0; font-size: 14px; }
+.extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: 10px; margin: 0; padding: 0; list-style: none; }
+.extras li { padding: 16px 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; font-size: 14px; }
+.extras b { display: block; font-family: var(--display); font-weight: 400; font-size: 22px; line-height: 1.1; color: var(--ink); }
+.extras span { display: block; margin: 6px 0 10px; color: var(--ink-2); }
+.extras a { font-weight: 500; }
+.empty { color: var(--muted); }
+footer { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--line); font-family: var(--mono); font-size: 12px; color: var(--muted); }
+footer a { color: var(--muted); }
+.t-task { --t: var(--task); --t-soft: var(--task-soft); }
+.t-journal { --t: var(--journal); --t-soft: var(--journal-soft); }
+.t-idea { --t: var(--idea); --t-soft: var(--idea-soft); }
+@media (max-width: 560px) {
+  main { padding-top: 32px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero img { width: 104px; height: 104px; order: -1; }
+  .formats { grid-template-columns: 1fr; }
+  article { padding: 16px; }
+  h2 { font-size: 26px; }
+}
+ 
+.ep-back { display: inline-block; margin: 0 0 18px; font-family: var(--mono); font-size: 12px;
+  letter-spacing: .06em; text-transform: uppercase; text-decoration: none; color: var(--muted); }
+.ep-back:hover { color: var(--accent-ink); }
+h1.ep-title { font-size: clamp(40px, 7vw, 60px); }
+.tr-heading { margin: 30px 0 6px; font-family: var(--mono); font-size: 12px; font-weight: 500;
+  letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.tr-body { margin-top: 4px; }
+.tr-seg { padding: 16px 0; border-top: 1px solid var(--line); }
+.tr-seg:first-child { border-top: none; padding-top: 4px; }
+.tr-seg h3 { margin: 0 0 8px; font-family: var(--display); font-weight: 400; font-size: 24px; line-height: 1.15; }
+.tr-seg p { margin: 8px 0; color: var(--ink-2); }
+.tr-sp { display: inline-block; min-width: 4.5ch; margin-right: 10px; font-family: var(--mono); font-size: 12px;
+  font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-ink); }
+video.ep-video { display: block; width: 100%; margin: 2px 0 4px; border-radius: 10px; background: #1b1a17; aspect-ratio: 16 / 9; }
+.video-sub { margin: 0 0 18px; font-family: var(--mono); font-size: 12px; }
+</style>
+</head>
+<body>
+<main>
+<a class="ep-back" href="../">&#8592; All episodes</a>
+<article class="t-task">
+<span class="series">First Tick</span>
+<h1 class="ep-title">Microsoft flaw fuels AI-led government hacks, plus OpenAI gives your computer a voice</h1>
+<p class="meta">Episode 34 · Tue 15 Dec 2026 · 8 min · First Tick</p>
+<audio controls preload="none" src="../audio/2026-12-15-ep034.mp3"></audio>
+
+<h2 class="tr-heading">Transcript</h2><div class="tr-body"><section class="tr-seg"><p><span class="tr-sp">Maya</span> A fresh wave of AI-led hacks hit dozens of U.S. government websites. That, and five more stories, on First Tick.</p></section><section class="tr-seg"><h3>Intro</h3><p><span class="tr-sp">Alex</span> This is Bits and Tickers. I&#x27;m Alex.</p><p><span class="tr-sp">Maya</span> And I&#x27;m Maya. It&#x27;s Tuesday, December 15th.</p></section><section class="tr-seg"><h3>The Ticker</h3><p><span class="tr-sp">Maya</span> Time for The Ticker. At Monday&#x27;s close, the S&amp;P 500 finished at 6,985, down 1.2 percent. The Nasdaq Composite was down 1.2 percent and the Dow was down 1.0 percent.</p><p><span class="tr-sp">Alex</span> And in big tech, Tesla had the best day, up 3.8 percent, while Meta was at the other end, down 4.1 percent. That&#x27;s a snapshot, not advice.</p><p><span class="tr-sp">Maya</span> And from the companies in today&#x27;s stories: Nvidia closed down 3.1 percent.</p></section><section class="tr-seg"><h3><a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">A fresh wave of AI-led hacks hit dozens of US government websites</a></h3><p><span class="tr-sp">Alex</span> TechCrunch reports a new wave of AI-led hacks has hit dozens of U.S. government websites.</p><p><span class="tr-sp">Maya</span> Researchers say hackers used a newly found flaw in Microsoft’s web server software to seize vulnerable servers without logging in.</p><p><span class="tr-sp">Alex</span> And the patch came too late to stop the rush: Microsoft issued an emergency fix on December 8, and mass attacks started within hours of the flaw being disclosed.</p><p><span class="tr-sp">Maya</span> How many systems did they catch?</p><p><span class="tr-sp">Alex</span> SOCRadar and InfraWatch saw attacks on at least 80 government systems, carried out with the Artex AI hacking tool.</p><p><span class="tr-sp">Maya</span> The trail surfaced after the hackers left their Artex setups open to the internet.</p><p><span class="tr-sp">Alex</span> And while their notes were in Chinese, the firms didn’t name who was behind the attacks. The U.S. Patent Office also confirmed a breach, though it described the impact as “very limited.”</p><p><span class="tr-sp">Maya</span> At least 1,800 unpatched servers across the federal .gov domain—that’s a lot of exposed ground, and the range of systems is striking.</p><p><span class="tr-sp">Alex</span> What nobody has said is how many of those servers belong to the named government domains.</p><p><span class="tr-sp">Maya</span> The thing to watch is whether the vulnerable systems Sen identified are patched.</p><p><span class="tr-sp">Alex</span> The “AI-led” claim doesn’t convince me yet; the reports identify Artex, but don’t explain what the tool did.</p></section><section class="tr-seg"><h3><a href="https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html">OpenAI rolls out AI that lets users control a computer by talking to it</a></h3><p><span class="tr-sp">Maya</span> According to CNBC, OpenAI rolled out Skydive, an AI interface you control by speaking to your computer.</p><p><span class="tr-sp">Alex</span> And it can watch the screen, click, type and move across apps and software.</p><p><span class="tr-sp">Maya</span> On speed, OpenAI says Skydive is 17 times faster than its existing Voice offering; CNBC puts it at more than 10 times faster than its existing computer-use capabilities. According to The Verge, Skydive runs in the ChatGPT desktop app and uses GPT-6.1 Terra.</p><p><span class="tr-sp">Alex</span> And while you’re talking, The Verge says it can take a live video feed of the screen.</p><p><span class="tr-sp">Maya</span> The Verge also says Skydive can put text, drawings and annotations right over the screen.</p><p><span class="tr-sp">Alex</span> The reports leave out what Skydive costs OpenAI to provide.</p><p><span class="tr-sp">Maya</span> $100-a-month plan: TechCrunch estimates Skydive can use up five hours a week before the whole allowance is gone. That’s a tight ceiling for something you’re paying for.</p><p><span class="tr-sp">Alex</span> The open question is how much of that allowance Skydive uses in practice.</p></section><section class="tr-seg"><h3><a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">Oracle beats on earnings and guidance as cloud revenue jumps 80%</a></h3><p><span class="tr-sp">Alex</span> CNBC reports Oracle beat quarterly earnings expectations and gave stronger-than-expected guidance, as cloud revenue climbed 80%.</p><p><span class="tr-sp">Maya</span> And that earnings figure got a boost: Oracle’s Ampere stake sale to SoftBank Group brought a $2.7 billion pre-tax gain.</p><p><span class="tr-sp">Alex</span> On the cloud side, revenue hit $14.3 billion, while infrastructure revenue rose 146%. It put the midpoint at about $23.72 billion, ahead of analysts’ $23.35 billion estimate.</p><p><span class="tr-sp">Maya</span> That strong forecast sits alongside $638 billion in remaining performance obligations, down from $664 billion the previous quarter and below the $691.83 billion analyst consensus.</p><p><span class="tr-sp">Alex</span> Still unanswered is how much of Oracle’s cloud growth comes from contracts with Google and Meta.</p><p><span class="tr-sp">Maya</span> Google and Meta are among the customers behind that many new contracts; as we said on Thursday, Broadcom’s AI chip sales were another sign of money flowing into AI.</p><p><span class="tr-sp">Alex</span> Oracle’s cloud revenue forecast is the next test, and the gap between new contracts and remaining performance obligations is what I’d keep an eye on.</p></section><section class="tr-seg"><h3><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">Perplexity raises at $35 billion valuation with participation from Nvidia</a></h3><p><span class="tr-sp">Maya</span> TechCrunch reports Perplexity raised funding at a $35 billion valuation, with Nvidia participating.</p><p><span class="tr-sp">Alex</span> CEO Aravind Srinivas announced the round in a LinkedIn post Monday morning.</p><p><span class="tr-sp">Maya</span> And Srinivas said Nvidia gave the round “substantial backing.”</p><p><span class="tr-sp">Alex</span> What did Perplexity raise last time?</p><p><span class="tr-sp">Maya</span> In September 2025, it raised $200 million at a $20 billion valuation.</p><p><span class="tr-sp">Alex</span> That’s not the only business detail: Srinivas said enterprise makes up 48% of Perplexity’s revenue.</p><p><span class="tr-sp">Maya</span> And on the customer side, Srinivas said 52 of the F100 companies are Perplexity enterprise customers.</p><p><span class="tr-sp">Alex</span> What I can&#x27;t find in the reporting is how Aravind Srinivas defines success for Perplexity.</p><p><span class="tr-sp">Maya</span> 1+ quadrillion tokens year-to-date—that’s a striking amount of activity, though it doesn’t tell us what Perplexity earns from it.</p></section><section class="tr-seg"><h3><a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">States sue to block rule that would allow sports betting on prediction markets</a></h3><p><span class="tr-sp">Alex</span> The Verge reports that twenty-four state attorneys general are suing to block a federal rule that would let sports betting happen on prediction markets.</p><p><span class="tr-sp">Maya</span> The lawsuit says the CFTC doesn’t have the authority to impose it, since the rule would override state gambling laws.</p><p><span class="tr-sp">Alex</span> And the plaintiffs include attorneys general from New York, Ohio, Arizona, and Pennsylvania.</p><p><span class="tr-sp">Maya</span> When did the CFTC finalize the rule?</p><p><span class="tr-sp">Alex</span> The CFTC finalized it earlier this month.</p><p><span class="tr-sp">Maya</span> And the rule gives the CFTC a framework to decide whether event contracts go against the public interest.</p></section><section class="tr-seg"><h3><a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters">The EPA is about to pull the plug on 30 years of environmental records</a></h3><p><span class="tr-sp">Maya</span> The Verge reports the EPA is getting ready to close its searchable collection of environmental records.</p><p><span class="tr-sp">Alex</span> That collection holds public records going back to the 1990s.</p><p><span class="tr-sp">Maya</span> The EPA says old records will still be available in static snapshots of its website, but critics say those are tougher to search and leave some information out.</p><p><span class="tr-sp">Alex</span> Who uses the archive to research the EPA’s past work?</p><p><span class="tr-sp">Maya</span> For local officials, scientists, lawyers, and journalists, it’s a tool for looking into the agency’s earlier work and policies.</p><p><span class="tr-sp">Alex</span> And advocates say taking it down would make it harder to track records on toxic spills, environmental disasters, and the EPA’s response to climate change.</p><p><span class="tr-sp">Maya</span> That concern has drawn protest letters to the EPA from more than 50 groups, including the American Academy of Pediatrics and the American Lung Association.</p></section><section class="tr-seg"><p><span class="tr-sp">Maya</span> And that&#x27;s First Tick. Every story we talked about is linked in the show notes. Got a question for us? The link to send it is there too.</p><p><span class="tr-sp">Alex</span> Next up is First Tick, tomorrow. Two reminders: our voices are made with AI, and nothing here is financial advice. From Bits and Tickers, I&#x27;m Alex. Keep building.</p><p><span class="tr-sp">Maya</span> I&#x27;m Maya. And keep counting.</p></section></div>
+<details open><summary>Show notes</summary><div class="notes"><p>In this episode:</p><ul><li>0:16 Intro</li><li>0:23 The Ticker</li><li>0:55 <a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/">A fresh wave of AI-led hacks hit dozens of US government websites</a> (TechCrunch)</li><li>2:21 <a href="https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html">OpenAI rolls out AI that lets users control a computer by talking to it</a> (CNBC, also <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">TechCrunch</a>, <a href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use">The Verge</a>)</li><li>3:26 <a href="https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html">Oracle beats on earnings and guidance as cloud revenue jumps 80%</a> (CNBC)</li><li>4:50 <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/">Perplexity raises at $35 billion valuation with participation from Nvidia</a> (TechCrunch)</li><li>5:46 <a href="https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule">States sue to block rule that would allow sports betting on prediction markets</a> (The Verge)</li><li>6:23 <a href="https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters">The EPA is about to pull the plug on 30 years of environmental records</a> (The Verge)</li></ul><p>Market figures: Yahoo Finance closing prices.</p><p>Got a question for the show? <a href="mailto:juwpegatron@gmail.com?subject=Question%20for%20Bits%20%26%20Tickers">Send it in</a> and we may answer it on First Tick.</p><p>Nothing in this episode is financial advice.</p></div></details>
+</article>
+<footer>© 2026 Juwen Lie · Nothing in this show is financial advice. · <a href="../feed.xml">RSS</a></footer>
+</main>
+</body>
+</html>
