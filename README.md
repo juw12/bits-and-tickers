@@ -13,11 +13,11 @@ What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and m
 
 ## Latest episodes
 
+- [The Setup: Alphabet and TSMC break down](https://juw12.github.io/bits-and-tickers/episodes/2026-12-16-ep036.html)
 - [The Setup: Nvidia breaks down, Apple pulls back](https://juw12.github.io/bits-and-tickers/episodes/2026-12-15-ep035.html)
 - [First Tick: Microsoft flaw fuels AI-led government hacks, plus OpenAI gives your computer a voice](https://juw12.github.io/bits-and-tickers/episodes/2026-12-15-ep034.html)
 - [First Tick: Cook’s case could be back in court, plus OpenAI’s revenue growth reportedly slows](https://juw12.github.io/bits-and-tickers/episodes/2026-12-14-ep033.html)
 - [Day One: How Gojek started, and what to take from it](https://juw12.github.io/bits-and-tickers/episodes/2026-12-13-ep032.html)
-- [The Setup: Meta back above its 50-day average, Broadcom tries a recovery](https://juw12.github.io/bits-and-tickers/episodes/2026-12-12-ep031.html)
 
 ## Get it on your device
 
