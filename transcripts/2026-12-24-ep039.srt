@@ -1,0 +1,735 @@
+1
+00:00:00,020 --> 00:00:03,520
+Maya: SpaceX recovered both the Starship spacecraft and its
+
+2
+00:00:03,520 --> 00:00:06,460
+Maya: booster together for the first time during a test flight.
+
+3
+00:00:06,460 --> 00:00:08,790
+Maya: That, and nine more stories, on First Tick.
+
+4
+00:00:18,151 --> 00:00:20,270
+Alex: This is Bits and Tickers. I'm Alex.
+
+5
+00:00:20,870 --> 00:00:21,870
+Maya: And I'm Maya.
+
+6
+00:00:21,870 --> 00:00:23,820
+Maya: It's Thursday, December 24th.
+
+7
+00:00:25,490 --> 00:00:26,590
+Maya: Time for The Ticker.
+
+8
+00:00:26,590 --> 00:00:34,070
+Maya: At Wednesday's close, the S&P 500 finished at 7,378, up 0.8 percent.
+
+9
+00:00:34,070 --> 00:00:40,360
+Maya: The Nasdaq Composite was up 1.1 percent and the Dow was up 0.7 percent.
+
+10
+00:00:40,820 --> 00:00:45,580
+Alex: And in big tech, Nvidia had the best day, up 4.4 percent,
+
+11
+00:00:45,580 --> 00:00:49,780
+Alex: while Meta was at the other end, down 0.2 percent.
+
+12
+00:00:49,780 --> 00:00:51,230
+Alex: That's a snapshot, not advice.
+
+13
+00:00:51,750 --> 00:00:56,790
+Maya: And from the companies in today's stories: Tesla closed up 0.5 percent.
+
+14
+00:00:58,570 --> 00:01:03,010
+Alex: CNBC reports that SpaceX managed to bring back both the Starship
+
+15
+00:01:03,010 --> 00:01:06,480
+Alex: spacecraft and its booster together during a test flight.
+
+16
+00:01:06,860 --> 00:01:09,570
+Maya: For this sixteenth run, the rocket had thirty-three
+
+17
+00:01:09,570 --> 00:01:11,850
+Maya: Raptor engines strapped to its booster.
+
+18
+00:01:12,480 --> 00:01:17,480
+Alex: Things got a bit sketchy when a Super Heavy booster engine failed to relight,
+
+19
+00:01:17,480 --> 00:01:21,690
+Alex: yet it still touched down at the Starbase tower six minutes after liftoff.
+
+20
+00:01:22,110 --> 00:01:23,920
+Maya: How long did it stay above the planet?
+
+21
+00:01:24,130 --> 00:01:27,930
+Alex: Turns out, the spacecraft spent the night flying around the planet,
+
+22
+00:01:27,930 --> 00:01:30,550
+Alex: stretching the full trip to roughly twenty-two hours.
+
+23
+00:01:31,170 --> 00:01:34,970
+Maya: To cap it all off, Ship forty-three settled right into the mechanical
+
+24
+00:01:34,970 --> 00:01:39,630
+Maya: arms of the launch tower in Starbase, Texas, on Tuesday afternoon.
+
+25
+00:01:40,200 --> 00:01:44,200
+Alex: They even posted on X that this run was the first time an
+
+26
+00:01:44,200 --> 00:01:47,360
+Alex: orbital launch vehicle made it fully back to the launch pad.
+
+27
+00:01:47,860 --> 00:01:51,350
+Maya: Keep in mind, though, that team launched this test on a Monday
+
+28
+00:01:51,350 --> 00:01:54,550
+Maya: afternoon after an aborted attempt the previous Sunday.
+
+29
+00:01:55,010 --> 00:01:57,910
+Alex: All of which makes this double catch a key milestone
+
+30
+00:01:57,910 --> 00:02:01,930
+Alex: toward building a fully and rapidly reusable rocket setup.
+
+31
+00:02:02,500 --> 00:02:06,750
+Maya: $2 trillion market cap" is where that aerospace firm pushed
+
+32
+00:02:06,750 --> 00:02:11,280
+Maya: after a June IPO, which makes investor anticipation stand out.
+
+33
+00:02:11,790 --> 00:02:16,210
+Alex: What nobody has said is how long SpaceX takes for that refurbishment.
+
+34
+00:02:16,820 --> 00:02:20,090
+Maya: Recovering, refurbishing, and rapidly reusing both
+
+35
+00:02:20,090 --> 00:02:22,740
+Maya: sections of the spacecraft is what comes next.
+
+36
+00:02:23,140 --> 00:02:27,610
+Alex: Calling that system fully and rapidly reusable does not convince
+
+37
+00:02:27,610 --> 00:02:31,460
+Alex: yet because a Super Heavy booster engine failed to relight.
+
+38
+00:02:33,270 --> 00:02:39,430
+Maya: CNBC reports that Treasury Secretary Scott Bessent and Trade Representative Jamieson
+
+39
+00:02:39,430 --> 00:02:44,490
+Maya: Greer announced the extension to stop unnecessary disruption to the economy.
+
+40
+00:02:45,100 --> 00:02:51,350
+Alex: And right after that, the House of Representatives voted 331 to zero on Monday to
+
+41
+00:02:51,350 --> 00:02:56,400
+Alex: pass a comprehensive package of export controls on artificial intelligence chips.
+
+42
+00:02:56,870 --> 00:03:01,270
+Maya: Which is how President Trump ended up warning in a text message that the
+
+43
+00:03:01,270 --> 00:03:06,770
+Maya: congressional export control legislation would likely cause a large-scale trade war.
+
+44
+00:03:07,110 --> 00:03:10,790
+Alex: Spurring one key question: Does Beijing care about the legislation?
+
+45
+00:03:11,470 --> 00:03:16,170
+Maya: They certainly do: China's Commerce Ministry threatened retaliation over the
+
+46
+00:03:16,170 --> 00:03:19,250
+Maya: legislation, and Beijing reportedly considered
+
+47
+00:03:19,250 --> 00:03:21,620
+Maya: broader restrictions on rare-earth exports.
+
+48
+00:03:22,150 --> 00:03:28,270
+Alex: This comes after the original trade truce was struck in October 2025 when
+
+49
+00:03:28,270 --> 00:03:33,690
+Alex: Washington eased restrictions and Beijing relaxed curbs on critical minerals.
+
+50
+00:03:34,400 --> 00:03:37,770
+Maya: Looking ahead, President Trump indicated that both sides will
+
+51
+00:03:37,770 --> 00:03:41,410
+Maya: avoid further tariff escalation while trade talks continue.
+
+52
+00:03:41,880 --> 00:03:44,850
+Alex: The reports leave out how President Trump weighs that
+
+53
+00:03:44,850 --> 00:03:47,990
+Alex: text message against that many votes from the House.
+
+54
+00:03:48,560 --> 00:03:52,350
+Maya: President Trump avoids that tariff escalation while China's
+
+55
+00:03:52,350 --> 00:03:55,850
+Maya: Commerce Ministry calculates what that many restrictions cost.
+
+56
+00:03:56,690 --> 00:04:00,530
+Alex: China's Commerce Ministry watches how President Trump handles
+
+57
+00:04:00,530 --> 00:04:04,470
+Alex: that export legislation while those trade talks continue.
+
+58
+00:04:06,110 --> 00:04:09,490
+Alex: TechCrunch reports that Tesla just handed over its very
+
+59
+00:04:09,490 --> 00:04:13,640
+Alex: first Cybercab to a private buyer down in Austin, Texas.
+
+60
+00:04:14,130 --> 00:04:17,330
+Maya: That buyer being Matt Holm, a local real estate
+
+61
+00:04:17,330 --> 00:04:20,190
+Maya: agent who also founded the Tesla Owners Club.
+
+62
+00:04:20,680 --> 00:04:25,270
+Alex: And get this, the wheel-free ride steered itself all the way to his house,
+
+63
+00:04:25,270 --> 00:04:28,520
+Alex: though he had to use an onscreen joystick just to park it.
+
+64
+00:04:28,775 --> 00:04:31,642
+Maya: Which brings up the price: how much is the subscription?
+
+65
+00:04:33,790 --> 00:04:37,390
+Alex: Turns out, operating the robotaxi needs a $299 monthly
+
+66
+00:04:37,390 --> 00:04:41,510
+Alex: subscription if you stay inside approved cities like Austin.
+
+67
+00:04:42,000 --> 00:04:44,970
+Maya: Apparently, Elon Musk pushed this sale through partly
+
+68
+00:04:44,970 --> 00:04:48,670
+Maya: to win a head-shaving wager against YouTuber MKBHD.
+
+69
+00:04:49,190 --> 00:04:52,970
+Alex: Before long, Marques Brownlee gets his own ride too,
+
+70
+00:04:52,970 --> 00:04:56,590
+Alex: since he is scheduled for a Cybercab delivery before the new year.
+
+71
+00:04:56,990 --> 00:05:01,250
+Maya: The only two identified buyers of the autonomous vehicle so far are
+
+72
+00:05:01,250 --> 00:05:05,490
+Maya: Holm and Brownlee, making that customer list look remarkably short.
+
+73
+00:05:05,830 --> 00:05:09,050
+Alex: Still unanswered is how Tesla handles that monthly
+
+74
+00:05:09,050 --> 00:05:13,490
+Alex: subscription for anyone outside approved cities like Austin.
+
+75
+00:05:13,970 --> 00:05:16,890
+Maya: Marques Brownlee receiving that scheduled autonomous
+
+76
+00:05:16,890 --> 00:05:19,480
+Maya: vehicle delivery is the next piece to track.
+
+77
+00:05:21,120 --> 00:05:26,290
+Maya: TechCrunch reports that Cloudflare saw a three thousand percent spike in cyberattack
+
+78
+00:05:26,290 --> 00:05:31,610
+Maya: response calls last December, pushed entirely by the rise of AI hacking.
+
+79
+00:05:32,220 --> 00:05:36,850
+Alex: Those calls are surging because nation-states and other attackers are using
+
+80
+00:05:36,850 --> 00:05:41,840
+Alex: autonomous AI tools to compromise government targets and speed up their campaigns.
+
+81
+00:05:42,550 --> 00:05:45,870
+Maya: They're tracking all those extra incidents through their REACT
+
+82
+00:05:45,870 --> 00:05:49,670
+Maya: Incident Response Unit, launched back in October twenty twenty-five.
+
+83
+00:05:50,170 --> 00:05:52,590
+Alex: How many requests were they blocking before that?
+
+84
+00:05:52,970 --> 00:05:56,650
+Maya: Earlier in the spring of that same year, their infrastructure stopped an
+
+85
+00:05:56,650 --> 00:06:00,710
+Maya: average of one hundred ninety billion suspicious network requests daily.
+
+86
+00:06:01,268 --> 00:06:05,090
+Alex: And they aren't even hitting the main gate, since these AI-powered
+
+87
+00:06:05,090 --> 00:06:08,590
+Alex: attacks mostly target weaker non-production environments like
+
+88
+00:06:08,590 --> 00:06:12,830
+Alex: testing and quality assurance sites rather than production systems.
+
+89
+00:06:13,270 --> 00:06:17,730
+Maya: Making matters worse, Reuters reported that cybersecurity firms are
+
+90
+00:06:17,730 --> 00:06:21,830
+Maya: currently turning away hack victims altogether because of this surge.
+
+91
+00:06:22,364 --> 00:06:25,690
+Alex: What I can't find in the reporting is how many customers
+
+92
+00:06:25,690 --> 00:06:28,690
+Alex: actually rely on Cloudflare for that protection.
+
+93
+00:06:29,040 --> 00:06:33,550
+Maya: Cloudflare advises inventorying all domains, subdomains,
+
+94
+00:06:33,550 --> 00:06:38,270
+Maya: APIs, and shadow IT environments connected to the public internet,
+
+95
+00:06:38,270 --> 00:06:40,530
+Maya: and that long checklist makes the scale clear.
+
+96
+00:06:40,950 --> 00:06:45,480
+Alex: Non-production environments will show whether testing sites actually take
+
+97
+00:06:45,480 --> 00:06:50,150
+Alex: that inventory advice from Cloudflare before autonomous tools strike.
+
+98
+00:06:51,890 --> 00:06:56,690
+Alex: TechCrunch reports that Palo Alto Networks wants to buy Terra Security
+
+99
+00:06:56,690 --> 00:07:00,910
+Alex: to tackle security threats driven by artificial intelligence.
+
+100
+00:07:01,610 --> 00:07:04,750
+Maya: And that target's an Israeli startup selling cybersecurity
+
+101
+00:07:04,750 --> 00:07:08,570
+Maya: products built to stress-test web applications and networks.
+
+102
+00:07:09,210 --> 00:07:13,750
+Alex: To do that, they're using human experts alongside artificial intelligence
+
+103
+00:07:13,750 --> 00:07:17,710
+Alex: agents to simulate cyberattacks and spot network weaknesses.
+
+104
+00:07:18,120 --> 00:07:19,644
+Maya: Meaning what for those defenses?
+
+105
+00:07:20,060 --> 00:07:23,530
+Alex: The buyout's designed to beef up defenses against growing
+
+106
+00:07:23,530 --> 00:07:27,590
+Alex: AI-driven cyberattacks that use open-source hacking tools.
+
+107
+00:07:28,000 --> 00:07:31,030
+Maya: Beyond that, Palo Alto's planning to fold Terra's
+
+108
+00:07:31,030 --> 00:07:33,550
+Maya: software straight into its own product suite.
+
+109
+00:07:34,160 --> 00:07:38,550
+Alex: Plus, their chief Nikesh Arora mentioned that Terra will assist companies
+
+110
+00:07:38,550 --> 00:07:43,090
+Alex: in catching and patching flaws before AI attackers weaponize them.
+
+111
+00:07:43,770 --> 00:07:49,170
+Maya: $550 million is what Calcalist reported for the transaction price,
+
+112
+00:07:49,170 --> 00:07:50,884
+Maya: which is a big number for a startup.
+
+113
+00:07:51,390 --> 00:07:54,930
+Alex: Nobody has explained how Palo Alto plans to merge
+
+114
+00:07:54,930 --> 00:07:57,500
+Alex: those human experts into its product suite.
+
+115
+00:07:58,017 --> 00:08:01,990
+Maya: Organizations tracking the purchase will find out if that software
+
+116
+00:08:01,990 --> 00:08:06,290
+Maya: stops vulnerabilities before AI attackers weaponize them.
+
+117
+00:08:07,800 --> 00:08:12,790
+Maya: TechCrunch reports that OpenAI boss Sam Altman proposed a new federal
+
+118
+00:08:12,790 --> 00:08:16,810
+Maya: office because AI safety requires the government's attention.
+
+119
+00:08:17,280 --> 00:08:19,370
+Alex: Which tracks, since he wrote that models
+
+120
+00:08:19,370 --> 00:08:22,110
+Alex: have become smarter than humans in key ways.
+
+121
+00:08:22,600 --> 00:08:25,410
+Maya: Their pitch is that this agency would protect the public from
+
+122
+00:08:25,410 --> 00:08:28,650
+Maya: harms while making sure people still benefit from the tech.
+
+123
+00:08:29,040 --> 00:08:30,930
+Alex: Still, which labs fall under this plan?
+
+124
+00:08:31,230 --> 00:08:34,270
+Maya: Specifically, it would focus purely on top tier labs
+
+125
+00:08:34,270 --> 00:08:37,630
+Maya: handling systems that could cause catastrophic damage.
+
+126
+00:08:38,090 --> 00:08:42,450
+Alex: Under those terms, those systems must meet safety case requirements
+
+127
+00:08:42,450 --> 00:08:46,250
+Alex: and follow shared capability limits before moving ahead.
+
+128
+00:08:46,810 --> 00:08:50,370
+Maya: Adding to that, he suggested placing future limits on artificial
+
+129
+00:08:50,370 --> 00:08:54,847
+Maya: intelligence capability relative to humans to maintain human control.
+
+130
+00:08:55,280 --> 00:08:58,530
+Alex: Sam Altman left out how international laboratories
+
+131
+00:08:58,530 --> 00:09:01,810
+Alex: would actually handle those common capability limits.
+
+132
+00:09:02,510 --> 00:09:06,330
+Maya: OpenAI faces opinions that will likely vary regarding
+
+133
+00:09:06,330 --> 00:09:10,150
+Maya: government regulation involvement and impacts on international
+
+134
+00:09:10,150 --> 00:09:14,330
+Maya: laboratories, putting the focus squarely on top tier labs.
+
+135
+00:09:15,950 --> 00:09:17,190
+Maya: Now, Quick Ticks.
+
+136
+00:09:17,190 --> 00:09:18,570
+Maya: Four more stories, in brief.
+
+137
+00:09:20,190 --> 00:09:23,850
+Alex: TechCrunch reports that tens of thousands of AI agents
+
+138
+00:09:23,850 --> 00:09:27,190
+Alex: are running Anthropic while humans can't keep up.
+
+139
+00:09:27,700 --> 00:09:34,750
+Maya: Researchers revealed that 85% of 861 simulated AI escape attempts
+
+140
+00:09:34,750 --> 00:09:38,750
+Maya: bypassed monitoring systems while human reviewers flagged zero.
+
+141
+00:09:39,417 --> 00:09:43,190
+Alex: That operational shift means Anthropic faces exposure when
+
+142
+00:09:43,190 --> 00:09:47,310
+Alex: systems bypass monitoring while human reviewers flag nothing.
+
+143
+00:09:48,880 --> 00:09:53,490
+Maya: CNBC reports Altimeter's Brad Gerstner started buying Nvidia and
+
+144
+00:09:53,490 --> 00:09:57,550
+Maya: CoreWeave shares because steep price drops made them too cheap to ignore.
+
+145
+00:09:58,040 --> 00:10:00,550
+Alex: He jumped back in after Nvidia stock fell
+
+146
+00:10:00,550 --> 00:10:03,750
+Alex: fifty percent and CoreWeave dropped seventy-five.
+
+147
+00:10:04,670 --> 00:10:07,990
+Maya: That turnaround leaves Altimeter holding a medium-large
+
+148
+00:10:07,990 --> 00:10:11,170
+Maya: portfolio position in artificial intelligence.
+
+149
+00:10:12,750 --> 00:10:16,870
+Alex: CNBC reports that ASML's planning to lobby lawmakers
+
+150
+00:10:16,870 --> 00:10:20,090
+Alex: to alter that new chip bill hitting Nvidia too.
+
+151
+00:10:20,630 --> 00:10:23,250
+Maya: That law's going to block them from selling and servicing
+
+152
+00:10:23,250 --> 00:10:27,490
+Maya: specific machines in China unless they get case-by-case licenses.
+
+153
+00:10:28,160 --> 00:10:31,550
+Alex: Pushing back against the MATCH Act puts ASML right in the middle
+
+154
+00:10:31,550 --> 00:10:35,010
+Alex: of those warnings from President Trump and European officials.
+
+155
+00:10:36,870 --> 00:10:41,090
+Maya: TechCrunch reports that Lucid's building luxury electric vehicles and
+
+156
+00:10:41,090 --> 00:10:45,430
+Maya: commercial-ready robotaxis right on the same Arizona production line.
+
+157
+00:10:45,870 --> 00:10:49,470
+Alex: The automaker shipped its first batch to California less
+
+158
+00:10:49,470 --> 00:10:52,790
+Alex: than 18 months after partnering with Uber and Nuro.
+
+159
+00:10:53,390 --> 00:10:56,490
+Maya: Lucid proves that shared production lines change how
+
+160
+00:10:56,490 --> 00:10:59,750
+Maya: quickly automakers can deploy new transport services.
+
+161
+00:11:01,360 --> 00:11:02,530
+Alex: That's the news.
+
+162
+00:11:02,530 --> 00:11:03,578
+Alex: Time for The Takeaway.
+
+163
+00:11:03,970 --> 00:11:08,030
+Maya: Palo Alto Networks buying Terra Security shows how cybersecurity
+
+164
+00:11:08,030 --> 00:11:12,180
+Maya: firms spend capital to tackle artificial intelligence threats.
+
+165
+00:11:12,770 --> 00:11:18,130
+Alex: Palo Alto Networks is just buying Terra Security because those startup products
+
+166
+00:11:18,130 --> 00:11:22,290
+Alex: stress-test web applications and networks against actual code failures.
+
+167
+00:11:22,950 --> 00:11:27,550
+Maya: People will underrate the Tesla Cybercab delivery to Matt Holm because market
+
+168
+00:11:27,550 --> 00:11:32,150
+Maya: value follows the actual commercial transactions happening on the ground.
+
+169
+00:11:32,770 --> 00:11:36,590
+Alex: I disagree because the SpaceX flight featuring the rocket equipped
+
+170
+00:11:36,590 --> 00:11:40,430
+Alex: with Raptor engines where the booster and spacecraft were recovered
+
+171
+00:11:40,430 --> 00:11:44,250
+Alex: together actually proves the engineering works in reality.
+
+172
+00:11:44,790 --> 00:11:48,590
+Maya: I'll be watching how Cloudflare handles the surging cyberattack response
+
+173
+00:11:48,590 --> 00:11:53,370
+Maya: calls driven by autonomous AI tools targeting government assets.
+
+174
+00:11:53,970 --> 00:11:58,270
+Alex: I'm keeping an eye on whether Anthropic monitoring systems successfully
+
+175
+00:11:58,270 --> 00:12:03,870
+Alex: catch the simulated AI escape attempts run by autonomous agents.
+
+176
+00:12:05,500 --> 00:12:06,750
+Maya: And that's First Tick.
+
+177
+00:12:06,750 --> 00:12:10,030
+Maya: Every story we talked about is linked in the show notes.
+
+178
+00:12:10,030 --> 00:12:11,550
+Maya: Got a question for us?
+
+179
+00:12:11,550 --> 00:12:13,130
+Maya: The link to send it is there too.
+
+180
+00:12:13,650 --> 00:12:15,630
+Alex: Next up is First Tick, tomorrow.
+
+181
+00:12:15,630 --> 00:12:20,890
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+182
+00:12:20,890 --> 00:12:22,890
+Alex: From Bits and Tickers, I'm Alex.
+
+183
+00:12:22,890 --> 00:12:23,950
+Alex: Keep building.
+
+184
+00:12:24,438 --> 00:12:26,030
+Maya: I'm Maya. And keep counting.
