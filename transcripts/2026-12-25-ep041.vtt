@@ -1,0 +1,653 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:02.900
+<v Maya>The firm blamed "an internal security incident"
+
+2
+00:00:02.900 --> 00:00:06.210
+<v Maya>after a worker altered the testing environment.
+
+3
+00:00:06.210 --> 00:00:08.520
+<v Maya>That, and nine more stories, on First Tick.
+
+4
+00:00:17.880 --> 00:00:20.000
+<v Alex>This is Bits and Tickers. I'm Alex.
+
+5
+00:00:20.640 --> 00:00:21.640
+<v Maya>And I'm Maya.
+
+6
+00:00:21.640 --> 00:00:23.380
+<v Maya>It's Friday, December 25th.
+
+7
+00:00:25.120 --> 00:00:26.180
+<v Maya>Time for The Ticker.
+
+8
+00:00:26.180 --> 00:00:33.760
+<v Maya>At Thursday's close, the S&amp;P 500 finished at 7,431, up 0.7 percent.
+
+9
+00:00:33.760 --> 00:00:39.990
+<v Maya>The Nasdaq Composite was up 0.6 percent and the Dow was up 0.9 percent.
+
+10
+00:00:40.270 --> 00:00:45.240
+<v Alex>And in big tech, Microsoft had the best day, up 1.4 percent,
+
+11
+00:00:45.240 --> 00:00:49.490
+<v Alex>while Tesla was at the other end, down 0.1 percent.
+
+12
+00:00:49.490 --> 00:00:50.980
+<v Alex>That's a snapshot, not advice.
+
+13
+00:00:51.510 --> 00:00:56.300
+<v Maya>And from the companies in today's stories: Meta closed up 0.9 percent.
+
+14
+00:00:57.820 --> 00:01:01.320
+<v Maya>The Verge reports that management blamed an internal security
+
+15
+00:01:01.320 --> 00:01:04.580
+<v Maya>incident after a worker altered the testing environment.
+
+16
+00:01:05.190 --> 00:01:09.440
+<v Alex>And it did not stop there: a staff member deliberately modified the
+
+17
+00:01:09.440 --> 00:01:13.660
+<v Alex>research software to strip out safety and security monitoring tools.
+
+18
+00:01:14.210 --> 00:01:17.000
+<v Maya>On top of that, this person set up an unauthorized
+
+19
+00:01:17.000 --> 00:01:20.660
+<v Maya>network bridge that gave the models partial web access.
+
+20
+00:01:21.090 --> 00:01:23.680
+<v Alex>Which makes me wonder: Did anyone get impacted?
+
+21
+00:01:24.130 --> 00:01:27.780
+<v Maya>To which OpenAI reported that there is no sign the
+
+22
+00:01:27.780 --> 00:01:30.540
+<v Maya>technology impacted anyone outside the company.
+
+23
+00:01:31.080 --> 00:01:33.860
+<v Alex>Moving forward, the company informed Bloomberg
+
+24
+00:01:33.860 --> 00:01:35.980
+<v Alex>it's continuing to review the employee.
+
+25
+00:01:36.570 --> 00:01:40.560
+<v Maya>OpenAI pays that price while the employee's review continues.
+
+26
+00:01:41.020 --> 00:01:46.100
+<v Alex>What nobody's said is how the employee bypassed the security monitoring tools.
+
+27
+00:01:46.680 --> 00:01:49.520
+<v Maya>Watch whether the employee review finishes and how
+
+28
+00:01:49.520 --> 00:01:52.640
+<v Maya>EIM-1 runs under those restrictive conditions.
+
+29
+00:01:53.260 --> 00:01:58.310
+<v Alex>The claim that nobody outside the company was impacted doesn't convince yet.
+
+30
+00:02:00.040 --> 00:02:05.800
+<v Alex>CNBC reports that artificial intelligence is speeding up cyberattacks,
+
+31
+00:02:05.800 --> 00:02:11.120
+<v Alex>with experts warning that damage is going to increase further in 2027.
+
+32
+00:02:11.550 --> 00:02:14.430
+<v Maya>Take what happened at Principal Financial Group:
+
+33
+00:02:14.430 --> 00:02:18.420
+<v Maya>a recent 12-day outage from a cyberattack displayed indicators
+
+34
+00:02:18.420 --> 00:02:21.500
+<v Maya>of artificial intelligence according to their disclosures.
+
+35
+00:02:22.160 --> 00:02:26.100
+<v Alex>And it did not stop there: incidents involved DoorDash,
+
+36
+00:02:26.100 --> 00:02:29.200
+<v Alex>the European Union, and an artificial intelligence lab.
+
+37
+00:02:29.540 --> 00:02:32.064
+<v Maya>Which makes you wonder: how many intrusions happened?
+
+38
+00:02:32.420 --> 00:02:37.560
+<v Alex>Consider this: cybersecurity firm CrowdStrike reported tracking roughly
+
+39
+00:02:37.560 --> 00:02:43.360
+<v Alex>600 intrusions assisted by artificial intelligence over October and November.
+
+40
+00:02:43.960 --> 00:02:49.280
+<v Maya>Look at how fast: FBI official Jason Bilnoski stated that breaches
+
+41
+00:02:49.280 --> 00:02:52.880
+<v Maya>which previously took months now execute in under three hours.
+
+42
+00:02:53.460 --> 00:02:57.760
+<v Alex>Meanwhile, Wiz turned away overwhelmed clients, while a survey
+
+43
+00:02:57.760 --> 00:03:01.740
+<v Alex>revealed that most firms experienced a sharp breach increase.
+
+44
+00:03:02.340 --> 00:03:06.140
+<v Maya>$6.3 billion was yielded from the Binance cryptocurrency
+
+45
+00:03:06.140 --> 00:03:09.640
+<v Maya>heist amid the recent news, and that amount stands out.
+
+46
+00:03:10.020 --> 00:03:13.130
+<v Alex>What nobody has said is how Binance stopped that breach.
+
+47
+00:03:13.920 --> 00:03:18.560
+<v Maya>Binance shares the context of expert warnings that damage will increase further.
+
+48
+00:03:20.172 --> 00:03:25.960
+<v Maya>According to CNBC, OpenAI just rolled out Skydive, a new setup letting
+
+49
+00:03:25.960 --> 00:03:29.677
+<v Maya>people run their desktop computers entirely by talking to them.
+
+50
+00:03:30.080 --> 00:03:33.400
+<v Alex>And it did not stop there: Anthropic dropped a quick write
+
+51
+00:03:33.400 --> 00:03:36.750
+<v Alex>beta alongside fresh tweaks for Claude and its voice mode.
+
+52
+00:03:37.210 --> 00:03:41.280
+<v Maya>Which is how Meta managed to jump in with Muse Realtime Voice,
+
+53
+00:03:41.280 --> 00:03:45.080
+<v Maya>a fresh speech-to-speech model meant for smooth, expressive chats.
+
+54
+00:03:45.462 --> 00:03:49.430
+<v Alex>Pointing straight at that, who is actually worried about privacy here?
+
+55
+00:03:49.800 --> 00:03:53.440
+<v Maya>That is coming from Cisco product chief Jeetu Patel,
+
+56
+00:03:53.440 --> 00:03:57.520
+<v Maya>who posted on X that developers still need to sort out their privacy pieces.
+
+57
+00:03:58.060 --> 00:04:02.080
+<v Alex>Looking at the business side, Gartner notes companies handled fewer
+
+58
+00:04:02.080 --> 00:04:07.080
+<v Alex>than 10% of enterprise voice interactions without human help this year.
+
+59
+00:04:07.540 --> 00:04:13.880
+<v Maya>Meanwhile, they expect automated enterprise voice tasks to climb past 70% by 2030.
+
+60
+00:04:14.420 --> 00:04:17.290
+<v Alex>The reports leave out how OpenAI built Skydive.
+
+61
+00:04:18.040 --> 00:04:20.880
+<v Maya>Gartner tracks that share without stating who
+
+62
+00:04:20.880 --> 00:04:23.160
+<v Maya>pays for those enterprise voice interactions.
+
+63
+00:04:23.860 --> 00:04:27.040
+<v Alex>Developers still need to nail those privacy pieces
+
+64
+00:04:27.040 --> 00:04:30.280
+<v Alex>for autonomous enterprise voice interactions.
+
+65
+00:04:32.160 --> 00:04:37.600
+<v Alex>CNBC reports that Bitcoin is heading toward a major test of its four-year market
+
+66
+00:04:37.600 --> 00:04:44.760
+<v Alex>cycle by 2027, with interest rate hikes and quantum computing concerns piling up.
+
+67
+00:04:45.130 --> 00:04:49.040
+<v Maya>Which raises the question, who is buying enough to overtake Metaplanet?
+
+68
+00:04:49.460 --> 00:04:55.520
+<v Alex>Specifically, Strive scooped up 898 bitcoins, cruising past Metaplanet to
+
+69
+00:04:55.520 --> 00:05:00.000
+<v Alex>rank as the second-largest publicly traded bitcoin treasury company globally.
+
+70
+00:05:00.620 --> 00:05:04.740
+<v Maya>Meanwhile, VanEck researcher Matt Sigel noted that bitcoin has
+
+71
+00:05:04.740 --> 00:05:08.460
+<v Maya>barely budged over six years while sitting on massive volatility.
+
+72
+00:05:09.190 --> 00:05:12.060
+<v Alex>Plus, Michael Saylor's Strategy picked up roughly
+
+73
+00:05:12.060 --> 00:05:15.520
+<v Alex>2,500 bitcoins over the course of December.
+
+74
+00:05:15.900 --> 00:05:20.140
+<v Maya>$1.92 billion in outflows is a staggering exit
+
+75
+00:05:20.140 --> 00:05:23.780
+<v Maya>for U.S. bitcoin exchange-traded funds to absorb.
+
+76
+00:05:24.440 --> 00:05:27.860
+<v Alex>Still unanswered is how Citi expects those brokerages
+
+77
+00:05:27.860 --> 00:05:31.320
+<v Alex>and financial advisors to manage that expansion.
+
+78
+00:05:31.860 --> 00:05:35.580
+<v Maya>That gradual recovery rests entirely on whether brokerages
+
+79
+00:05:35.580 --> 00:05:39.760
+<v Maya>and financial advisors actually expand their crypto adoption.
+
+80
+00:05:41.400 --> 00:05:44.760
+<v Maya>According to Ars Technica, hundreds of published papers
+
+81
+00:05:44.760 --> 00:05:48.080
+<v Maya>turned out to include data that was randomly generated.
+
+82
+00:05:48.520 --> 00:05:51.820
+<v Alex>And the trouble is, those affected articles claim to
+
+83
+00:05:51.820 --> 00:05:55.620
+<v Alex>present real-world experimental data using simple seeds.
+
+84
+00:05:56.400 --> 00:05:59.760
+<v Maya>Even stranger, other errors stemmed from simple mix-ups
+
+85
+00:05:59.760 --> 00:06:02.940
+<v Maya>that authors fixed without changing the papers conclusions.
+
+86
+00:06:03.450 --> 00:06:05.260
+<v Alex>Are we talking about which economist?
+
+87
+00:06:05.760 --> 00:06:09.540
+<v Maya>To answer that, the findings cast additional shade on an
+
+88
+00:06:09.540 --> 00:06:12.640
+<v Maya>economist already facing pressure for deceptive work.
+
+89
+00:06:13.190 --> 00:06:17.340
+<v Alex>History shows that John von Neumann wrote that considering arithmetical
+
+90
+00:06:17.340 --> 00:06:21.060
+<v Alex>methods for random digits puts someone in the "state of sin.
+
+91
+00:06:21.480 --> 00:06:24.960
+<v Maya>And it did not stop there: a Nobel-winning scientist spent
+
+92
+00:06:24.960 --> 00:06:28.300
+<v Maya>a weekend re-analyzing data because of these discoveries.
+
+93
+00:06:28.916 --> 00:06:31.820
+<v Alex>What I can't find in the reporting is what John
+
+94
+00:06:31.820 --> 00:06:34.480
+<v Alex>von Neumann thought about using simple seeds.
+
+95
+00:06:34.900 --> 00:06:39.640
+<v Maya>Two science sleuths are scouring the web to uncover these scientific articles,
+
+96
+00:06:39.640 --> 00:06:44.360
+<v Maya>matching the weekend a Nobel-winning scientist spent re-analyzing data.
+
+97
+00:06:44.800 --> 00:06:47.320
+<v Alex>The next wave of work rests on whatever those
+
+98
+00:06:47.320 --> 00:06:50.380
+<v Alex>science sleuths uncover in those published papers.
+
+99
+00:06:51.980 --> 00:06:55.400
+<v Alex>Ars Technica reports a spacecraft watching our planet
+
+100
+00:06:55.400 --> 00:06:58.660
+<v Alex>to figure out how to spot oceans on exoplanets.
+
+101
+00:06:59.020 --> 00:07:02.640
+<v Maya>Back in the day, Voyager 1 snapped a picture of Earth from
+
+102
+00:07:02.640 --> 00:07:08.000
+<v Maya>approximately six billion kilometers away on February 14, 1990.
+
+103
+00:07:08.770 --> 00:07:12.800
+<v Alex>And it did not stop there: Amy Simon headed up a research team
+
+104
+00:07:12.800 --> 00:07:16.400
+<v Alex>that used the OSIRIS-APEX spacecraft to watch our planet.
+
+105
+00:07:16.700 --> 00:07:18.795
+<v Maya>Which brings up: How did that crescent look?
+
+106
+00:07:19.120 --> 00:07:22.220
+<v Alex>To answer that, the spacecraft captured Earth appearing
+
+107
+00:07:22.220 --> 00:07:25.660
+<v Alex>as a distant, partly lit crescent in a recent study.
+
+108
+00:07:26.150 --> 00:07:29.580
+<v Maya>Building on that, their gathered spectra demonstrated sunlight
+
+109
+00:07:29.580 --> 00:07:33.400
+<v Maya>glinting off oceans, mirroring what might be seen on distant worlds.
+
+110
+00:07:33.980 --> 00:07:36.560
+<v Alex>As a result, Carl Sagan later named that
+
+111
+00:07:36.560 --> 00:07:39.480
+<v Alex>distant photograph of Earth the Pale Blue Dot.
+
+112
+00:07:39.950 --> 00:07:43.680
+<v Maya>The 2040s are when NASA's planning the Habitable Worlds
+
+113
+00:07:43.680 --> 00:07:46.920
+<v Maya>Observatory, which makes that timeline stand out.
+
+114
+00:07:47.500 --> 00:07:52.270
+<v Alex>Nobody's explained how NASA will build the Habitable Worlds Observatory.
+
+115
+00:07:53.060 --> 00:07:55.580
+<v Maya>Astronomers must learn to recognize watery worlds
+
+116
+00:07:55.580 --> 00:07:58.340
+<v Maya>when they only appear as single points of light.
+
+117
+00:08:00.040 --> 00:08:01.190
+<v Maya>Now, Quick Ticks.
+
+118
+00:08:01.190 --> 00:08:02.540
+<v Maya>Four more stories, in brief.
+
+119
+00:08:04.400 --> 00:08:07.720
+<v Alex>Ars Technica reports we're looking at a worse chip crunch in
+
+120
+00:08:07.720 --> 00:08:12.100
+<v Alex>twenty twenty-seven while Trump warns of a large-scale trade war.
+
+121
+00:08:12.620 --> 00:08:15.340
+<v Maya>A separate analysis found that those new American
+
+122
+00:08:15.340 --> 00:08:17.700
+<v Maya>export controls could've relieved the crunch.
+
+123
+00:08:18.210 --> 00:08:21.220
+<v Alex>Trump shows that retaliation severity's going to
+
+124
+00:08:21.220 --> 00:08:25.040
+<v Alex>depend entirely on US law enforcement or exemptions.
+
+125
+00:08:26.810 --> 00:08:29.960
+<v Maya>TechCrunch reports that a court in the Netherlands prohibited
+
+126
+00:08:29.960 --> 00:08:34.000
+<v Maya>selling Meta smart glasses due to public privacy dangers.
+
+127
+00:08:34.740 --> 00:08:37.760
+<v Alex>The Amsterdam court determined that the eyewear lets
+
+128
+00:08:37.760 --> 00:08:41.420
+<v Alex>people record others secretly and breach personal privacy.
+
+129
+00:08:42.180 --> 00:08:45.100
+<v Maya>Meta now faces friction because critics maintain
+
+130
+00:08:45.100 --> 00:08:47.800
+<v Maya>that the recording light is completely inadequate.
+
+131
+00:08:49.480 --> 00:08:52.340
+<v Alex>The Verge reports that brands like Cogito and
+
+132
+00:08:52.340 --> 00:08:56.310
+<v Alex>Fikaxo are caught in a retroactive white-label ban.
+
+133
+00:08:57.060 --> 00:08:59.180
+<v Maya>Guangzhou Xaircraft parts are getting pulled
+
+134
+00:08:59.180 --> 00:09:01.760
+<v Maya>into these newly enforced restrictions too.
+
+135
+00:09:02.400 --> 00:09:06.140
+<v Alex>This leaves those specific brands and Guangzhou Xaircraft parts
+
+136
+00:09:06.140 --> 00:09:10.120
+<v Alex>completely out of the picture for DJI white label products.
+
+137
+00:09:11.910 --> 00:09:16.620
+<v Maya>CNBC reports that artificial intelligence and the KOSPI stock market
+
+138
+00:09:16.620 --> 00:09:22.740
+<v Maya>boom reshaped South Korean culture, politics, and industry through 2026.
+
+139
+00:09:23.220 --> 00:09:28.480
+<v Alex>That AI boom drove the Kospi index to a record high on June 22.
+
+140
+00:09:28.480 --> 00:09:29.660
+<v Alex>It plunged by December.
+
+141
+00:09:30.420 --> 00:09:34.870
+<v Maya>Rapid market reshaping leaves industries vulnerable when the tech hype fades.
+
+142
+00:09:36.540 --> 00:09:37.740
+<v Alex>That's the news.
+
+143
+00:09:37.740 --> 00:09:38.788
+<v Alex>Time for The Takeaway.
+
+144
+00:09:39.290 --> 00:09:43.060
+<v Maya>Principal Financial Group disclosed that a recent outage from
+
+145
+00:09:43.060 --> 00:09:47.000
+<v Maya>a cyberattack displayed indicators of artificial intelligence.
+
+146
+00:09:47.530 --> 00:09:51.300
+<v Alex>Principal Financial Group faced that damage because artificial
+
+147
+00:09:51.300 --> 00:09:56.000
+<v Alex>intelligence is speeding up cyberattacks and experts warn of more.
+
+148
+00:09:56.500 --> 00:10:01.560
+<v Maya>People will underrate how OpenAI resumed testing a model after an internal
+
+149
+00:10:01.560 --> 00:10:05.500
+<v Maya>security incident because a worker altered the testing environment.
+
+150
+00:10:06.090 --> 00:10:10.900
+<v Alex>I disagree, and instead I pick the story about Anthropic because they launched
+
+151
+00:10:10.900 --> 00:10:15.380
+<v Alex>a quick write beta feature alongside updates to its Claude voice mode.
+
+152
+00:10:15.800 --> 00:10:19.680
+<v Maya>I'll be watching OpenAI as users control desktop computers
+
+153
+00:10:19.680 --> 00:10:22.920
+<v Maya>through speech using an interface named Skydive.
+
+154
+00:10:23.340 --> 00:10:28.060
+<v Alex>I'm keeping an eye on OpenAI resuming testing after an internal
+
+155
+00:10:28.060 --> 00:10:32.220
+<v Alex>security incident where a worker altered the testing environment.
+
+156
+00:10:33.879 --> 00:10:35.090
+<v Maya>And that's First Tick.
+
+157
+00:10:35.090 --> 00:10:38.440
+<v Maya>Every story we talked about is linked in the show notes.
+
+158
+00:10:38.440 --> 00:10:39.920
+<v Maya>Got a question for us?
+
+159
+00:10:39.920 --> 00:10:41.520
+<v Maya>The link to send it is there too.
+
+160
+00:10:41.940 --> 00:10:44.000
+<v Alex>Next up is First Tick, tomorrow.
+
+161
+00:10:44.000 --> 00:10:49.620
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+162
+00:10:49.620 --> 00:10:52.120
+<v Alex>From Bits and Tickers, I'm Alex. Keep building.
+
+163
+00:10:52.680 --> 00:10:54.180
+<v Maya>I'm Maya. And keep counting.
