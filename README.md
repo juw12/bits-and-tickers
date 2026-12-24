@@ -1,6 +1,6 @@
 # Bits & Tickers: the daily tech, AI and markets podcast
 
-What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and markets. First Tick is the day's news in about ten minutes, Monday to Saturday: the biggest story first, each one told once, named and sourced in its first breath, and checked against its sources before it is said. {dayone}{setup}No ads, chapters you can skip through, and a full transcript with every episode. Every story is linked in the show notes. Nothing in this show is financial advice.
+What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and markets. First Tick is the day's news in about ten minutes, Monday to Saturday: the biggest story first, each one told once, named and sourced in its first breath, and checked against its sources before it is said. Day One, on Sundays, tells how one well-known company got from nothing to where it is, then turns that into moves you can make yourself. The Setup, after each US market close, reads the charts with fixed rules: buy and sell signals, the cut-loss and the target for each, and a scorecard of how its earlier signals did. No ads, chapters you can skip through, and a full transcript with every episode. Every story is linked in the show notes. Nothing in this show is financial advice.
 
 ## Listen
 
