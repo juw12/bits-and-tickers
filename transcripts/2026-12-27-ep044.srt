@@ -1,0 +1,363 @@
+1
+00:00:00,010 --> 00:00:02,560
+Maya: Amazon. Jeff Bezos starts the river store.
+
+2
+00:00:02,560 --> 00:00:03,940
+Maya: Today on Day One.
+
+3
+00:00:13,178 --> 00:00:14,480
+Alex: This is Bits and Tickers.
+
+4
+00:00:14,480 --> 00:00:15,320
+Alex: I'm Alex.
+
+5
+00:00:15,850 --> 00:00:19,060
+Maya: And I'm Maya. It's Sunday, December 27th.
+
+6
+00:00:19,060 --> 00:00:23,060
+Maya: Our source is Amazon's Wikipedia article, linked in the show notes.
+
+7
+00:00:23,060 --> 00:00:26,580
+Maya: Then we'll pull out one idea to try this week in The Playbook.
+
+8
+00:00:28,260 --> 00:00:34,140
+Alex: Jeff Bezos founded the company in Bellevue during 1994 as an online bookstore.
+
+9
+00:00:34,710 --> 00:00:39,040
+Maya: He wanted the local tech talent from Microsoft and the University of Washington.
+
+10
+00:00:39,540 --> 00:00:41,160
+Alex: Warehouse proximity helped too.
+
+11
+00:00:41,560 --> 00:00:43,800
+Maya: The website launched in 1995.
+
+12
+00:00:44,660 --> 00:00:47,540
+Alex: Music and videos arrived by 1998.
+
+13
+00:00:48,400 --> 00:00:51,260
+Maya: Toys entered the mix through a deal with Toys "R" Us.
+
+14
+00:00:51,740 --> 00:00:55,400
+Alex: That partnership ended with a lawsuit over third-party sellers.
+
+15
+00:00:56,120 --> 00:00:57,120
+Maya: Massive legal payout.
+
+16
+00:00:57,740 --> 00:01:00,020
+Alex: Web services launched in 2002.
+
+17
+00:01:00,800 --> 00:01:04,840
+Maya: Fulfillment services followed in 2006 for third-party sellers.
+
+18
+00:01:05,280 --> 00:01:08,000
+Maya: My read is that if you want to copy a play from this,
+
+19
+00:01:08,000 --> 00:01:10,780
+Maya: you start by selling one category like books.
+
+20
+00:01:11,260 --> 00:01:11,980
+Alex: Spot on.
+
+21
+00:01:12,260 --> 00:01:15,260
+Maya: It sounds like timing did the heavy lifting when
+
+22
+00:01:15,260 --> 00:01:18,580
+Maya: they launched right as the web opened up in 1995.
+
+23
+00:01:19,720 --> 00:01:20,850
+Alex: Pure geography luck.
+
+24
+00:01:21,580 --> 00:01:25,500
+Maya: Renting out your infrastructure feels like the real blueprint you can steal.
+
+25
+00:01:25,940 --> 00:01:28,220
+Alex: Building internal tools and then charging
+
+26
+00:01:28,220 --> 00:01:31,340
+Alex: others to use them seems like a solid playbook.
+
+27
+00:01:33,036 --> 00:01:37,320
+Maya: They picked up Audible for about 300 million dollars in 2008.
+
+28
+00:01:37,920 --> 00:01:39,420
+Alex: Hardware got real fast.
+
+29
+00:01:40,020 --> 00:01:45,678
+Maya: Kiva Systems joined in 2012, and Twitch cost 970 million dollars.
+
+30
+00:01:45,960 --> 00:01:50,890
+Alex: Buying warehouse robots completely changed the physical fulfillment game, Maya.
+
+31
+00:01:51,440 --> 00:01:56,640
+Maya: Whole Foods cost 13.7 billion dollars in 2017, Alex.
+
+32
+00:01:57,400 --> 00:02:01,660
+Alex: Physical retail proved tricky though, since they closed those bookstores later.
+
+33
+00:02:02,210 --> 00:02:06,700
+Maya: Leadership shifted when Jassy took over from Bezos, and then came massive cuts.
+
+34
+00:02:07,213 --> 00:02:13,560
+Alex: Cutting 18,000 jobs in 2023 tells you a lot about retail pressure.
+
+35
+00:02:14,120 --> 00:02:18,800
+Maya: Anthropic got billions in funding through 2026 while using Trainium chips.
+
+36
+00:02:19,450 --> 00:02:20,640
+Alex: That escalated quickly.
+
+37
+00:02:21,170 --> 00:02:25,120
+Alex: If you want to copy a move, buying up fulfillment tech and content
+
+38
+00:02:25,120 --> 00:02:30,240
+Alex: platforms early like they did with Kiva and Twitch is the obvious template.
+
+39
+00:02:30,680 --> 00:02:31,740
+Maya: Easier said than done.
+
+40
+00:02:32,110 --> 00:02:35,660
+Alex: Timing did the real heavy lifting there, long before the
+
+41
+00:02:35,660 --> 00:02:39,040
+Alex: Anthropic deals or Trainium chips entered the picture.
+
+42
+00:02:39,580 --> 00:02:43,260
+Maya: Scale is what let them swallow a 13.7 billion dollar
+
+43
+00:02:43,260 --> 00:02:46,820
+Maya: price tag for Whole Foods while funding AI partners.
+
+44
+00:02:47,300 --> 00:02:48,380
+Alex: Hard lessons follow.
+
+45
+00:02:48,840 --> 00:02:53,960
+Maya: Watching physical bookstores close alongside 18,000 job cuts proves
+
+46
+00:02:53,960 --> 00:02:58,180
+Maya: that massive cash reserves cannot eliminate every retail risk.
+
+47
+00:02:59,740 --> 00:03:05,580
+Alex: Prescription drug delivery started in 2023, and then Rufus dropped for shoppers.
+
+48
+00:03:06,300 --> 00:03:07,633
+Maya: Straight into the Dow Jones.
+
+49
+00:03:08,280 --> 00:03:12,340
+Alex: Teamsters led strikes across at least four states by December that year.
+
+50
+00:03:12,900 --> 00:03:13,620
+Maya: Busy December.
+
+51
+00:03:14,220 --> 00:03:18,880
+Alex: Los Angeles clinics got prescription vending machines by late 2025.
+
+52
+00:03:19,900 --> 00:03:23,800
+Maya: Layoffs cut 14,000 corporate jobs, followed by another
+
+53
+00:03:23,800 --> 00:03:27,360
+Maya: 16,000 amid adjustments for artificial intelligence.
+
+54
+00:03:28,060 --> 00:03:34,700
+Alex: They also objected to the Saks bankruptcy plan after putting 475 million into it.
+
+55
+00:03:35,170 --> 00:03:40,160
+Maya: Talks with OpenAI went up to 50 billion despite their Anthropic partnership.
+
+56
+00:03:40,680 --> 00:03:43,600
+Alex: Closing the Fresh and Go stores happened alongside
+
+57
+00:03:43,600 --> 00:03:47,080
+Alex: paying the entire cost for new data center electricity.
+
+58
+00:03:47,560 --> 00:03:50,400
+Maya: Mechanical Turk wrapped up after 21 years
+
+59
+00:03:50,400 --> 00:03:53,980
+Maya: right before a 7.5 billion purchase of Decart.
+
+60
+00:03:54,510 --> 00:03:58,880
+Maya: I think if you want to copy a play, you drop old projects to fund data centers.
+
+61
+00:03:59,610 --> 00:04:00,515
+Alex: That timing though.
+
+62
+00:04:00,890 --> 00:04:05,150
+Maya: You cannot plan the exact moment corporate layoffs align with AI talks.
+
+63
+00:04:05,860 --> 00:04:08,720
+Alex: My read is that luck did the heavy lifting when they
+
+64
+00:04:08,720 --> 00:04:11,600
+Alex: traded physical Fresh stores for online delivery.
+
+65
+00:04:11,980 --> 00:04:12,860
+Maya: Pure luck on that.
+
+66
+00:04:13,440 --> 00:04:16,040
+Alex: Shifting money from old crowdsourcing to buying
+
+67
+00:04:16,040 --> 00:04:19,460
+Alex: Decart is just how a massive machine keeps running.
+
+68
+00:04:21,030 --> 00:04:22,380
+Alex: That's the story of Amazon.
+
+69
+00:04:22,380 --> 00:04:23,740
+Alex: Time for The Playbook.
+
+70
+00:04:24,250 --> 00:04:26,700
+Maya: You can build your own thing by starting with just one
+
+71
+00:04:26,700 --> 00:04:29,800
+Maya: single category, exactly like they did with books.
+
+72
+00:04:30,220 --> 00:04:35,000
+Alex: Pure luck did the heavy lifting there, and copying any story guarantees you nothing.
+
+73
+00:04:35,440 --> 00:04:37,640
+Maya: Your second move is taking whatever internal
+
+74
+00:04:37,640 --> 00:04:40,630
+Maya: tool you build and letting others rent it, Alex.
+
+75
+00:04:41,400 --> 00:04:42,280
+Alex: Hard to execute.
+
+76
+00:04:42,280 --> 00:04:46,100
+Alex: Then you drop old projects to fund your next big bet,
+
+77
+00:04:46,100 --> 00:04:48,250
+Alex: like they shifted cash into data centers.
+
+78
+00:04:48,750 --> 00:04:52,800
+Maya: Building infrastructure takes real nerve when everything feels tight.
+
+79
+00:04:53,130 --> 00:04:54,580
+Alex: Since when is that easy, Maya?
+
+80
+00:04:54,870 --> 00:04:58,460
+Maya: This week, pitch your core idea to one potential user and
+
+81
+00:04:58,460 --> 00:05:01,460
+Maya: watch their exact expression before writing any code.
+
+82
+00:05:01,840 --> 00:05:05,230
+Alex: See if they actually care about the problem you are trying to solve.
+
+83
+00:05:06,780 --> 00:05:07,640
+Maya: And that's Day One.
+
+84
+00:05:07,640 --> 00:05:10,840
+Maya: Every story we talked about is linked in the show notes.
+
+85
+00:05:10,840 --> 00:05:12,300
+Maya: Got a question for us?
+
+86
+00:05:12,300 --> 00:05:14,180
+Maya: The link to send it is there too.
+
+87
+00:05:14,740 --> 00:05:16,360
+Alex: Next up is First Tick, tomorrow.
+
+88
+00:05:16,360 --> 00:05:22,060
+Alex: Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+89
+00:05:22,060 --> 00:05:24,010
+Alex: From Bits and Tickers, I'm Alex.
+
+90
+00:05:24,010 --> 00:05:25,080
+Alex: Keep building.
+
+91
+00:05:25,616 --> 00:05:27,180
+Maya: I'm Maya. And keep counting.
