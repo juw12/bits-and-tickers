@@ -13,11 +13,11 @@ What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and m
 
 ## Latest episodes
 
+- [First Tick: Springer Nature websites offline after cyberattack, plus Big scientific publisher down for five days due to cybersecurity incident](https://juw12.github.io/bits-and-tickers/episodes/2026-12-29-ep046.html)
 - [First Tick: Trump lets export control bill become law, plus How China’s EVs became an existential threat to the US](https://juw12.github.io/bits-and-tickers/episodes/2026-12-28-ep045.html)
 - [Day One: How Amazon started, and what to take from it](https://juw12.github.io/bits-and-tickers/episodes/2026-12-27-ep044.html)
 - [First Tick: Volkswagen faces a massive drop in China, plus AI is accelerating cyberattacks. The playbook looks familiar](https://juw12.github.io/bits-and-tickers/episodes/2026-12-26-ep043.html)
 - [The Setup: AMD loses its 50-day average, Apple pulls back](https://juw12.github.io/bits-and-tickers/episodes/2026-12-25-ep042.html)
-- [First Tick: OpenAI internal security incident shakes testing, plus AI is accelerating cyberattacks — experts warn of even more damage in 2027](https://juw12.github.io/bits-and-tickers/episodes/2026-12-25-ep041.html)
 
 ## Get it on your device
 

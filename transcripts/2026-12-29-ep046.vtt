@@ -1,0 +1,565 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:02.640
+<v Maya>Springer Nature's websites have remained offline
+
+2
+00:00:02.640 --> 00:00:05.650
+<v Maya>for multiple days following a cyberattack.
+
+3
+00:00:05.650 --> 00:00:08.010
+<v Maya>That, and seven more stories, on First Tick.
+
+4
+00:00:17.371 --> 00:00:19.480
+<v Alex>This is Bits and Tickers. I'm Alex.
+
+5
+00:00:20.060 --> 00:00:21.040
+<v Maya>And I'm Maya.
+
+6
+00:00:21.040 --> 00:00:22.860
+<v Maya>It's Tuesday, December 29th.
+
+7
+00:00:24.480 --> 00:00:25.600
+<v Maya>Time for The Ticker.
+
+8
+00:00:25.600 --> 00:00:32.900
+<v Maya>At Monday's close, the S&amp;P 500 finished at 7,419, down 0.2 percent.
+
+9
+00:00:32.900 --> 00:00:39.410
+<v Maya>The Nasdaq Composite was down 0.4 percent and the Dow was down 0.1 percent.
+
+10
+00:00:39.780 --> 00:00:43.750
+<v Alex>And in big tech, Nvidia had the best day, roughly flat,
+
+11
+00:00:43.750 --> 00:00:48.010
+<v Alex>while Tesla was at the other end, down 2.0 percent.
+
+12
+00:00:48.010 --> 00:00:49.500
+<v Alex>That's a snapshot, not advice.
+
+13
+00:00:51.240 --> 00:00:54.280
+<v Alex>The Verge reports that Springer Nature has left its
+
+14
+00:00:54.280 --> 00:00:57.390
+<v Alex>websites down for days following a cyberattack.
+
+15
+00:00:57.980 --> 00:01:01.020
+<v Maya>Building on that, Bleeping Computer noted the publisher
+
+16
+00:01:01.020 --> 00:01:03.910
+<v Maya>caught the security incident on December 24th.
+
+17
+00:01:04.400 --> 00:01:07.020
+<v Alex>Among them are platforms like Nature,
+
+18
+00:01:07.020 --> 00:01:09.820
+<v Alex>BioMed Central, and other sites the company runs.
+
+19
+00:01:10.250 --> 00:01:12.345
+<v Maya>Which brings up: why were systems suspended?
+
+20
+00:01:12.790 --> 00:01:16.200
+<v Alex>That happened because, as they shared on LinkedIn,
+
+21
+00:01:16.200 --> 00:01:20.660
+<v Alex>teams proactively pulled some systems offline during the investigation.
+
+22
+00:01:20.660 --> 00:01:23.460
+<v Alex>Meanwhile, that outage locked researchers out
+
+23
+00:01:23.460 --> 00:01:26.040
+<v Alex>of thousands of top peer-reviewed articles.
+
+24
+00:01:26.540 --> 00:01:29.160
+<v Maya>Curiously, Springer Nature did not get back
+
+25
+00:01:29.160 --> 00:01:31.420
+<v Maya>right away when reporters asked for comment.
+
+26
+00:01:31.904 --> 00:01:36.680
+<v Alex>Though a notice on December 27th made clear that research records stayed safe.
+
+27
+00:01:37.140 --> 00:01:42.120
+<v Maya>Springer Nature facing that next step which involves restoring access through a
+
+28
+00:01:42.120 --> 00:01:44.990
+<v Maya>phased approach starting in the coming week
+
+29
+00:01:44.990 --> 00:01:47.520
+<v Maya>stands out because platforms remain offline.
+
+30
+00:01:48.140 --> 00:01:52.240
+<v Alex>What nobody has said is how Springer Nature runs that investigation.
+
+31
+00:01:52.920 --> 00:01:55.920
+<v Maya>Look for whether a further next step keeps websites and
+
+32
+00:01:55.920 --> 00:01:59.520
+<v Maya>publishing systems suspended while the investigation continues.
+
+33
+00:02:00.240 --> 00:02:02.480
+<v Alex>That claim that customer data has not been
+
+34
+00:02:02.480 --> 00:02:05.980
+<v Alex>impacted feels weak while systems stay suspended.
+
+35
+00:02:07.600 --> 00:02:11.660
+<v Maya>According to Ars Technica, a major scientific publisher has
+
+36
+00:02:11.660 --> 00:02:15.460
+<v Maya>been down for five days because of a cybersecurity incident.
+
+37
+00:02:15.990 --> 00:02:20.280
+<v Alex>Which is why Springer-Nature has been completely dark since December twenty-fourth.
+
+38
+00:02:20.780 --> 00:02:24.720
+<v Maya>And it is home to journals from Nature, Springer, and BioMed Central.
+
+39
+00:02:25.110 --> 00:02:27.240
+<v Alex>How many journals do they actually push out?
+
+40
+00:02:27.570 --> 00:02:30.440
+<v Maya>Between those two, they put out about five hundred journals,
+
+41
+00:02:30.440 --> 00:02:32.580
+<v Maya>while Springer handles plenty more.
+
+42
+00:02:33.000 --> 00:02:35.860
+<v Alex>Anyone visiting any of their properties just pulls
+
+43
+00:02:35.860 --> 00:02:39.180
+<v Alex>up a five hundred three service unavailable message.
+
+44
+00:02:39.720 --> 00:02:43.840
+<v Maya>Yet the company has given zero indication of when service might return.
+
+45
+00:02:44.400 --> 00:02:46.460
+<v Alex>The reports leave out what Springer-Nature
+
+46
+00:02:46.460 --> 00:02:49.400
+<v Alex>is doing while those systems are suspended.
+
+47
+00:02:50.080 --> 00:02:53.500
+<v Maya>Internal teams are working alongside external cybersecurity
+
+48
+00:02:53.500 --> 00:02:57.980
+<v Maya>specialists to determine the incident's scope at Springer-Nature,
+
+49
+00:02:57.980 --> 00:03:00.800
+<v Maya>which explains why that many journals remain dark.
+
+50
+00:03:01.450 --> 00:03:04.320
+<v Alex>When service might be restored for Nature, Springer,
+
+51
+00:03:04.320 --> 00:03:07.920
+<v Alex>and BioMed Central is still entirely unannounced.
+
+52
+00:03:09.600 --> 00:03:16.780
+<v Alex>MIT Technology Review reports that invisible far-UVC illumination devices are built
+
+53
+00:03:16.780 --> 00:03:22.240
+<v Alex>to constantly purge airborne pathogens from indoor spaces to make them safer.
+
+54
+00:03:22.743 --> 00:03:27.680
+<v Maya>Which means researcher Lidia Morawska emphasizes the necessity of independent
+
+55
+00:03:27.680 --> 00:03:33.160
+<v Maya>trials inside occupied buildings to confirm how well the tech performs.
+
+56
+00:03:33.750 --> 00:03:40.140
+<v Alex>And backing that up, a study published in 2024 demonstrated that far-UVC dropped
+
+57
+00:03:40.140 --> 00:03:44.420
+<v Alex>airborne murine norovirus levels by 99.8 percent
+
+58
+00:03:44.420 --> 00:03:46.560
+<v Alex>within a ventilated animal facility.
+
+59
+00:03:46.840 --> 00:03:49.920
+<v Maya>Does neutralizing those viruses guarantee prevention?
+
+60
+00:03:50.310 --> 00:03:54.680
+<v Alex>Except scientist Donald Milton argues that neutralizing certain
+
+61
+00:03:54.680 --> 00:03:58.800
+<v Alex>circulating viruses fails to guarantee infection prevention
+
+62
+00:03:58.800 --> 00:04:02.940
+<v Alex>because necessary illness doses fluctuate by pathogen.
+
+63
+00:04:03.460 --> 00:04:07.750
+<v Maya>Lidia Morawska pushes for trials without noting who's funding that drop.
+
+64
+00:04:09.390 --> 00:04:13.560
+<v Maya>TechCrunch reports that lithium-ion batteries currently comprise over
+
+65
+00:04:13.560 --> 00:04:17.560
+<v Maya>ninety percent of total capacity, while new technologies are emerging.
+
+66
+00:04:18.113 --> 00:04:21.610
+<v Alex>And they are not alone, since startup Moonwatt put in a
+
+67
+00:04:21.610 --> 00:04:26.410
+<v Alex>five-hundred-kilowatt-hour sodium-ion system in the Netherlands back in June.
+
+68
+00:04:26.830 --> 00:04:31.160
+<v Maya>That is small change compared to Google teaming up with Form Energy on a
+
+69
+00:04:31.160 --> 00:04:35.980
+<v Maya>thirty-gigawatt-hour battery project carrying a one billion dollar price tag.
+
+70
+00:04:36.280 --> 00:04:38.140
+<v Alex>Who else has a deployment locked in?
+
+71
+00:04:38.491 --> 00:04:41.220
+<v Maya>Ore Energy set up a one-gigawatt-hour battery
+
+72
+00:04:41.220 --> 00:04:46.160
+<v Maya>deployment with Budget Thuis slated to begin in 2028.
+
+73
+00:04:46.580 --> 00:04:50.860
+<v Alex>Plus, Form Energy secured seven hundred fifty million dollars back
+
+74
+00:04:50.860 --> 00:04:55.020
+<v Alex>in August for expanding its West Virginia manufacturing plant.
+
+75
+00:04:55.400 --> 00:04:59.260
+<v Maya>Budget Thuis and Ore Energy completing that deployment will
+
+76
+00:04:59.260 --> 00:05:02.460
+<v Maya>show how new technologies compete with established capacity.
+
+77
+00:05:04.070 --> 00:05:05.920
+<v Alex>This one's from Ars Technica.
+
+78
+00:05:05.920 --> 00:05:10.640
+<v Alex>2026 was the year that AI changed security forever.
+
+79
+00:05:11.230 --> 00:05:16.540
+<v Maya>And the software side is just as messy: Meta built a privileged agentic assistant
+
+80
+00:05:16.540 --> 00:05:21.440
+<v Maya>called Muse that suffered severe security failures which put users in danger.
+
+81
+00:05:21.910 --> 00:05:27.440
+<v Alex>Which is wild when you look at the launch: CEO Mark Zuckerberg publicly claimed
+
+82
+00:05:27.440 --> 00:05:32.140
+<v Alex>the system was engineered completely from scratch for privacy and security.
+
+83
+00:05:32.460 --> 00:05:34.340
+<v Maya>Even so, who found the vulnerability?
+
+84
+00:05:34.860 --> 00:05:37.300
+<v Alex>That would be researcher Patrick Wardle,
+
+85
+00:05:37.300 --> 00:05:41.820
+<v Alex>who is one individual who uncovered a zero-day vulnerability in Muse.
+
+86
+00:05:42.490 --> 00:05:46.280
+<v Maya>Meta provides no payment to that individual for that vulnerability.
+
+87
+00:05:47.970 --> 00:05:52.120
+<v Maya>Ars Technica reports that scientists have generated laser emissions
+
+88
+00:05:52.120 --> 00:05:57.420
+<v Maya>using cells from neon tetras—those colorful aquarium fish—Alex.
+
+89
+00:05:58.200 --> 00:06:00.760
+<v Alex>Following that, the full research was published
+
+90
+00:06:00.760 --> 00:06:04.050
+<v Alex>in a new paper by the journal APL Photonics.
+
+91
+00:06:04.770 --> 00:06:09.060
+<v Maya>It turns out that the iridescent colors seen in butterfly wings and peacock
+
+92
+00:06:09.060 --> 00:06:13.160
+<v Maya>feathers come from the material structure rather than pigment molecules.
+
+93
+00:06:13.590 --> 00:06:15.320
+<v Alex>And what do those scales consist of?
+
+94
+00:06:15.580 --> 00:06:18.640
+<v Maya>Specifically, butterfly wing chitin scales are
+
+95
+00:06:18.640 --> 00:06:21.480
+<v Maya>layered like roof tiles to generate a light spectrum.
+
+96
+00:06:22.010 --> 00:06:26.840
+<v Alex>Moving on, Maya, peacock feather barbules contain regular nanostructures
+
+97
+00:06:26.840 --> 00:06:30.720
+<v Alex>built from keratin-coated melanin rods that set the color spacing.
+
+98
+00:06:31.270 --> 00:06:33.900
+<v Maya>In fact, peacock feathers were the first known
+
+99
+00:06:33.900 --> 00:06:37.320
+<v Maya>example of a biolaser cavity in the animal kingdom.
+
+100
+00:06:37.910 --> 00:06:42.970
+<v Alex>Still unanswered is whether APL Photonics tested living neon tetra cells.
+
+101
+00:06:43.780 --> 00:06:48.620
+<v Maya>Peacock feathers required being dyed multiple times in order to successfully emit
+
+102
+00:06:48.620 --> 00:06:53.970
+<v Maya>laser light, which makes that specific biolaser cavity a lot trickier to work with.
+
+103
+00:06:54.310 --> 00:06:58.960
+<v Alex>Neon tetras and butterfly wings point toward testing whether natural
+
+104
+00:06:58.960 --> 00:07:03.020
+<v Alex>material structures can consistently generate laser emissions.
+
+105
+00:07:04.820 --> 00:07:05.740
+<v Maya>Now, Quick Ticks.
+
+106
+00:07:05.740 --> 00:07:07.300
+<v Maya>Two more stories, in brief.
+
+107
+00:07:09.000 --> 00:07:12.660
+<v Alex>TechCrunch reports that Elizabeth Holmes brought in lawyers
+
+108
+00:07:12.660 --> 00:07:15.980
+<v Alex>from the Kasowitz firm for her post-conviction phase.
+
+109
+00:07:16.590 --> 00:07:19.560
+<v Maya>Her longtime firm Williams and Connolly filed
+
+110
+00:07:19.560 --> 00:07:22.280
+<v Maya>paperwork to withdraw without providing a reason.
+
+111
+00:07:22.710 --> 00:07:26.800
+<v Alex>Bringing in new counsel right now shows they are doubling down on
+
+112
+00:07:26.800 --> 00:07:30.550
+<v Alex>the push to overturn the conviction over suppressed evidence claims.
+
+113
+00:07:32.342 --> 00:07:38.660
+<v Maya>According to MIT Technology Review, 2027 features a private space station,
+
+114
+00:07:38.660 --> 00:07:41.900
+<v Maya>a Mars robotic mission, and a lunar dress rehearsal.
+
+115
+00:07:42.390 --> 00:07:46.580
+<v Alex>NASA's Artemis III mission puts four astronauts in Earth
+
+116
+00:07:46.580 --> 00:07:50.180
+<v Alex>orbit that year to practice docking with commercial landers.
+
+117
+00:07:50.900 --> 00:07:54.650
+<v Maya>Vast shifts the market by launching Haven-1 as the world's
+
+118
+00:07:54.650 --> 00:07:57.600
+<v Maya>first commercial space station to host astronauts.
+
+119
+00:07:59.370 --> 00:08:00.560
+<v Alex>That's the news.
+
+120
+00:08:00.560 --> 00:08:01.608
+<v Alex>Time for The Takeaway.
+
+121
+00:08:02.100 --> 00:08:05.320
+<v Maya>Springer Nature remaining offline following a cybersecurity
+
+122
+00:08:05.320 --> 00:08:09.430
+<v Maya>incident shows how vulnerable large publishers are to attacks.
+
+123
+00:08:10.060 --> 00:08:13.320
+<v Alex>Bleeping Computer reporting that the publisher detected the
+
+124
+00:08:13.320 --> 00:08:16.920
+<v Alex>security incident highlights how fragile these digital
+
+125
+00:08:16.920 --> 00:08:20.700
+<v Alex>publishing architectures actually are under basic attacks.
+
+126
+00:08:21.340 --> 00:08:26.380
+<v Maya>Elizabeth Holmes getting a new legal team from the Kasowitz firm is the story people
+
+127
+00:08:26.380 --> 00:08:31.280
+<v Maya>underrate while ignoring how law firm withdrawals affect these legal proceedings.
+
+128
+00:08:32.120 --> 00:08:37.400
+<v Alex>I disagree, preferring the neon tetras work published by APL Photonics
+
+129
+00:08:37.400 --> 00:08:42.240
+<v Alex>because scientists generated laser emissions using those fish cells.
+
+130
+00:08:42.820 --> 00:08:45.360
+<v Maya>I'll be watching Springer Nature to see when their
+
+131
+00:08:45.360 --> 00:08:48.880
+<v Maya>websites return online after that cybersecurity incident.
+
+132
+00:08:49.530 --> 00:08:54.380
+<v Alex>I'm keeping an eye on Lidia Morawska to see how far-UVC illumination
+
+133
+00:08:54.380 --> 00:08:59.720
+<v Alex>devices perform during independent trials inside occupied buildings.
+
+134
+00:09:01.310 --> 00:09:02.510
+<v Maya>And that's First Tick.
+
+135
+00:09:02.510 --> 00:09:05.840
+<v Maya>Every story we talked about is linked in the show notes.
+
+136
+00:09:05.840 --> 00:09:07.340
+<v Maya>Got a question for us?
+
+137
+00:09:07.340 --> 00:09:08.911
+<v Maya>The link to send it is there too.
+
+138
+00:09:09.580 --> 00:09:11.520
+<v Alex>Next up is First Tick, tomorrow.
+
+139
+00:09:11.520 --> 00:09:16.810
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+140
+00:09:16.810 --> 00:09:19.820
+<v Alex>From Bits and Tickers, I'm Alex. Keep building.
+
+141
+00:09:20.560 --> 00:09:21.980
+<v Maya>I'm Maya. And keep counting.
