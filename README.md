@@ -13,11 +13,11 @@ What got built, and what it's worth. Two hosts, Alex and Maya, on tech, AI and m
 
 ## Latest episodes
 
+- [First Tick: Oracle lines up billions for OpenAI chips, plus Snap's massive child safety settlement payout](https://juw12.github.io/bits-and-tickers/episodes/2026-12-31-ep050.html)
 - [The Setup: AMD loses its 50-day average, Netflix tries a recovery](https://juw12.github.io/bits-and-tickers/episodes/2026-12-30-ep049.html)
 - [First Tick: Google hit by breach over Gemini code, plus House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February](https://juw12.github.io/bits-and-tickers/episodes/2026-12-30-ep048.html)
 - [The Setup: Gold breaks down, Alphabet loses its 50-day average](https://juw12.github.io/bits-and-tickers/episodes/2026-12-29-ep047.html)
 - [First Tick: Springer Nature websites offline after cyberattack, plus Big scientific publisher down for five days due to cybersecurity incident](https://juw12.github.io/bits-and-tickers/episodes/2026-12-29-ep046.html)
-- [First Tick: Trump lets export control bill become law, plus How China’s EVs became an existential threat to the US](https://juw12.github.io/bits-and-tickers/episodes/2026-12-28-ep045.html)
 
 ## Get it on your device
 

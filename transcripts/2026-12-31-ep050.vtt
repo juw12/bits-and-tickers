@@ -1,0 +1,701 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.740
+<v Maya>Oracle arranged to secure up to $15.7 billion from Broadcom
+
+2
+00:00:04.740 --> 00:00:09.650
+<v Maya>to purchase custom chips for OpenAI, according to reports.
+
+3
+00:00:09.650 --> 00:00:11.950
+<v Maya>That, and nine more stories, on First Tick.
+
+4
+00:00:21.314 --> 00:00:23.460
+<v Alex>This is Bits and Tickers. I'm Alex.
+
+5
+00:00:23.990 --> 00:00:24.980
+<v Maya>And I'm Maya.
+
+6
+00:00:24.980 --> 00:00:26.970
+<v Maya>It's Thursday, December 31st.
+
+7
+00:00:28.540 --> 00:00:29.620
+<v Maya>Time for The Ticker.
+
+8
+00:00:29.620 --> 00:00:37.240
+<v Maya>At Wednesday's close, the S&amp;P 500 finished at 7,331, down 0.8 percent.
+
+9
+00:00:37.240 --> 00:00:43.870
+<v Maya>The Nasdaq Composite was down 0.8 percent and the Dow was down 1.0 percent.
+
+10
+00:00:44.250 --> 00:00:49.020
+<v Alex>And in big tech, Tesla had the best day, up 0.9 percent,
+
+11
+00:00:49.020 --> 00:00:53.370
+<v Alex>while Nvidia was at the other end, down 2.5 percent.
+
+12
+00:00:53.370 --> 00:00:54.840
+<v Alex>That's a snapshot, not advice.
+
+13
+00:00:55.360 --> 00:00:58.000
+<v Maya>And from the companies in today's stories:
+
+14
+00:00:58.000 --> 00:01:03.130
+<v Maya>Alphabet closed down 1.2 percent and Meta closed down 2.3 percent.
+
+15
+00:01:04.660 --> 00:01:06.400
+<v Alex>This one's from CNBC.
+
+16
+00:01:06.400 --> 00:01:09.280
+<v Alex>Oracle lines up billions for OpenAI chips.
+
+17
+00:01:09.830 --> 00:01:12.840
+<v Maya>Under that financial setup, Oracle plans to buy
+
+18
+00:01:12.840 --> 00:01:15.820
+<v Maya>the processors and lease them straight to OpenAI.
+
+19
+00:01:16.300 --> 00:01:20.860
+<v Alex>And those processors turn out to be OpenAI's custom Jalapeño chips,
+
+20
+00:01:20.860 --> 00:01:23.990
+<v Alex>rolled out with Broadcom to handle inference work.
+
+21
+00:01:24.311 --> 00:01:26.025
+<v Maya>Can they match Nvidia on efficiency?
+
+22
+00:01:26.510 --> 00:01:30.500
+<v Alex>An analyst pointed out that these custom processors can match or
+
+23
+00:01:30.500 --> 00:01:34.820
+<v Alex>even beat Nvidia hardware when it comes to inference efficiency.
+
+24
+00:01:35.270 --> 00:01:39.400
+<v Maya>Regulatory filings from both firms revealed matching terms,
+
+25
+00:01:39.400 --> 00:01:42.162
+<v Maya>though they left out the specific chips and company names.
+
+26
+00:01:42.700 --> 00:01:46.180
+<v Alex>As for the loan terms, Oracle can draw the borrowed cash at
+
+27
+00:01:46.180 --> 00:01:50.480
+<v Alex>a fixed 5.5 percent yearly rate and pay it back quarterly.
+
+28
+00:01:51.200 --> 00:01:57.170
+<v Maya>Oracle's finance chief noted that buildout funding is locked in through fiscal 2030,
+
+29
+00:01:57.170 --> 00:02:00.120
+<v Maya>even though total purchases could go beyond the loan amount.
+
+30
+00:02:00.520 --> 00:02:05.610
+<v Alex>Meanwhile, Oracle completed the Stargate campus in Abilene, Texas,
+
+31
+00:02:05.610 --> 00:02:09.010
+<v Alex>ahead of schedule for a massive computing capacity agreement.
+
+32
+00:02:09.640 --> 00:02:12.480
+<v Maya>Broadcom collects that amount while Oracle takes on the
+
+33
+00:02:12.480 --> 00:02:16.040
+<v Maya>debt to lease those Jalapeño chips straight to OpenAI.
+
+34
+00:02:16.800 --> 00:02:21.340
+<v Alex>What nobody's said is how OpenAI plans to deploy those
+
+35
+00:02:21.340 --> 00:02:25.560
+<v Alex>Jalapeño chips inside the Stargate campus in Abilene.
+
+36
+00:02:26.060 --> 00:02:29.020
+<v Maya>Watch whether total purchases by Oracle exceed
+
+37
+00:02:29.020 --> 00:02:31.040
+<v Maya>that loan for those Broadcom processors.
+
+38
+00:02:31.780 --> 00:02:35.480
+<v Alex>That inference efficiency match against Nvidia hardware for
+
+39
+00:02:35.480 --> 00:02:39.900
+<v Alex>those Jalapeño chips relies purely on an analyst's statement.
+
+40
+00:02:41.470 --> 00:02:47.060
+<v Maya>CNBC reports that Snap agreed to pay up to $500 million to settle
+
+41
+00:02:47.060 --> 00:02:51.900
+<v Maya>allegations with state attorneys general concerning child social media use.
+
+42
+00:02:52.355 --> 00:02:55.670
+<v Alex>And the details on where that money goes are messy:
+
+43
+00:02:55.670 --> 00:03:01.640
+<v Alex>CNBC noted the payout involves 38 states, territories, and Washington,
+
+44
+00:03:01.640 --> 00:03:06.660
+<v Alex>D.C., whereas The Verge stated it includes 39 states and territories.
+
+45
+00:03:07.400 --> 00:03:11.180
+<v Maya>Which brings us to the cash itself: Snap will initially pay
+
+46
+00:03:11.180 --> 00:03:16.320
+<v Maya>approximately $350 million, an amount that incorporates a
+
+47
+00:03:16.320 --> 00:03:19.920
+<v Maya>separate legal agreement reached with Nevada regarding minors.
+
+48
+00:03:20.420 --> 00:03:23.720
+<v Alex>That makes you wonder: what is the new daily limit for teens?
+
+49
+00:03:24.260 --> 00:03:28.780
+<v Maya>Here is the exact rule: the platform will introduce a 90-minute daily limit
+
+50
+00:03:28.780 --> 00:03:32.780
+<v Maya>for teenage users, though certain features like messaging are excluded.
+
+51
+00:03:33.280 --> 00:03:37.870
+<v Alex>Beyond that: teen chats will default to a seven-day retention period,
+
+52
+00:03:37.870 --> 00:03:41.280
+<v Alex>and the app will automatically blur potential nudity in photos.
+
+53
+00:03:42.000 --> 00:03:46.820
+<v Maya>On top of all that: Snapchat will also provide non-personalized feed options,
+
+54
+00:03:46.820 --> 00:03:52.440
+<v Maya>school-hour quiet modes, along with controls for autoplay and stranger interactions.
+
+55
+00:03:53.010 --> 00:03:57.180
+<v Alex>What nobody has said is how long Snapchat took to reach that agreement.
+
+56
+00:03:57.760 --> 00:04:02.220
+<v Maya>Eight separate yearly installments divide that guaranteed portion for
+
+57
+00:04:02.220 --> 00:04:06.720
+<v Maya>participating areas, which stands out as a distinct payout schedule.
+
+58
+00:04:08.320 --> 00:04:13.380
+<v Alex>The Verge reports that federal agents are actively investigating a recent
+
+59
+00:04:13.380 --> 00:04:19.100
+<v Alex>code breach involving Google and its Gemini artificial intelligence models.
+
+60
+00:04:19.640 --> 00:04:24.640
+<v Maya>Plus, for context, hackers targeted Gemini 4 Hydrogen and Carbon,
+
+61
+00:04:24.640 --> 00:04:27.480
+<v Maya>with CNBC stating Carbon launched in October
+
+62
+00:04:27.480 --> 00:04:29.840
+<v Maya>and The Verge noting a November release.
+
+63
+00:04:30.320 --> 00:04:34.820
+<v Alex>Which happened because an attacker exploited a vulnerability using employee
+
+64
+00:04:34.820 --> 00:04:37.880
+<v Alex>credentials inside a separate cloud testing
+
+65
+00:04:37.880 --> 00:04:40.580
+<v Alex>platform right over the Christmas holiday.
+
+66
+00:04:40.910 --> 00:04:42.910
+<v Maya>Meaning did the public hear anything back?
+
+67
+00:04:43.240 --> 00:04:47.620
+<v Alex>To that point, Google assured the public that customer information remains
+
+68
+00:04:47.620 --> 00:04:53.040
+<v Alex>untouched, products function normally, and remaining models were not accessed.
+
+69
+00:04:53.780 --> 00:04:57.960
+<v Maya>Financially speaking, Alphabet officially disclosed the security incident
+
+70
+00:04:57.960 --> 00:05:03.360
+<v Maya>to investors through an SEC Form 8-K filing as a material event.
+
+71
+00:05:03.878 --> 00:05:08.760
+<v Alex>And that explains why publicly traded companies typically face a four-business-day
+
+72
+00:05:08.760 --> 00:05:14.050
+<v Alex>deadline to report cybersecurity incidents after determining them to be material.
+
+73
+00:05:14.510 --> 00:05:18.040
+<v Maya>Alphabet pays that price for investors, as we said yesterday.
+
+74
+00:05:18.500 --> 00:05:23.140
+<v Alex>The reports leave out whether Google secured that separate cloud testing platform.
+
+75
+00:05:24.730 --> 00:05:28.880
+<v Maya>TechCrunch reports that the New York Times got a recording of private
+
+76
+00:05:28.880 --> 00:05:33.740
+<v Maya>remarks Alexandr Wang made to startup founders at a Greenoaks event.
+
+77
+00:05:34.350 --> 00:05:38.960
+<v Alex>And while Mark Zuckerberg maintains that AI should empower workers,
+
+78
+00:05:38.960 --> 00:05:43.200
+<v Alex>Wang warned that AI will outperform humans in building businesses.
+
+79
+00:05:43.870 --> 00:05:47.700
+<v Maya>Which means the economic impact of artificial intelligence is
+
+80
+00:05:47.700 --> 00:05:50.930
+<v Maya>going to force governments to redistribute enormous wealth.
+
+81
+00:05:51.270 --> 00:05:53.560
+<v Alex>Was he deliberately provoked into saying that?
+
+82
+00:05:53.900 --> 00:05:58.540
+<v Maya>That is essentially the case, as Greenoaks founder Neil Mehta stated he deliberately
+
+83
+00:05:58.540 --> 00:06:03.520
+<v Maya>provoked Wang to explore uncomfortable scenarios regarding AI's future.
+
+84
+00:06:04.050 --> 00:06:07.300
+<v Alex>Though Wang claimed that the New York Times used conversation
+
+85
+00:06:07.300 --> 00:06:10.340
+<v Alex>excerpts that were clearly taken out of context.
+
+86
+00:06:10.920 --> 00:06:16.040
+<v Maya>Consider that Meta's chief AI officer Alexandr Wang is 29 years old.
+
+87
+00:06:16.540 --> 00:06:19.060
+<v Alex>Government actions on that wealth redistribution
+
+88
+00:06:19.060 --> 00:06:23.320
+<v Alex>will show if Meta faces the future Wang predicted.
+
+89
+00:06:24.960 --> 00:06:29.520
+<v Alex>According to The Verge, Nvidia financially backed a bunch of artificial
+
+90
+00:06:29.520 --> 00:06:33.820
+<v Alex>intelligence businesses and now risks leaving them unsupported.
+
+91
+00:06:34.460 --> 00:06:37.640
+<v Maya>Building on that, Pitchbook records indicate they invested in
+
+92
+00:06:37.640 --> 00:06:42.260
+<v Maya>several neoclouds, including CoreWeave, Crusoe, Lambda, and Nebius.
+
+93
+00:06:42.710 --> 00:06:48.080
+<v Alex>That lines up with what Columbia University professor Mattan Griffel observed,
+
+94
+00:06:48.080 --> 00:06:53.180
+<v Alex>noting that suppliers in this sector also function as shareholders and financiers.
+
+95
+00:06:53.530 --> 00:06:55.300
+<v Maya>Leaving one puzzle: why rent them?
+
+96
+00:06:55.570 --> 00:06:59.300
+<v Alex>The reason is that Nvidia intends to rent its chips directly
+
+97
+00:06:59.300 --> 00:07:03.440
+<v Alex>to customers rather than selling them to control distribution.
+
+98
+00:07:04.060 --> 00:07:08.440
+<v Maya>Meanwhile, these neocloud companies acquire substantial debt to
+
+99
+00:07:08.440 --> 00:07:13.020
+<v Maya>construct data centers while utilizing Nvidia chips as loan collateral.
+
+100
+00:07:13.644 --> 00:07:17.780
+<v Alex>Which brings us to the hearing: Huang addressed strategies regarding
+
+101
+00:07:17.780 --> 00:07:21.580
+<v Alex>chip rental models before members of the House intelligence committee.
+
+102
+00:07:22.020 --> 00:07:26.280
+<v Maya>Alex, Nvidia effectively bankrolls that many neoclouds to buy its
+
+103
+00:07:26.280 --> 00:07:30.250
+<v Maya>own product, turning their financing into a self-contained loop.
+
+104
+00:07:30.750 --> 00:07:35.100
+<v Alex>Maya, still unanswered is how those businesses manage to service that
+
+105
+00:07:35.100 --> 00:07:39.670
+<v Alex>much debt if Nvidia starts competing directly for the same customers.
+
+106
+00:07:40.400 --> 00:07:45.160
+<v Maya>The House intelligence committee must now evaluate that rental strategy,
+
+107
+00:07:45.160 --> 00:07:47.820
+<v Maya>given how heavily that many companies rely on
+
+108
+00:07:47.820 --> 00:07:51.000
+<v Maya>Nvidia as both a supplier and a financier.
+
+109
+00:07:52.740 --> 00:07:56.560
+<v Maya>CNBC reports that a privacy backlash involving the Claude
+
+110
+00:07:56.560 --> 00:08:00.580
+<v Maya>Desktop app is testing Anthropic's public safety pitch.
+
+111
+00:08:01.060 --> 00:08:04.800
+<v Alex>Turns out, they ran an undisclosed fraud test that
+
+112
+00:08:04.800 --> 00:08:08.900
+<v Alex>gathered device details like VPN use and disk encryption.
+
+113
+00:08:09.440 --> 00:08:12.840
+<v Maya>Adding to that, Ars Technica previously reported that
+
+114
+00:08:12.840 --> 00:08:16.640
+<v Maya>Anthropic removed monitoring code from Claude Code in July.
+
+115
+00:08:17.060 --> 00:08:18.822
+<v Alex>Prompted by that, where is the trust?
+
+116
+00:08:19.120 --> 00:08:22.200
+<v Maya>Answering that, CrowdStrike CEO George Kurtz
+
+117
+00:08:22.200 --> 00:08:25.590
+<v Maya>criticized the episode on X, writing that "Trust.
+
+118
+00:08:25.590 --> 00:08:27.440
+<v Maya>Earned in drips. Lost in buckets.
+
+119
+00:08:28.060 --> 00:08:31.580
+<v Alex>In response, Anthropic stated it is deleting the gathered
+
+120
+00:08:31.580 --> 00:08:35.420
+<v Alex>information and concluded a similar mobile app test.
+
+121
+00:08:35.900 --> 00:08:38.500
+<v Maya>Beyond that, the company committed to removing the
+
+122
+00:08:38.500 --> 00:08:41.640
+<v Maya>remaining monitoring code in a future software update.
+
+123
+00:08:43.240 --> 00:08:44.470
+<v Maya>Now, Quick Ticks.
+
+124
+00:08:44.470 --> 00:08:45.803
+<v Maya>Four more stories, in brief.
+
+125
+00:08:47.600 --> 00:08:52.120
+<v Alex>CNBC reports hackers made roughly twenty million in unauthorized
+
+126
+00:08:52.120 --> 00:08:57.240
+<v Alex>withdrawals across four Asian bank incidents before any reimbursements.
+
+127
+00:08:57.610 --> 00:09:02.220
+<v Maya>India's Bank of Maharashtra took the biggest hit, losing about ten million
+
+128
+00:09:02.220 --> 00:09:06.080
+<v Maya>in mid December mostly from government and cricket board accounts.
+
+129
+00:09:06.750 --> 00:09:09.540
+<v Alex>Bank of Maharashtra hasn't shown how it will
+
+130
+00:09:09.540 --> 00:09:12.360
+<v Alex>recover those government and cricket board funds.
+
+131
+00:09:13.930 --> 00:09:18.040
+<v Maya>Ars Technica reports that prediction market operators unsuccessfully
+
+132
+00:09:18.040 --> 00:09:22.920
+<v Maya>argued before judges this year that their platforms don't offer gambling.
+
+133
+00:09:23.540 --> 00:09:29.640
+<v Alex>Market leader Kalshi boasted in January 2025 of nationwide legal
+
+134
+00:09:29.640 --> 00:09:33.597
+<v Alex>sports trading before court rulings forced regional halts.
+
+135
+00:09:34.300 --> 00:09:37.280
+<v Maya>Kalshi's got to drop its defense that event contracts
+
+136
+00:09:37.280 --> 00:09:40.410
+<v Maya>are swaps now that judges have ruled against them.
+
+137
+00:09:42.160 --> 00:09:45.880
+<v Alex>TechCrunch reports geothermal's finally set to reshape the
+
+138
+00:09:45.880 --> 00:09:50.770
+<v Alex>electrical grid in 2027 after making some big strides.
+
+139
+00:09:51.552 --> 00:09:55.160
+<v Maya>The National Laboratory of the Rockies estimates this power
+
+140
+00:09:55.160 --> 00:09:59.320
+<v Maya>source could generate up to 57 terawatts across the country.
+
+141
+00:10:00.040 --> 00:10:04.220
+<v Alex>Fervo Energy captures that massive generation potential because
+
+142
+00:10:04.220 --> 00:10:07.820
+<v Alex>utilities desperately need those strides to reshape the grid.
+
+143
+00:10:09.430 --> 00:10:14.440
+<v Maya>CNBC reports that Maple Finance chief Sid Powell sees bitcoin
+
+144
+00:10:14.440 --> 00:10:21.580
+<v Maya>hitting $150,000 by 2027 because of rising tokenized stock activity.
+
+145
+00:10:22.180 --> 00:10:27.520
+<v Alex>Nexo U.S. head Neil Steinhardt calls that same span a base-building
+
+146
+00:10:27.520 --> 00:10:32.710
+<v Alex>period following a brutal 2026 market crash and Binance theft.
+
+147
+00:10:33.440 --> 00:10:36.760
+<v Maya>Maple Finance has to weather that exact crash and
+
+148
+00:10:36.760 --> 00:10:39.640
+<v Maya>theft before reaching any such lofty targets.
+
+149
+00:10:41.210 --> 00:10:42.400
+<v Alex>That's the news.
+
+150
+00:10:42.400 --> 00:10:43.448
+<v Alex>Time for The Takeaway.
+
+151
+00:10:43.940 --> 00:10:49.040
+<v Maya>Oracle arranging that Broadcom financing to lease chips directly to OpenAI
+
+152
+00:10:49.040 --> 00:10:53.300
+<v Maya>shows how massive hardware middlemen are driving this infrastructure boom.
+
+153
+00:10:53.860 --> 00:10:57.900
+<v Alex>I see that Oracle arrangement differently because buying and leasing
+
+154
+00:10:57.900 --> 00:11:02.840
+<v Alex>those custom processors directly introduces massive critical points
+
+155
+00:11:02.840 --> 00:11:06.360
+<v Alex>of failure for the actual developers trying to build things.
+
+156
+00:11:06.840 --> 00:11:10.780
+<v Maya>People are completely underrating the Nvidia neoclouds funding story
+
+157
+00:11:10.780 --> 00:11:15.460
+<v Maya>because backing those smaller players like CoreWeave and Lambda and then
+
+158
+00:11:15.460 --> 00:11:19.280
+<v Maya>risking leaving them unsupported creates massive market instability.
+
+159
+00:11:20.040 --> 00:11:24.560
+<v Alex>I disagree completely because the Claude Desktop privacy backlash is
+
+160
+00:11:24.560 --> 00:11:29.820
+<v Alex>the real engineering story, since that undisclosed fraud test actively
+
+161
+00:11:29.820 --> 00:11:34.740
+<v Alex>gathered sensitive device details like VPN use and disk encryption.
+
+162
+00:11:35.330 --> 00:11:38.760
+<v Maya>I'll be watching whether Bank of Maharashtra actually recovers
+
+163
+00:11:38.760 --> 00:11:42.600
+<v Maya>any of those unauthorized transfers or if the affected
+
+164
+00:11:42.600 --> 00:11:46.190
+<v Maya>customers bear the full weight of those longer waiting periods.
+
+165
+00:11:46.840 --> 00:11:51.420
+<v Alex>I'm keeping an eye on how the federal investigation into that Gemini code
+
+166
+00:11:51.420 --> 00:11:56.480
+<v Alex>breach plays out for those recently launched Hydrogen and Carbon models.
+
+167
+00:11:58.040 --> 00:11:58.980
+<v Maya>And that's First Tick.
+
+168
+00:11:58.980 --> 00:12:02.260
+<v Maya>Every story we talked about is linked in the show notes.
+
+169
+00:12:02.260 --> 00:12:03.720
+<v Maya>Got a question for us?
+
+170
+00:12:03.720 --> 00:12:05.740
+<v Maya>The link to send it is there too.
+
+171
+00:12:06.210 --> 00:12:07.860
+<v Alex>Next up is First Tick, tomorrow.
+
+172
+00:12:07.860 --> 00:12:13.460
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+173
+00:12:13.460 --> 00:12:15.390
+<v Alex>From Bits and Tickers, I'm Alex.
+
+174
+00:12:15.390 --> 00:12:16.440
+<v Alex>Keep building.
+
+175
+00:12:16.887 --> 00:12:18.500
+<v Maya>I'm Maya. And keep counting.
