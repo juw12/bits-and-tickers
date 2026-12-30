@@ -1,0 +1,677 @@
+WEBVTT
+
+1
+00:00:00.010 --> 00:00:03.280
+<v Maya>An attacker successfully stole code belonging to two
+
+2
+00:00:03.280 --> 00:00:07.510
+<v Maya>Gemini AI models during a recent cyber breach at Google.
+
+3
+00:00:07.510 --> 00:00:09.810
+<v Maya>That, and nine more stories, on First Tick.
+
+4
+00:00:19.255 --> 00:00:21.220
+<v Maya>This is Bits and Tickers. I'm Maya.
+
+5
+00:00:21.660 --> 00:00:22.780
+<v Alex>And I'm Alex.
+
+6
+00:00:22.780 --> 00:00:24.420
+<v Alex>It's Wednesday, December 30th.
+
+7
+00:00:24.980 --> 00:00:29.780
+<v Maya>Today is an interview edition: Alex has read the reports, and I ask the questions.
+
+8
+00:00:31.420 --> 00:00:32.600
+<v Maya>Time for The Ticker.
+
+9
+00:00:32.600 --> 00:00:40.140
+<v Maya>At Tuesday's close, the S&amp;P 500 finished at 7,393, down 0.3 percent.
+
+10
+00:00:40.140 --> 00:00:46.570
+<v Maya>The Nasdaq Composite was down 0.6 percent and the Dow was down 0.1 percent.
+
+11
+00:00:46.880 --> 00:00:50.920
+<v Alex>And in big tech, Amazon had the best day, roughly flat,
+
+12
+00:00:50.920 --> 00:00:54.990
+<v Alex>while Alphabet was at the other end, down 1.6 percent.
+
+13
+00:00:54.990 --> 00:00:56.480
+<v Alex>That's a snapshot, not advice.
+
+14
+00:00:57.120 --> 00:00:59.690
+<v Maya>And from the companies in today's stories:
+
+15
+00:00:59.690 --> 00:01:05.320
+<v Maya>Nvidia closed down 1.2 percent and Meta closed down 1.0 percent.
+
+16
+00:01:06.830 --> 00:01:10.700
+<v Maya>According to CNBC, hackers recently managed to breach
+
+17
+00:01:10.700 --> 00:01:14.240
+<v Maya>Google and steal code belonging to two Gemini models.
+
+18
+00:01:14.820 --> 00:01:18.960
+<v Alex>And they pulled it off by exploiting a vulnerability in an employee credential.
+
+19
+00:01:19.330 --> 00:01:21.520
+<v Maya>Which parts of the testing environment leaked?
+
+20
+00:01:21.600 --> 00:01:26.180
+<v Alex>Specifically, code from versions of the Gemini 4 Hydrogen and
+
+21
+00:01:26.180 --> 00:01:31.180
+<v Alex>Gemini 4 Carbon models was taken, but security teams successfully
+
+22
+00:01:31.180 --> 00:01:34.470
+<v Alex>cut off the attacker before they could keep testing access.
+
+23
+00:01:35.020 --> 00:01:36.870
+<v Maya>Plus, was any insider role suspected?
+
+24
+00:01:37.400 --> 00:01:41.400
+<v Alex>Instead, management insists there is zero proof of model
+
+25
+00:01:41.400 --> 00:01:46.320
+<v Alex>tampering or insider involvement, and unreleased next-generation
+
+26
+00:01:46.320 --> 00:01:49.660
+<v Alex>offerings were completely untouched during the incident.
+
+27
+00:01:50.050 --> 00:01:51.574
+<v Maya>How did the stock react to this?
+
+28
+00:01:51.830 --> 00:01:58.490
+<v Alex>Meanwhile, Alphabet stock dropped 1.6% on Tuesday after the breach came to light,
+
+29
+00:01:58.490 --> 00:02:03.420
+<v Alex>and Google is working right alongside law enforcement to investigate the breach.
+
+30
+00:02:03.990 --> 00:02:06.700
+<v Maya>What nobody has said is how long that employee
+
+31
+00:02:06.700 --> 00:02:09.920
+<v Maya>credential remained open before Google locked the door.
+
+32
+00:02:10.520 --> 00:02:14.200
+<v Alex>Alphabet is paying for that dip, and it shows the market is
+
+33
+00:02:14.200 --> 00:02:18.010
+<v Alex>uneasy about the security of these specific model assets.
+
+34
+00:02:18.683 --> 00:02:24.140
+<v Maya>The claim that unauthorized data access was absent is difficult to verify,
+
+35
+00:02:24.140 --> 00:02:28.000
+<v Maya>especially since we know the attacker was inside the testing environment.
+
+36
+00:02:28.600 --> 00:02:31.440
+<v Alex>Law enforcement collaboration will define the
+
+37
+00:02:31.440 --> 00:02:33.880
+<v Alex>full extent of what the attacker touched.
+
+38
+00:02:35.490 --> 00:02:40.900
+<v Maya>CNBC reports that House Democrats just summoned tech executives Elon Musk,
+
+39
+00:02:40.900 --> 00:02:44.380
+<v Maya>Dario Amodei, Sam Altman, and Mark Zuckerberg
+
+40
+00:02:44.380 --> 00:02:46.940
+<v Maya>to face a congressional committee in February.
+
+41
+00:02:47.550 --> 00:02:52.480
+<v Alex>And the calendar is already set: Representative Frank Pallone announced the
+
+42
+00:02:52.480 --> 00:02:57.020
+<v Alex>group will appear before the House Energy and Commerce Committee on February 9.
+
+43
+00:02:57.400 --> 00:02:59.114
+<v Maya>Why are they pushing for guardrails?
+
+44
+00:02:59.360 --> 00:03:03.800
+<v Alex>The reason is Pallone wants strong, enforceable guardrails around
+
+45
+00:03:03.800 --> 00:03:08.260
+<v Alex>rapidly evolving tech, fresh off Democrats securing majorities
+
+46
+00:03:08.260 --> 00:03:13.030
+<v Alex>in both the House and the Senate during the 2026 midterms.
+
+47
+00:03:13.652 --> 00:03:17.070
+<v Maya>The reports leave out whether Mark Zuckerberg received that letter.
+
+48
+00:03:17.620 --> 00:03:20.740
+<v Alex>Sam Altman got that letter targeting that many leaders
+
+49
+00:03:20.740 --> 00:03:24.090
+<v Alex>for that open date, which makes that push stand out.
+
+50
+00:03:24.710 --> 00:03:28.240
+<v Maya>The claim about establishing those guardrails for Dario Amodei
+
+51
+00:03:28.240 --> 00:03:31.920
+<v Maya>feels weak because statements do not enforce themselves.
+
+52
+00:03:33.680 --> 00:03:38.000
+<v Maya>CNBC reports that Anthropic just scrapped its Claude Desktop
+
+53
+00:03:38.000 --> 00:03:41.460
+<v Maya>data collection test after a major privacy backlash.
+
+54
+00:03:42.080 --> 00:03:45.840
+<v Alex>And what they found under the hood is wild: an unannounced
+
+55
+00:03:45.840 --> 00:03:50.430
+<v Alex>module called Umber Finch was quietly sucking up hardware specs,
+
+56
+00:03:50.430 --> 00:03:54.580
+<v Alex>security software info, and user activity off certain PCs.
+
+57
+00:03:55.180 --> 00:03:56.418
+<v Maya>Who exposed those queries?
+
+58
+00:03:56.920 --> 00:04:01.320
+<v Alex>Turns out a Chinese developer called WildVariable caught it,
+
+59
+00:04:01.320 --> 00:04:08.400
+<v Alex>discovering it performed 153 native system queries and 136 data fields.
+
+60
+00:04:08.400 --> 00:04:12.340
+<v Alex>Anthropic claimed the tool only touched under ten percent of specific
+
+61
+00:04:12.340 --> 00:04:17.550
+<v Alex>accounts in December, insisting it never read actual chats or documents.
+
+62
+00:04:18.000 --> 00:04:19.048
+<v Maya>Was it really spyware?
+
+63
+00:04:19.440 --> 00:04:23.440
+<v Alex>The company insists it was just a fraud blocker to stop people
+
+64
+00:04:23.440 --> 00:04:27.540
+<v Alex>reselling access to banned users and restricted regions.
+
+65
+00:04:27.540 --> 00:04:31.840
+<v Alex>Privacy advocates still called the inspection tool spyware,
+
+66
+00:04:31.840 --> 00:04:35.950
+<v Alex>while CrowdStrike boss George Kurtz posted a warning over on X.
+
+67
+00:04:36.720 --> 00:04:39.540
+<v Maya>Still unanswered is when Anthropic will ship those
+
+68
+00:04:39.540 --> 00:04:42.620
+<v Maya>promised app updates to clear out the inactive code.
+
+69
+00:04:43.140 --> 00:04:48.100
+<v Alex>Two trillion dollars is Anthropic's valuation following that stock jump,
+
+70
+00:04:48.100 --> 00:04:51.360
+<v Alex>which is a wild backdrop for pulling silent system data.
+
+71
+00:04:51.740 --> 00:04:56.540
+<v Maya>The fraud prevention tool explanation from Anthropic still falls flat
+
+72
+00:04:56.540 --> 00:05:00.660
+<v Maya>because gathering system specs goes way beyond stopping banned users.
+
+73
+00:05:02.300 --> 00:05:05.600
+<v Maya>The Verge reports that military strikes by Trump on Cuba
+
+74
+00:05:05.600 --> 00:05:08.860
+<v Maya>have put critical energy shipping lanes in jeopardy.
+
+75
+00:05:09.500 --> 00:05:11.480
+<v Alex>That creates a bottleneck, Maya.
+
+76
+00:05:11.480 --> 00:05:15.500
+<v Alex>A White House map released Monday shows 94 percent of
+
+77
+00:05:15.500 --> 00:05:19.420
+<v Alex>liquefied natural gas moving through those nearby channels.
+
+78
+00:05:19.840 --> 00:05:23.140
+<v Maya>However, could this conflict actually drive up shipping expenses?
+
+79
+00:05:23.620 --> 00:05:28.620
+<v Alex>Regarding that, experts warn that while global energy prices jumped after the
+
+80
+00:05:28.620 --> 00:05:34.270
+<v Alex>strikes on Tehran, this situation with Cuba could further hike up shipping expenses.
+
+81
+00:05:34.270 --> 00:05:37.800
+<v Alex>For those looking to follow along, you can sign in
+
+82
+00:05:37.800 --> 00:05:41.140
+<v Alex>to see notifications or jump into the conversation.
+
+83
+00:05:41.720 --> 00:05:44.020
+<v Maya>What I can't find in the reporting is what
+
+84
+00:05:44.020 --> 00:05:46.340
+<v Maya>Rory Johnston says about that many channels.
+
+85
+00:05:46.800 --> 00:05:52.000
+<v Alex>Trump absorbs that price because conflict with Cuba increases shipping expenses.
+
+86
+00:05:52.780 --> 00:05:56.020
+<v Maya>Rory Johnston calling that intervention an overwrought
+
+87
+00:05:56.020 --> 00:05:59.120
+<v Maya>risk fails since shipyard facilities were destroyed.
+
+88
+00:06:00.824 --> 00:06:04.580
+<v Maya>According to The Verge, PlayStation has been using personal account
+
+89
+00:06:04.580 --> 00:06:09.160
+<v Maya>data to train artificial intelligence systems for the past few months.
+
+90
+00:06:09.580 --> 00:06:13.900
+<v Alex>And it did not stop there: Sony only just notified PlayStation
+
+91
+00:06:13.900 --> 00:06:17.290
+<v Alex>owners about this privacy policy update last week.
+
+92
+00:06:17.680 --> 00:06:19.490
+<v Maya>When did this policy officially start?
+
+93
+00:06:19.820 --> 00:06:25.140
+<v Alex>That updated privacy policy officially took effect on September 29th,
+
+94
+00:06:25.140 --> 00:06:30.570
+<v Alex>2026, gathering names, passwords, email addresses,
+
+95
+00:06:30.570 --> 00:06:33.740
+<v Alex>physical addresses, dates of birth, and billing details.
+
+96
+00:06:34.180 --> 00:06:35.780
+<v Maya>Can gamers easily opt out?
+
+97
+00:06:36.260 --> 00:06:41.490
+<v Alex>Sony's policy update does not currently give gamers a clear way to opt out,
+
+98
+00:06:41.490 --> 00:06:46.320
+<v Alex>meaning users do not need to take any action for these policy changes to apply.
+
+99
+00:06:46.880 --> 00:06:49.320
+<v Maya>Nobody has explained whether The Verge will get
+
+100
+00:06:49.320 --> 00:06:52.060
+<v Maya>an answer from Sony about that missing choice.
+
+101
+00:06:52.640 --> 00:06:56.060
+<v Alex>The Verge asked Sony if users can opt out and will update
+
+102
+00:06:56.060 --> 00:06:59.270
+<v Alex>if they hear back, which leaves that detail hanging.
+
+103
+00:07:00.280 --> 00:07:03.860
+<v Maya>PlayStation's policy claim that users do not need to take any action
+
+104
+00:07:03.860 --> 00:07:07.970
+<v Maya>fails to convince because that update lacks any clear way out.
+
+105
+00:07:09.700 --> 00:07:13.780
+<v Maya>CNBC reports that late February brought Iranian military
+
+106
+00:07:13.780 --> 00:07:18.220
+<v Maya>retaliation which damaged several prominent landmarks across Dubai.
+
+107
+00:07:18.890 --> 00:07:25.000
+<v Alex>And it hit markets fast: bitcoin dropped down to roughly $63,000 across
+
+108
+00:07:25.000 --> 00:07:28.840
+<v Alex>that opening strike weekend before bouncing back by Monday.
+
+109
+00:07:29.160 --> 00:07:31.800
+<v Maya>Which means: did the blackout stop local trading?
+
+110
+00:07:32.230 --> 00:07:36.600
+<v Alex>Regarding that drop, domestic bitcoin transactions slumped by
+
+111
+00:07:36.600 --> 00:07:40.100
+<v Alex>roughly eighty percent during the wartime internet blackout.
+
+112
+00:07:40.100 --> 00:07:44.100
+<v Alex>On top of that, strategist Ilan Solot argued that bitcoin
+
+113
+00:07:44.100 --> 00:07:47.440
+<v Alex>failed to prove itself as a reliable store of value.
+
+114
+00:07:47.740 --> 00:07:50.400
+<v Maya>Moving past that, did deposits grow on Talos?
+
+115
+00:07:50.790 --> 00:07:56.200
+<v Alex>Looking at the data, across Talos exchanges, stablecoin deposits topped
+
+116
+00:07:56.200 --> 00:08:02.000
+<v Alex>withdrawals by approximately $1.3 billion during the opening week of the war.
+
+117
+00:08:02.000 --> 00:08:06.200
+<v Alex>Beyond that, oil prices and U.S. sanctions could
+
+118
+00:08:06.200 --> 00:08:10.640
+<v Alex>potentially shape cryptocurrency trends heading into 2027.
+
+119
+00:08:11.100 --> 00:08:15.640
+<v Maya>Statistics from Talos omitted how those heavy stablecoin flows were settled.
+
+120
+00:08:16.500 --> 00:08:20.360
+<v Alex>Talos collects that total volume as deposits outpace withdrawals.
+
+121
+00:08:21.182 --> 00:08:23.880
+<v Maya>Ilan Solot pushing that store of value argument
+
+122
+00:08:23.880 --> 00:08:27.140
+<v Maya>ignores how fast that price recovered by Monday.
+
+123
+00:08:28.750 --> 00:08:29.980
+<v Maya>Now, Quick Ticks.
+
+124
+00:08:29.980 --> 00:08:31.340
+<v Maya>Four more stories, in brief.
+
+125
+00:08:33.230 --> 00:08:37.240
+<v Alex>TechCrunch reports that Jurvetson claims early investors pulled in
+
+126
+00:08:37.240 --> 00:08:41.890
+<v Alex>a ninefold return worth seven billion in profit across three funds.
+
+127
+00:08:42.580 --> 00:08:47.240
+<v Maya>That's why they just closed a fifth fund at $275 million,
+
+128
+00:08:47.240 --> 00:08:51.520
+<v Maya>retaining over 90% of limited partners across all funds.
+
+129
+00:08:51.990 --> 00:08:56.000
+<v Alex>Investors sticking around for the fifth fund proves that Jurvetson
+
+130
+00:08:56.000 --> 00:08:59.790
+<v Alex>delivering those massive historic payouts changed everything.
+
+131
+00:09:01.500 --> 00:09:05.500
+<v Alex>TechCrunch reports that XPeng chief He Xiaopeng thinks
+
+132
+00:09:05.500 --> 00:09:09.680
+<v Alex>humanoid robots will beat car profits in three to four years.
+
+133
+00:09:10.320 --> 00:09:16.040
+<v Maya>Mass production for their IRON humanoid robot kicks off in January 2027.
+
+134
+00:09:16.720 --> 00:09:19.900
+<v Alex>Reusing existing car tech gives XPeng a
+
+135
+00:09:19.900 --> 00:09:22.510
+<v Alex>massive head start on building the IRON robot.
+
+136
+00:09:24.320 --> 00:09:29.200
+<v Alex>TechCrunch reports PitchBook logged 139 deals in Nvidia's
+
+137
+00:09:29.200 --> 00:09:34.660
+<v Alex>extensive startup investments across AI labs since 2023.
+
+138
+00:09:35.170 --> 00:09:39.660
+<v Maya>During March 2026, Nvidia contributed $30 billion
+
+139
+00:09:39.660 --> 00:09:44.520
+<v Maya>to OpenAI's $122 billion financing round.
+
+140
+00:09:45.050 --> 00:09:49.220
+<v Alex>That heavy backing means OpenAI shapes the entire market
+
+141
+00:09:49.220 --> 00:09:52.260
+<v Alex>while smaller labs struggle to match that hardware access.
+
+142
+00:09:53.970 --> 00:09:59.300
+<v Alex>According to The Verge, Meta's AI chief Alexandr Wang called humans
+
+143
+00:09:59.300 --> 00:10:03.620
+<v Alex>stupid in a recording and predicted AI's going to replace workers.
+
+144
+00:10:04.360 --> 00:10:07.940
+<v Maya>Venture capitalist Neil Mehta stated the audio was captured at
+
+145
+00:10:07.940 --> 00:10:10.540
+<v Maya>an off-the-record event where he challenged Wang,
+
+146
+00:10:10.540 --> 00:10:15.620
+<v Maya>and he later apologized, saying it's just a provocative debate exercise.
+
+147
+00:10:16.140 --> 00:10:19.220
+<v Alex>That leaves Meta dealing with whether internal debate
+
+148
+00:10:19.220 --> 00:10:23.380
+<v Alex>exercises can excuse writing off human labor entirely.
+
+149
+00:10:25.200 --> 00:10:26.340
+<v Alex>That's the news.
+
+150
+00:10:26.340 --> 00:10:27.388
+<v Alex>Time for The Takeaway.
+
+151
+00:10:27.850 --> 00:10:30.920
+<v Maya>The massive profit reported by Future Ventures shows
+
+152
+00:10:30.920 --> 00:10:33.940
+<v Maya>just how much money early SpaceX backers made.
+
+153
+00:10:34.400 --> 00:10:36.960
+<v Alex>Jurvetson still had to go back to those same
+
+154
+00:10:36.960 --> 00:10:40.200
+<v Alex>limited partners to raise that new fund anyway.
+
+155
+00:10:40.640 --> 00:10:44.700
+<v Maya>People are underrating PlayStation because quietly training artificial
+
+156
+00:10:44.700 --> 00:10:49.270
+<v Maya>intelligence on personal account data is just how those systems get built.
+
+157
+00:10:49.880 --> 00:10:54.500
+<v Alex>I disagree because Anthropic actually got caught quietly gathering hardware
+
+158
+00:10:54.500 --> 00:10:59.420
+<v Alex>and security details through that undisclosed module on user computers.
+
+159
+00:11:00.160 --> 00:11:03.300
+<v Maya>I'll be watching whether Mark Zuckerberg and the other summoned
+
+160
+00:11:03.300 --> 00:11:06.640
+<v Maya>tech executives actually show up for that committee hearing.
+
+161
+00:11:07.080 --> 00:11:11.480
+<v Alex>I'm keeping an eye on whether Google recovers any of that stolen Gemini code.
+
+162
+00:11:13.170 --> 00:11:14.400
+<v Maya>And that's First Tick.
+
+163
+00:11:14.400 --> 00:11:17.680
+<v Maya>Every story we talked about is linked in the show notes.
+
+164
+00:11:17.680 --> 00:11:19.170
+<v Maya>Got a question for us?
+
+165
+00:11:19.170 --> 00:11:20.741
+<v Maya>The link to send it is there too.
+
+166
+00:11:21.320 --> 00:11:23.260
+<v Alex>Next up is First Tick, tomorrow.
+
+167
+00:11:23.260 --> 00:11:28.560
+<v Alex>Two reminders: our voices are made with AI, and nothing here is financial advice.
+
+168
+00:11:28.560 --> 00:11:31.580
+<v Alex>From Bits and Tickers, I'm Alex. Keep building.
+
+169
+00:11:32.360 --> 00:11:33.800
+<v Maya>I'm Maya. And keep counting.
